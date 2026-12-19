@@ -1,0 +1,32 @@
+{
+  "channel": {"name": "Scary Sleeping Stories", "studio_url": "https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw"},
+  "timezone": "America/Chicago",
+  "youtube_slots": ["12:00 PM", "5:00 PM"],
+  "youtube_daily_upload_limit_note": "Unverified channel: about 10 uploads per rolling 24h. Uploads beyond that fail with 'Daily upload limit reached' and must be retried later.",
+  "youtube_scheduled": [
+    {"date": "Dec 20, 2026", "time": "12:00 PM", "video": "06 Pink Dots"},
+    {"date": "Dec 20, 2026", "time": "5:00 PM", "video": "01 Stare Test"},
+    {"date": "Dec 21, 2026", "time": "12:00 PM", "video": "07 Count the Squares"},
+    {"date": "Dec 21, 2026", "time": "5:00 PM", "video": "02 Black Dots"},
+    {"date": "Dec 22, 2026", "time": "12:00 PM", "video": "08 Say the Color"},
+    {"date": "Dec 22, 2026", "time": "5:00 PM", "video": "03 Find the N"},
+    {"date": "Dec 23, 2026", "time": "12:00 PM", "video": "09 Spot the Difference"},
+    {"date": "Dec 23, 2026", "time": "5:00 PM", "video": "04 Straight Lines"},
+    {"date": "Dec 24, 2026", "time": "12:00 PM", "video": "10 Bigger Circle"},
+    {"date": "Dec 24, 2026", "time": "5:00 PM", "video": "05 Same Color"}
+  ],
+  "youtube_pending_upload": [
+    {"file": "media/yt/14-spinning-spiral.mp4", "date": "Dec 25, 2026", "time": "12:00 PM", "title": "Stare at the red dot for 15 seconds 🌀 #opticalillusion", "desc": "Don't look away until it stops… then look at your hand 😳 Did it move?\n\n#opticalillusion #illusion #braintest #shorts"},
+    {"file": "media/yt/16-quick-math.mp4", "date": "Dec 25, 2026", "time": "5:00 PM", "title": "8 ÷ 2(2+2) = ? Solve it in 5 seconds 🧮 #math", "desc": "1 or 16? Comment your answer before the reveal 👇\n\n#math #braintest #puzzle #shorts"},
+    {"file": "media/yt/12-count-the-triangles.mp4", "date": "Dec 26, 2026", "time": "12:00 PM", "title": "How many triangles do you see? 🔺 #braintest", "desc": "Count carefully and comment your answer before the reveal 👇\n\n#braintest #puzzle #riddle #shorts"},
+    {"file": "media/yt/13-read-out-loud.mp4", "date": "Dec 26, 2026", "time": "5:00 PM", "title": "Read this out loud 👀 #braintest", "desc": "Read it once, then read it again… did you catch it? 👇\n\n#braintest #illusion #riddle #shorts"},
+    {"file": "media/yt/20-count-the-fs.mp4", "date": "Dec 27, 2026", "time": "12:00 PM", "title": "Count the F's in 7 seconds 🔍 #braintest", "desc": "How many did you count? Comment before the reveal 👇\n\n#braintest #puzzle #challenge #shorts"},
+    {"file": "media/yt/11-longer-line.mp4", "date": "Dec 27, 2026", "time": "5:00 PM", "title": "Which line is longer? 📏 #opticalillusion", "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"},
+    {"file": "media/yt/18-stare-test-beach.mp4", "date": "Dec 28, 2026", "time": "12:00 PM", "title": "Stare at the dot for 20 seconds 🏖️ #opticalillusion", "desc": "Don't look away… did the beach turn color? 👀 Tell me in the comments!\n\n#opticalillusion #illusion #braintest #shorts"},
+    {"file": "media/yt/15-find-the-6.mp4", "date": "Dec 28, 2026", "time": "5:00 PM", "title": "Find the 6 in 10 seconds ⏱️ #braintest", "desc": "Can you find it before the timer runs out? Comment your time! 👇\n\n#braintest #puzzle #findit #shorts"},
+    {"file": "media/yt/17-which-line-connects.mp4", "date": "Dec 29, 2026", "time": "12:00 PM", "title": "Which line connects to the red one? A, B or C? 🤔 #opticalillusion", "desc": "Comment your answer before the reveal 👇\n\n#opticalillusion #illusion #braintest #shorts"},
+    {"file": "media/yt/19-railroad-bars.mp4", "date": "Dec 29, 2026", "time": "5:00 PM", "title": "Which yellow bar is longer? 🛤️ #opticalillusion", "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"}
+  ],
+  "formats_used": ["afterimage stare (landscape, beach)", "scintillating grid black dots", "find the odd letter/number (N in Ms, 6 in 9s)", "cafe wall lines", "same-color squares on gradient", "lilac chaser pink dots", "count the squares 4x4", "Stroop say the color", "spot the difference", "Ebbinghaus circles", "Muller-Lyer lines", "count the triangles", "repeated word triangle (Paris in the the spring)", "spinning spiral motion aftereffect", "8÷2(2+2)", "Poggendorff which line connects", "Ponzo railroad bars", "count the F's"],
+  "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file. Do not try to work around that. Scheduled so far: Stare Test, Dec 20 5:00 PM."
+}
