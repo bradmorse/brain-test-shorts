@@ -59,79 +59,69 @@
       "date": "Dec 24, 2026",
       "time": "5:00 PM",
       "video": "05 Same Color"
+    },
+    {
+      "date": "Dec 25, 2026",
+      "time": "12:00 PM",
+      "video": "14 Spinning Spiral",
+      "video_id": "S7NxHx1CWns"
+    },
+    {
+      "date": "Dec 25, 2026",
+      "time": "5:00 PM",
+      "video": "16 Quick Math",
+      "video_id": "IZ5AsDjNh5E"
+    },
+    {
+      "date": "Dec 26, 2026",
+      "time": "12:00 PM",
+      "video": "12 Count The Triangles",
+      "video_id": "n4D1u62ZjBg"
+    },
+    {
+      "date": "Dec 26, 2026",
+      "time": "5:00 PM",
+      "video": "13 Read Out Loud",
+      "video_id": "ZSdQpydj4Ls"
+    },
+    {
+      "date": "Dec 27, 2026",
+      "time": "12:00 PM",
+      "video": "20 Count The Fs",
+      "video_id": "_FyXH4jXi_E"
+    },
+    {
+      "date": "Dec 27, 2026",
+      "time": "5:00 PM",
+      "video": "11 Longer Line",
+      "video_id": "KZw1LGMbgRU"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "time": "12:00 PM",
+      "video": "18 Stare Test Beach",
+      "video_id": "ibFYEZJpnvw"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "time": "5:00 PM",
+      "video": "15 Find The 6",
+      "video_id": "BTsDHVwx4cg"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "time": "12:00 PM",
+      "video": "17 Which Line Connects",
+      "video_id": "PD8SGzY3U7A"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "time": "5:00 PM",
+      "video": "19 Railroad Bars",
+      "video_id": "i6ept16bR8k"
     }
   ],
   "youtube_pending_upload": [
-    {
-      "file": "media/yt/14-spinning-spiral.mp4",
-      "date": "Dec 25, 2026",
-      "time": "12:00 PM",
-      "title": "Stare at the red dot for 15 seconds 🌀 #opticalillusion",
-      "desc": "Don't look away until it stops… then look at your hand 😳 Did it move?\n\n#opticalillusion #illusion #braintest #shorts"
-    },
-    {
-      "file": "media/yt/16-quick-math.mp4",
-      "date": "Dec 25, 2026",
-      "time": "5:00 PM",
-      "title": "8 ÷ 2(2+2) = ? Solve it in 5 seconds 🧮 #math",
-      "desc": "1 or 16? Comment your answer before the reveal 👇\n\n#math #braintest #puzzle #shorts"
-    },
-    {
-      "file": "media/yt/12-count-the-triangles.mp4",
-      "date": "Dec 26, 2026",
-      "time": "12:00 PM",
-      "title": "How many triangles do you see? 🔺 #braintest",
-      "desc": "Count carefully and comment your answer before the reveal 👇\n\n#braintest #puzzle #riddle #shorts"
-    },
-    {
-      "file": "media/yt/13-read-out-loud.mp4",
-      "date": "Dec 26, 2026",
-      "time": "5:00 PM",
-      "title": "Read this out loud 👀 #braintest",
-      "desc": "Read it once, then read it again… did you catch it? 👇\n\n#braintest #illusion #riddle #shorts"
-    },
-    {
-      "file": "media/yt/20-count-the-fs.mp4",
-      "date": "Dec 27, 2026",
-      "time": "12:00 PM",
-      "title": "Count the F's in 7 seconds 🔍 #braintest",
-      "desc": "How many did you count? Comment before the reveal 👇\n\n#braintest #puzzle #challenge #shorts"
-    },
-    {
-      "file": "media/yt/11-longer-line.mp4",
-      "date": "Dec 27, 2026",
-      "time": "5:00 PM",
-      "title": "Which line is longer? 📏 #opticalillusion",
-      "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"
-    },
-    {
-      "file": "media/yt/18-stare-test-beach.mp4",
-      "date": "Dec 28, 2026",
-      "time": "12:00 PM",
-      "title": "Stare at the dot for 20 seconds 🏖️ #opticalillusion",
-      "desc": "Don't look away… did the beach turn color? 👀 Tell me in the comments!\n\n#opticalillusion #illusion #braintest #shorts"
-    },
-    {
-      "file": "media/yt/15-find-the-6.mp4",
-      "date": "Dec 28, 2026",
-      "time": "5:00 PM",
-      "title": "Find the 6 in 10 seconds ⏱️ #braintest",
-      "desc": "Can you find it before the timer runs out? Comment your time! 👇\n\n#braintest #puzzle #findit #shorts"
-    },
-    {
-      "file": "media/yt/17-which-line-connects.mp4",
-      "date": "Dec 29, 2026",
-      "time": "12:00 PM",
-      "title": "Which line connects to the red one? A, B or C? 🤔 #opticalillusion",
-      "desc": "Comment your answer before the reveal 👇\n\n#opticalillusion #illusion #braintest #shorts"
-    },
-    {
-      "file": "media/yt/19-railroad-bars.mp4",
-      "date": "Dec 29, 2026",
-      "time": "5:00 PM",
-      "title": "Which yellow bar is longer? 🛤️ #opticalillusion",
-      "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"
-    },
     {
       "file": "media/yt/24-spinning-rings.mp4",
       "date": "Dec 30, 2026",
@@ -235,9 +225,28 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-19 15:25 CT",
-    "note": "No eye-test/brain-test Shorts have published yet (first goes live Dec 20, 12:00 PM). Only data point is an old off-niche horror Short.",
+    "checked_at": "2026-12-20 15:23 CT",
+    "note": "First brain-test Short (06 Pink Dots) went live Dec 20 12:00 PM; ~3.4h of data. Others not yet published.",
     "videos": [
+      {
+        "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
+        "file": "06 Pink Dots",
+        "format": "lilac chaser pink dots",
+        "video_id": "Xg83XToHPmE",
+        "published": "Dec 20, 2026 12:00 PM",
+        "length": "0:21",
+        "views": 714,
+        "engaged_views": 256,
+        "stayed_to_watch_pct": 43.8,
+        "swiped_away_pct": 56.2,
+        "avg_view_duration": "0:22",
+        "comments": 0,
+        "likes": 3,
+        "shares": 0,
+        "subscribers": 0,
+        "traffic": "Shorts feed 95%",
+        "retention_curve": "not ready yet (up to 2 days)"
+      },
       {
         "title": "Cat Nap 1",
         "video_id": "cIsfTDtebig",
@@ -250,16 +259,22 @@
         "avg_pct_viewed": 29,
         "comments": 0,
         "likes": 0,
-        "traffic": "Shorts feed 88%, search 11%"
+        "traffic": "Shorts feed 88%, search 11%",
+        "note": "old off-niche baseline"
       }
     ],
-    "takeaway": "Baseline only: a long (1:28) off-niche Short kept 20% of feed viewers. Nothing yet to rank the brain-test formats; compare viewed rate and retention once Dec 20-24 Shorts have 48h of data."
+    "takeaway": "Pink Dots is far ahead of the old baseline: 714 views in 3.4h, 43.8% stayed vs 20% baseline, and avg view duration (0:22) exceeds its length (0:21), so people are replaying the loop. Zero comments so far despite the prompt. Too early to rank formats; next run should compare Dec 20-24 Shorts (stare test, count squares, black dots, Stroop, find the N, spot the difference, straight lines, circles, same color) once each has 48h."
   },
   "upload_log": [
     {
       "date": "2026-12-19",
       "attempted": 10,
       "result": "All 10 pending files rejected with 'Daily upload limit reached' (previous batch of 10 was uploaded within the last 24h). No drafts created; left in youtube_pending_upload."
+    },
+    {
+      "date": "2026-12-20",
+      "attempted": 10,
+      "result": "All 10 uploaded and scheduled Dec 25-29 (confirmed 'Video scheduled' for each). 10 remain pending for Dec 30 - Jan 3. No new videos made: queue already covers more than 6 days ahead."
     }
   ]
 }
