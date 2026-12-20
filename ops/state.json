@@ -131,6 +131,76 @@
       "time": "5:00 PM",
       "title": "Which yellow bar is longer? 🛤️ #opticalillusion",
       "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"
+    },
+    {
+      "file": "media/yt/24-spinning-rings.mp4",
+      "date": "Dec 30, 2026",
+      "time": "12:00 PM",
+      "title": "This image is NOT moving 🌀 #opticalillusion",
+      "desc": "It's a completely still picture. Does it look like it's spinning to you? 👇\n\n#opticalillusion #illusion #braintest #shorts"
+    },
+    {
+      "file": "media/yt/22-count-the-cubes.mp4",
+      "date": "Dec 30, 2026",
+      "time": "5:00 PM",
+      "title": "How many cubes are there? 🧊 #braintest",
+      "desc": "Count the hidden ones too. Comment your answer before the reveal 👇\n\n#braintest #puzzle #riddle #shorts"
+    },
+    {
+      "file": "media/yt/28-stare-test-sunset.mp4",
+      "date": "Dec 31, 2026",
+      "time": "12:00 PM",
+      "title": "Stare at the dot for 20 seconds 🌅 #opticalillusion",
+      "desc": "Don't look away… did the sunset turn color? 👀 Tell me in the comments!\n\n#opticalillusion #illusion #braintest #shorts"
+    },
+    {
+      "file": "media/yt/30-straw-holes.mp4",
+      "date": "Dec 31, 2026",
+      "time": "5:00 PM",
+      "title": "How many holes does a straw have? 🥤 #braintest",
+      "desc": "0, 1 or 2? Comment your answer before the reveal 👇\n\n#braintest #debate #riddle #shorts"
+    },
+    {
+      "file": "media/yt/21-odd-color.mp4",
+      "date": "Jan 1, 2027",
+      "time": "12:00 PM",
+      "title": "Find the different color in 10 seconds 👁️ #eyetest",
+      "desc": "Can you spot it before the timer runs out? Comment your time! 👇\n\n#eyetest #braintest #puzzle #shorts"
+    },
+    {
+      "file": "media/yt/25-two-tables.mp4",
+      "date": "Jan 1, 2027",
+      "time": "5:00 PM",
+      "title": "Which table top is longer? 🤔 #opticalillusion",
+      "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"
+    },
+    {
+      "file": "media/yt/29-read-this.mp4",
+      "date": "Jan 2, 2027",
+      "time": "12:00 PM",
+      "title": "Can you read this? 🧠 #braintest",
+      "desc": "Your brain decodes it in seconds. Comment how fast you read it! 👇\n\n#braintest #challenge #puzzle #shorts"
+    },
+    {
+      "file": "media/yt/26-hidden-triangle.mp4",
+      "date": "Jan 2, 2027",
+      "time": "5:00 PM",
+      "title": "How many triangles do you see? 🔺 #opticalillusion",
+      "desc": "Comment your answer before the reveal 👇\n\n#opticalillusion #illusion #braintest #shorts"
+    },
+    {
+      "file": "media/yt/23-next-number.mp4",
+      "date": "Jan 3, 2027",
+      "time": "12:00 PM",
+      "title": "What's the next number? 🔢 #math",
+      "desc": "2, 6, 12, 20, 30… comment your answer before the reveal 👇\n\n#math #braintest #puzzle #shorts"
+    },
+    {
+      "file": "media/yt/27-floating-circle.mp4",
+      "date": "Jan 3, 2027",
+      "time": "5:00 PM",
+      "title": "This circle looks like it’s floating 😵 #opticalillusion",
+      "desc": "Move your eyes around it. Nothing is moving… does it float for you? 👇\n\n#opticalillusion #illusion #braintest #shorts"
     }
   ],
   "formats_used": [
@@ -151,9 +221,19 @@
     "8÷2(2+2)",
     "Poggendorff which line connects",
     "Ponzo railroad bars",
-    "count the F's"
+    "count the F's",
+    "odd color out grid",
+    "count the cubes (isometric, 14)",
+    "next number sequence (42)",
+    "peripheral drift rings (static image looks like it spins)",
+    "Shepard tables",
+    "Kanizsa triangle",
+    "Ouchi floating circle",
+    "stare test sunset",
+    "leetspeak read this",
+    "straw holes debate"
   ],
-  "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file. Do not try to work around that. Scheduled so far: Stare Test, Dec 20 5:00 PM.",
+  "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
     "checked_at": "2026-12-19 15:25 CT",
     "note": "No eye-test/brain-test Shorts have published yet (first goes live Dec 20, 12:00 PM). Only data point is an old off-niche horror Short.",
