@@ -276,5 +276,11 @@
       "attempted": 10,
       "result": "All 10 uploaded and scheduled Dec 25-29 (confirmed 'Video scheduled' for each). 10 remain pending for Dec 30 - Jan 3. No new videos made: queue already covers more than 6 days ahead."
     }
-  ]
+  ],
+  "direction_from_user_session": {
+    "updated": "2026-12-21 14:40 CT",
+    "youtube": "Pink Dots 1,143 views / 46.7% stayed; Stare Test 1,052 / 51.0% stayed; Count the Squares 169 views in 2.6h / 34.5% stayed. 'Experience' illusions (stare tests, things that change while you watch) beat puzzles/counting so far.",
+    "tiktok": "Stare Test 193 views, 2 comments. Black Dots 0 views after 26h and Find the N 0 views after 2.6h: possibly held back or flagged; avoid flicker-heavy grids for TikTok.",
+    "make_next": "Lean toward experience illusions: more stare/afterimage tests with new scenes, motion aftereffect, Troxler fading, colour-changing illusions. Keep a few puzzles for variety but fewer counting grids."
+  }
 }
