@@ -21,4 +21,12 @@ Goal: keep two Shorts a day scheduled (12:00 PM and 5:00 PM Central) at least 5 
 8. Update ops/state.json (move items to youtube_scheduled, add new formats to formats_used), commit and push.
 9. Finish with a short summary for the user: what was scheduled and for when, and anything that needs them.
 
+## Upload quirks (learned Dec 21)
+- The built-in browser pane must be showing: while it is hidden, uploads stall at "Uploading 2 of 10", screenshots come back black and execCommand text edits silently fail. Calling tabs_select on the tab brought it back.
+- Open the upload dialog with Create > Upload videos rather than ?d=ud; the URL rewrite can close the dialog. Never navigate the tab (preview_start reuses it too) until every file shows "100% uploaded".
+- Never press Escape in the upload dialog: it closes the dialog (video stays a private draft; reopen it with its pencil).
+- After the first video, the pencil reopens each video on the Visibility step. Set date/time there first, then go to Details (#step-badge-0) for title/description, then back to #step-badge-3 and check before #done-button.
+- Date: if typing into the date field doesn't stick, click the day in the open calendar instead. Time: focus #time-of-day-container input with JS (focus + select), then type for real and press Enter.
+- The hashtag suggestion box can stay painted on screen after it has closed; ignore it. Click pencils by screenshot coordinates, not by ref (ref clicks missed).
+
 Never: post anything not scheduled into a slot, change channel settings, delete videos, touch TikTok uploads (those need the user), or use any repo other than this one.

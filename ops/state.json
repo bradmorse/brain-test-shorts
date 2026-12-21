@@ -13,17 +13,20 @@
     {
       "date": "Dec 20, 2026",
       "time": "12:00 PM",
-      "video": "06 Pink Dots"
+      "video": "06 Pink Dots",
+      "video_id": "Xg83XToHPmE"
     },
     {
       "date": "Dec 20, 2026",
       "time": "5:00 PM",
-      "video": "01 Stare Test"
+      "video": "01 Stare Test",
+      "video_id": "nHvj-VBWRN8"
     },
     {
       "date": "Dec 21, 2026",
       "time": "12:00 PM",
-      "video": "07 Count the Squares"
+      "video": "07 Count the Squares",
+      "video_id": "uoLuzzeXjTk"
     },
     {
       "date": "Dec 21, 2026",
@@ -119,80 +122,69 @@
       "time": "5:00 PM",
       "video": "19 Railroad Bars",
       "video_id": "i6ept16bR8k"
-    }
-  ],
-  "youtube_pending_upload": [
+    },
     {
-      "file": "media/yt/24-spinning-rings.mp4",
       "date": "Dec 30, 2026",
       "time": "12:00 PM",
-      "title": "This image is NOT moving 🌀 #opticalillusion",
-      "desc": "It's a completely still picture. Does it look like it's spinning to you? 👇\n\n#opticalillusion #illusion #braintest #shorts"
+      "video": "24 Spinning Rings",
+      "video_id": "yhdEBgUn2oM"
     },
     {
-      "file": "media/yt/22-count-the-cubes.mp4",
       "date": "Dec 30, 2026",
       "time": "5:00 PM",
-      "title": "How many cubes are there? 🧊 #braintest",
-      "desc": "Count the hidden ones too. Comment your answer before the reveal 👇\n\n#braintest #puzzle #riddle #shorts"
+      "video": "22 Count The Cubes",
+      "video_id": "du-tujIXruo"
     },
     {
-      "file": "media/yt/28-stare-test-sunset.mp4",
       "date": "Dec 31, 2026",
       "time": "12:00 PM",
-      "title": "Stare at the dot for 20 seconds 🌅 #opticalillusion",
-      "desc": "Don't look away… did the sunset turn color? 👀 Tell me in the comments!\n\n#opticalillusion #illusion #braintest #shorts"
+      "video": "28 Stare Test Sunset",
+      "video_id": "5VVlMI0BJqE"
     },
     {
-      "file": "media/yt/30-straw-holes.mp4",
       "date": "Dec 31, 2026",
       "time": "5:00 PM",
-      "title": "How many holes does a straw have? 🥤 #braintest",
-      "desc": "0, 1 or 2? Comment your answer before the reveal 👇\n\n#braintest #debate #riddle #shorts"
+      "video": "30 Straw Holes",
+      "video_id": "mQBm29sLhIg"
     },
     {
-      "file": "media/yt/21-odd-color.mp4",
       "date": "Jan 1, 2027",
       "time": "12:00 PM",
-      "title": "Find the different color in 10 seconds 👁️ #eyetest",
-      "desc": "Can you spot it before the timer runs out? Comment your time! 👇\n\n#eyetest #braintest #puzzle #shorts"
+      "video": "21 Odd Color",
+      "video_id": "Dw-MXvBDDmc"
     },
     {
-      "file": "media/yt/25-two-tables.mp4",
       "date": "Jan 1, 2027",
       "time": "5:00 PM",
-      "title": "Which table top is longer? 🤔 #opticalillusion",
-      "desc": "Top or bottom? Comment your answer, then watch the reveal 😳\n\n#opticalillusion #illusion #braintest #shorts"
+      "video": "25 Two Tables",
+      "video_id": "5n6N1zaD3Zg"
     },
     {
-      "file": "media/yt/29-read-this.mp4",
       "date": "Jan 2, 2027",
       "time": "12:00 PM",
-      "title": "Can you read this? 🧠 #braintest",
-      "desc": "Your brain decodes it in seconds. Comment how fast you read it! 👇\n\n#braintest #challenge #puzzle #shorts"
+      "video": "29 Read This",
+      "video_id": "TYfQ3lWHJLA"
     },
     {
-      "file": "media/yt/26-hidden-triangle.mp4",
       "date": "Jan 2, 2027",
       "time": "5:00 PM",
-      "title": "How many triangles do you see? 🔺 #opticalillusion",
-      "desc": "Comment your answer before the reveal 👇\n\n#opticalillusion #illusion #braintest #shorts"
+      "video": "26 Hidden Triangle",
+      "video_id": "bI6gjpu8DxI"
     },
     {
-      "file": "media/yt/23-next-number.mp4",
       "date": "Jan 3, 2027",
       "time": "12:00 PM",
-      "title": "What's the next number? 🔢 #math",
-      "desc": "2, 6, 12, 20, 30… comment your answer before the reveal 👇\n\n#math #braintest #puzzle #shorts"
+      "video": "23 Next Number",
+      "video_id": "Ow5-NwUnvt0"
     },
     {
-      "file": "media/yt/27-floating-circle.mp4",
       "date": "Jan 3, 2027",
       "time": "5:00 PM",
-      "title": "This circle looks like it’s floating 😵 #opticalillusion",
-      "desc": "Move your eyes around it. Nothing is moving… does it float for you? 👇\n\n#opticalillusion #illusion #braintest #shorts"
+      "video": "27 Floating Circle",
+      "video_id": "3BQFHMdyV50"
     }
   ],
+  "youtube_pending_upload": [],
   "formats_used": [
     "afterimage stare (landscape, beach)",
     "scintillating grid black dots",
@@ -225,9 +217,29 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-20 15:23 CT",
-    "note": "First brain-test Short (06 Pink Dots) went live Dec 20 12:00 PM; ~3.4h of data. Others not yet published.",
+    "checked_at": "2026-12-21 15:25 CT",
+    "note": "Three brain-test Shorts live. Pink Dots and Stare Test have ~27h/~22h of data; Count the Squares ~3.4h. Retention curves not ready yet (up to 2 days).",
     "videos": [
+      {
+        "title": "Stare at the dot for 20 seconds 😳 #opticalillusion",
+        "file": "01 Stare Test",
+        "format": "afterimage stare (landscape)",
+        "video_id": "nHvj-VBWRN8",
+        "published": "Dec 20, 2026 5:00 PM",
+        "length": "0:30",
+        "views": 1058,
+        "engaged_views": 506,
+        "stayed_to_watch_pct": 51.1,
+        "swiped_away_pct": 48.9,
+        "avg_view_duration": "0:24",
+        "comments": 1,
+        "likes": 4,
+        "shares": 0,
+        "subscribers": 0,
+        "unique_viewers": 384,
+        "traffic": "Shorts feed 94%, search 4%",
+        "views_trend": "flat: 1,052 at 14:40 -> 1,058 at 15:25 CT"
+      },
       {
         "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
         "file": "06 Pink Dots",
@@ -235,35 +247,54 @@
         "video_id": "Xg83XToHPmE",
         "published": "Dec 20, 2026 12:00 PM",
         "length": "0:21",
-        "views": 714,
-        "engaged_views": 256,
-        "stayed_to_watch_pct": 43.8,
-        "swiped_away_pct": 56.2,
-        "avg_view_duration": "0:22",
+        "views": 1152,
+        "engaged_views": 447,
+        "stayed_to_watch_pct": 46.8,
+        "swiped_away_pct": 53.2,
+        "avg_view_duration": "0:21",
         "comments": 0,
-        "likes": 3,
+        "likes": 4,
         "shares": 0,
         "subscribers": 0,
-        "traffic": "Shorts feed 95%",
-        "retention_curve": "not ready yet (up to 2 days)"
+        "unique_viewers": 362,
+        "traffic": "Shorts feed 96%",
+        "views_trend": "flat: 1,143 at 14:40 -> 1,152 at 15:25 CT"
+      },
+      {
+        "title": "How many squares do you see? 🤔 (It's not 16) #braintest",
+        "file": "07 Count the Squares",
+        "format": "count the squares 4x4",
+        "video_id": "uoLuzzeXjTk",
+        "published": "Dec 21, 2026 12:00 PM",
+        "length": "0:16",
+        "views": 302,
+        "engaged_views": 110,
+        "stayed_to_watch_pct": 34.6,
+        "swiped_away_pct": 65.4,
+        "avg_view_duration": "0:14",
+        "comments": 0,
+        "likes": 2,
+        "shares": 0,
+        "subscribers": 0,
+        "traffic": "Shorts feed 93%",
+        "views_trend": "112 views in the last 60 min, still climbing"
       },
       {
         "title": "Cat Nap 1",
         "video_id": "cIsfTDtebig",
         "published": "Apr 2, 2025",
         "length": "1:28",
-        "views": 63,
+        "views": 65,
         "stayed_to_watch_pct": 20.2,
-        "swiped_away_pct": 79.8,
-        "avg_view_duration": "0:25",
-        "avg_pct_viewed": 29,
-        "comments": 0,
-        "likes": 0,
-        "traffic": "Shorts feed 88%, search 11%",
         "note": "old off-niche baseline"
       }
     ],
-    "takeaway": "Pink Dots is far ahead of the old baseline: 714 views in 3.4h, 43.8% stayed vs 20% baseline, and avg view duration (0:22) exceeds its length (0:21), so people are replaying the loop. Zero comments so far despite the prompt. Too early to rank formats; next run should compare Dec 20-24 Shorts (stare test, count squares, black dots, Stroop, find the N, spot the difference, straight lines, circles, same color) once each has 48h."
+    "ranking_by_stayed_pct": [
+      "01 Stare Test 51.1%",
+      "06 Pink Dots 46.8%",
+      "07 Count the Squares 34.6%"
+    ],
+    "takeaway": "Experience illusions (stare/afterimage, lilac chaser) keep 47-51% of viewers and hold ~100% average view duration (people replay the loop); the counting puzzle keeps only 35%. Both Dec 20 Shorts plateaued around 1.1K views after ~24h (seed test, not yet pushed wider). Comments remain near zero (1 total). Next batch (Jan 4+): weight toward stare/afterimage tests with new scenes, Troxler fading, motion aftereffect, colour-changing illusions; fewer counting grids; try a stronger first-frame comment prompt that asks a yes/no question viewers can answer in one word."
   },
   "upload_log": [
     {
@@ -275,6 +306,11 @@
       "date": "2026-12-20",
       "attempted": 10,
       "result": "All 10 uploaded and scheduled Dec 25-29 (confirmed 'Video scheduled' for each). 10 remain pending for Dec 30 - Jan 3. No new videos made: queue already covers more than 6 days ahead."
+    },
+    {
+      "date": "2026-12-21",
+      "attempted": 10,
+      "result": "All 10 pending uploaded and scheduled Dec 30 - Jan 3 (confirmed 'Video scheduled' for each). No new videos made: queue covers through Jan 3, 13 days ahead, and this run used the 10-upload daily cap. Next run must make videos for Jan 4 onward."
     }
   ],
   "direction_from_user_session": {
