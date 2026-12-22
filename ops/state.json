@@ -31,37 +31,44 @@
     {
       "date": "Dec 21, 2026",
       "time": "5:00 PM",
-      "video": "02 Black Dots"
+      "video": "02 Black Dots",
+      "video_id": "9hGWdWIp-Uk"
     },
     {
       "date": "Dec 22, 2026",
       "time": "12:00 PM",
-      "video": "08 Say the Color"
+      "video": "08 Say the Color",
+      "video_id": "92PoXvyPwWI"
     },
     {
       "date": "Dec 22, 2026",
       "time": "5:00 PM",
-      "video": "03 Find the N"
+      "video": "03 Find the N",
+      "video_id": "DoFIteRBgr4"
     },
     {
       "date": "Dec 23, 2026",
       "time": "12:00 PM",
-      "video": "09 Spot the Difference"
+      "video": "09 Spot the Difference",
+      "video_id": "vPffiioEF2g"
     },
     {
       "date": "Dec 23, 2026",
       "time": "5:00 PM",
-      "video": "04 Straight Lines"
+      "video": "04 Straight Lines",
+      "video_id": "GIC78Q4R7k4"
     },
     {
       "date": "Dec 24, 2026",
       "time": "12:00 PM",
-      "video": "10 Bigger Circle"
+      "video": "10 Bigger Circle",
+      "video_id": "sAU60UF4v0Y"
     },
     {
       "date": "Dec 24, 2026",
       "time": "5:00 PM",
-      "video": "05 Same Color"
+      "video": "05 Same Color",
+      "video_id": "vomYCVL24nE"
     },
     {
       "date": "Dec 25, 2026",
@@ -217,29 +224,9 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-21 15:25 CT",
-    "note": "Three brain-test Shorts live. Pink Dots and Stare Test have ~27h/~22h of data; Count the Squares ~3.4h. Retention curves not ready yet (up to 2 days).",
+    "checked_at": "2026-12-22 15:25 CT",
+    "note": "Five brain-test Shorts live. Retention curves ready only for Pink Dots and Stare Test.",
     "videos": [
-      {
-        "title": "Stare at the dot for 20 seconds 😳 #opticalillusion",
-        "file": "01 Stare Test",
-        "format": "afterimage stare (landscape)",
-        "video_id": "nHvj-VBWRN8",
-        "published": "Dec 20, 2026 5:00 PM",
-        "length": "0:30",
-        "views": 1058,
-        "engaged_views": 506,
-        "stayed_to_watch_pct": 51.1,
-        "swiped_away_pct": 48.9,
-        "avg_view_duration": "0:24",
-        "comments": 1,
-        "likes": 4,
-        "shares": 0,
-        "subscribers": 0,
-        "unique_viewers": 384,
-        "traffic": "Shorts feed 94%, search 4%",
-        "views_trend": "flat: 1,052 at 14:40 -> 1,058 at 15:25 CT"
-      },
       {
         "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
         "file": "06 Pink Dots",
@@ -247,18 +234,38 @@
         "video_id": "Xg83XToHPmE",
         "published": "Dec 20, 2026 12:00 PM",
         "length": "0:21",
-        "views": 1152,
-        "engaged_views": 447,
-        "stayed_to_watch_pct": 46.8,
-        "swiped_away_pct": 53.2,
+        "views": 1266,
+        "engaged_views": 491,
+        "stayed_to_watch_pct": 45.7,
+        "swiped_away_pct": 54.3,
         "avg_view_duration": "0:21",
+        "avg_pct_viewed": 103,
         "comments": 0,
-        "likes": 4,
+        "likes": 5,
         "shares": 0,
         "subscribers": 0,
-        "unique_viewers": 362,
-        "traffic": "Shorts feed 96%",
-        "views_trend": "flat: 1,143 at 14:40 -> 1,152 at 15:25 CT"
+        "unique_viewers": 400,
+        "traffic": "Shorts feed 95%, search 3%",
+        "views_trend": "1,152 (Dec 21 15:25) -> 1,266: +114 in 24h, slow tail"
+      },
+      {
+        "title": "Stare at the dot for 20 seconds 😳 #opticalillusion",
+        "file": "01 Stare Test",
+        "format": "afterimage stare (landscape)",
+        "video_id": "nHvj-VBWRN8",
+        "published": "Dec 20, 2026 5:00 PM",
+        "length": "0:30",
+        "views": 1250,
+        "engaged_views": 602,
+        "stayed_to_watch_pct": 50.3,
+        "swiped_away_pct": 49.7,
+        "avg_view_duration": "0:24",
+        "avg_pct_viewed": 80,
+        "comments": 1,
+        "likes": 5,
+        "shares": 0,
+        "subscribers": 0,
+        "views_trend": "1,058 -> 1,250: +192 in 24h"
       },
       {
         "title": "How many squares do you see? 🤔 (It's not 16) #braintest",
@@ -267,17 +274,52 @@
         "video_id": "uoLuzzeXjTk",
         "published": "Dec 21, 2026 12:00 PM",
         "length": "0:16",
-        "views": 302,
-        "engaged_views": 110,
-        "stayed_to_watch_pct": 34.6,
-        "swiped_away_pct": 65.4,
+        "views": 1045,
+        "engaged_views": 447,
+        "stayed_to_watch_pct": 46.8,
+        "swiped_away_pct": 53.2,
         "avg_view_duration": "0:14",
-        "comments": 0,
-        "likes": 2,
+        "comments": 4,
+        "likes": 6,
         "shares": 0,
         "subscribers": 0,
-        "traffic": "Shorts feed 93%",
-        "views_trend": "112 views in the last 60 min, still climbing"
+        "views_trend": "302 at 3.4h -> 1,045 at 27h; stayed rate rose 34.6% -> 46.8%; most comments on channel"
+      },
+      {
+        "title": "How many black dots can you see? 👀 #opticalillusion",
+        "file": "02 Black Dots",
+        "format": "scintillating grid black dots",
+        "video_id": "9hGWdWIp-Uk",
+        "published": "Dec 21, 2026 5:00 PM",
+        "length": "0:15",
+        "views": 174,
+        "engaged_views": 60,
+        "stayed_to_watch_pct": 37.3,
+        "swiped_away_pct": 62.7,
+        "avg_view_duration": "0:15",
+        "comments": 1,
+        "likes": 1,
+        "shares": 0,
+        "subscribers": 0,
+        "note": "weakest: only 174 views after 22h; flicker grid also got 0 views on TikTok"
+      },
+      {
+        "title": "Say the COLOR, not the word 🧠 #braintest",
+        "file": "08 Say the Color",
+        "format": "Stroop say the color",
+        "video_id": "92PoXvyPwWI",
+        "published": "Dec 22, 2026 12:00 PM",
+        "length": "0:16",
+        "views": 658,
+        "engaged_views": 491,
+        "stayed_to_watch_pct": 49.6,
+        "swiped_away_pct": 50.4,
+        "avg_view_duration": "0:12",
+        "comments": 0,
+        "likes": 3,
+        "shares": 0,
+        "subscribers": 0,
+        "note": "fastest start: 658 views in 3.4h"
       },
       {
         "title": "Cat Nap 1",
@@ -290,11 +332,20 @@
       }
     ],
     "ranking_by_stayed_pct": [
-      "01 Stare Test 51.1%",
-      "06 Pink Dots 46.8%",
-      "07 Count the Squares 34.6%"
+      "01 Stare Test 50.3%",
+      "08 Say the Color 49.6% (3.4h)",
+      "07 Count the Squares 46.8%",
+      "06 Pink Dots 45.7%",
+      "02 Black Dots 37.3%"
     ],
-    "takeaway": "Experience illusions (stare/afterimage, lilac chaser) keep 47-51% of viewers and hold ~100% average view duration (people replay the loop); the counting puzzle keeps only 35%. Both Dec 20 Shorts plateaued around 1.1K views after ~24h (seed test, not yet pushed wider). Comments remain near zero (1 total). Next batch (Jan 4+): weight toward stare/afterimage tests with new scenes, Troxler fading, motion aftereffect, colour-changing illusions; fewer counting grids; try a stronger first-frame comment prompt that asks a yes/no question viewers can answer in one word."
+    "ranking_by_views": [
+      "06 Pink Dots 1,266 (51h)",
+      "01 Stare Test 1,250 (46h)",
+      "07 Count the Squares 1,045 (27h)",
+      "08 Say the Color 658 (3.4h)",
+      "02 Black Dots 174 (22h)"
+    ],
+    "takeaway": "Stare/afterimage still has the best stayed rate and the most engaged views; Say the Color (Stroop, interactive 'say it out loud') has the fastest start of any Short. Count the Squares recovered from 34.6% to 46.8% stayed and drew 4 of the channel's 6 comments, so puzzles with a debatable answer ('it's not 16') drive comments. Scintillating-grid Black Dots is the clear loser (37.3%, 174 views): avoid flicker/grid illusions. Videos still plateau around 1.1-1.3K (seed audience, not yet pushed wider); no shares or subscribers yet. Next batch (Jan 4+, made Dec 29 run): stare/afterimage with new scenes, more interactive 'do this now' tests like Stroop (e.g. say-the-direction, read-the-shape), a couple of debatable-answer puzzles; no flicker grids."
   },
   "upload_log": [
     {
@@ -311,12 +362,17 @@
       "date": "2026-12-21",
       "attempted": 10,
       "result": "All 10 pending uploaded and scheduled Dec 30 - Jan 3 (confirmed 'Video scheduled' for each). No new videos made: queue covers through Jan 3, 13 days ahead, and this run used the 10-upload daily cap. Next run must make videos for Jan 4 onward."
+    },
+    {
+      "date": "2026-12-22",
+      "attempted": 0,
+      "result": "Nothing pending; schedule already filled through Jan 3 (12 days ahead), so no new videos made. Recorded performance for 5 live Shorts and filled in missing video IDs. First run that must make new videos (for Jan 4+): Dec 29."
     }
   ],
   "direction_from_user_session": {
     "updated": "2026-12-21 14:40 CT",
     "youtube": "Pink Dots 1,143 views / 46.7% stayed; Stare Test 1,052 / 51.0% stayed; Count the Squares 169 views in 2.6h / 34.5% stayed. 'Experience' illusions (stare tests, things that change while you watch) beat puzzles/counting so far.",
     "tiktok": "Stare Test 193 views, 2 comments. Black Dots 0 views after 26h and Find the N 0 views after 2.6h: possibly held back or flagged; avoid flicker-heavy grids for TikTok.",
-    "make_next": "Lean toward experience illusions: more stare/afterimage tests with new scenes, motion aftereffect, Troxler fading, colour-changing illusions. Keep a few puzzles for variety but fewer counting grids."
+    "make_next": "Lean toward experience illusions: more stare/afterimage tests with new scenes, motion aftereffect, Troxler fading, colour-changing illusions. Keep a few puzzles for variety but fewer counting grids. Dec 22 data: add interactive Stroop-style tests and debatable-answer puzzles (most comments); drop flicker grids."
   }
 }
