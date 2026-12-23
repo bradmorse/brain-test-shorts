@@ -224,7 +224,7 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-22 15:25 CT",
+    "checked_at": "2026-12-23 15:24 CT",
     "note": "Five brain-test Shorts live. Retention curves ready only for Pink Dots and Stare Test.",
     "videos": [
       {
@@ -355,6 +355,17 @@
       "01 Stare Test": "1,250 views (no change in 23h)",
       "06 Pink Dots": "1,267 views (+1 in 23h)",
       "takeaway": "Spot the Difference has the best stayed rate on the channel (57.7%) and fastest start; timed find-it formats are working. Dec 20 Shorts have stopped getting views at ~1.25K."
+    },
+    "snapshot_2026-12-23_15:24_CT": {
+      "09 Spot the Difference (vPffiioEF2g, live 3.4h)": "943 views in content list (1.2K on analytics card), 637 engaged, 57.6% stayed / 42.4% swiped, avg 0:17 of 0:17, 4 likes, 0 comments, +1 subscriber (channel's first from a Short), 98% Shorts feed",
+      "03 Find the N (DoFIteRBgr4, live 22h)": "987 views, 497 engaged, 51.6% stayed, avg 0:12 of 0:16, 6 likes, 0 comments",
+      "08 Say the Color (92PoXvyPwWI, live 27h)": "966 views (flat since 14:22), 570 engaged, 50.0% stayed, avg 0:12 of 0:16, 4 likes, 0 comments",
+      "07 Count the Squares (uoLuzzeXjTk)": "1,183 views, 508 engaged, 46.7% stayed, avg 0:14 (90% viewed), 6 likes, 5 comments",
+      "02 Black Dots (9hGWdWIp-Uk)": "281 views, 101 engaged, 39.1% stayed, avg 0:14-0:15 (102%), 3 likes, 1 comment",
+      "01 Stare Test (nHvj-VBWRN8)": "1,250 views, 603 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+      "06 Pink Dots (Xg83XToHPmE)": "1,267 views, 491 engaged, 45.5% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+      "shares_all_shorts": 0,
+      "takeaway": "Spot the Difference leads on stayed rate (57.6%) and earned the first subscriber; timed find-it formats (Spot the Difference, Find the N) are the strongest. Worst: Black Dots (39.1%, 281 views). Dec 20-21 Shorts have plateaued at ~1.2K. No new videos needed this run (schedule full through Jan 3). For the Jan 4+ batch: more timed find-it / spot-the-difference variations, stare tests with new scenes, Stroop-style interactive tests, debatable-answer puzzles; no flicker grids."
     }
   },
   "upload_log": [
@@ -377,6 +388,11 @@
       "date": "2026-12-22",
       "attempted": 0,
       "result": "Nothing pending; schedule already filled through Jan 3 (12 days ahead), so no new videos made. Recorded performance for 5 live Shorts and filled in missing video IDs. First run that must make new videos (for Jan 4+): Dec 29."
+    },
+    {
+      "date": "2026-12-23",
+      "attempted": 0,
+      "result": "Nothing pending; schedule filled through Jan 3 (11 days ahead), so no new videos made. YouTube Studio signed in; all 24 future Shorts show Scheduled. Recorded performance for 7 live Shorts (Straight Lines goes live 5 PM today). Next run that must make videos (for Jan 4+): Dec 29."
     }
   ],
   "direction_from_user_session": {
