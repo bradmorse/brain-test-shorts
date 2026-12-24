@@ -224,8 +224,8 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-23 15:24 CT",
-    "note": "Five brain-test Shorts live. Retention curves ready only for Pink Dots and Stare Test.",
+    "checked_at": "2026-12-24 16:42 CT",
+    "note": "Nine brain-test Shorts live (Same Color goes live 5 PM Dec 24).",
     "videos": [
       {
         "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
@@ -366,6 +366,19 @@
       "06 Pink Dots (Xg83XToHPmE)": "1,267 views, 491 engaged, 45.5% stayed, avg 0:21 (102%), 5 likes, 0 comments",
       "shares_all_shorts": 0,
       "takeaway": "Spot the Difference leads on stayed rate (57.6%) and earned the first subscriber; timed find-it formats (Spot the Difference, Find the N) are the strongest. Worst: Black Dots (39.1%, 281 views). Dec 20-21 Shorts have plateaued at ~1.2K. No new videos needed this run (schedule full through Jan 3). For the Jan 4+ batch: more timed find-it / spot-the-difference variations, stare tests with new scenes, Stroop-style interactive tests, debatable-answer puzzles; no flicker grids."
+    },
+    "snapshot_2026-12-24_16:42_CT": {
+      "10 Bigger Circle (sAU60UF4v0Y, live 4.7h)": "581 views in content list (709 on analytics card), 221 engaged, 28.3% stayed / 71.7% swiped, avg 0:15 of 0:15, 2 likes, 1 comment, 97% Shorts feed; retention curve not ready",
+      "04 Straight Lines (GIC78Q4R7k4, live 24h)": "1,253 views, 588 engaged, 51.0% stayed, avg 0:14 (94%), 1 like, 0 comments",
+      "09 Spot the Difference (vPffiioEF2g, live 29h)": "1,425 views, 715 engaged, 58.6% stayed, avg 0:17 (103%), 7 likes, 0 comments",
+      "03 Find the N (DoFIteRBgr4, live 48h)": "1,340 views, 656 engaged, 51.7% stayed, avg 0:12 (80%), 8 likes, 0 comments",
+      "08 Say the Color (92PoXvyPwWI, live 53h)": "1,177 views, 678 engaged, 49.8% stayed, avg 0:12 (77%), 5 likes, 0 comments",
+      "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+      "07 Count the Squares (uoLuzzeXjTk)": "1,185 views, 508 engaged, 46.6% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+      "01 Stare Test (nHvj-VBWRN8)": "1,256 views, 606 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+      "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 493 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+      "shares_all_shorts": 0,
+      "takeaway": "Spot the Difference is the clear leader (1,425 views, 58.6% stayed, 103% viewed, most likes) and Find the N is second on views (1,340) - timed find-it formats win. Straight Lines (cafe wall) hit 1,253 in 24h at 51% stayed. Weakest: Bigger Circle (Ebbinghaus) 28.3% stayed in its first 4.7h, lowest early rate yet (Count the Squares started at 34.6% and recovered, so recheck), and Black Dots (39.8%, 320 views). Every Short except Black Dots settles at ~1.2-1.4K views; still no shares. Jan 4+ batch (Dec 29 run): lead with timed spot-the-difference / find-it variations and stare tests with new scenes; keep a debatable-answer puzzle for comments; avoid flicker grids, and go light on static 'which is bigger' size illusions until Bigger Circle's numbers settle."
     }
   },
   "upload_log": [
@@ -393,6 +406,11 @@
       "date": "2026-12-23",
       "attempted": 0,
       "result": "Nothing pending; schedule filled through Jan 3 (11 days ahead), so no new videos made. YouTube Studio signed in; all 24 future Shorts show Scheduled. Recorded performance for 7 live Shorts (Straight Lines goes live 5 PM today). Next run that must make videos (for Jan 4+): Dec 29."
+    },
+    {
+      "date": "2026-12-24",
+      "attempted": 0,
+      "result": "Nothing pending; schedule filled through Jan 3 (10 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 21 future Shorts show Scheduled. Recorded performance for 9 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
     }
   ],
   "direction_from_user_session": {
