@@ -224,8 +224,8 @@
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
-    "checked_at": "2026-12-25 15:24 CT",
-    "note": "Eleven brain-test Shorts live (Quick Math goes live 5 PM Dec 25).",
+    "checked_at": "2026-12-26 15:24 CT",
+    "note": "Thirteen brain-test Shorts live (Read Out Loud goes live 5 PM Dec 26).",
     "videos": [
       {
         "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
@@ -334,30 +334,34 @@
     "ranking_by_stayed_pct": [
       "09 Spot the Difference 58.6%",
       "03 Find the N 51.7%",
-      "04 Straight Lines 51.2%",
-      "01 Stare Test 50.2%",
+      "04 Straight Lines 51.0%",
+      "01 Stare Test 50.4%",
       "08 Say the Color 49.8%",
-      "07 Count the Squares 46.6%",
+      "12 Count The Triangles 47.6% (3.4h)",
+      "07 Count the Squares 47.0%",
       "06 Pink Dots 45.7%",
-      "05 Same Color 42.5%",
+      "05 Same Color 43.7%",
       "02 Black Dots 39.8%",
-      "14 Spinning Spiral 33.8% (3.4h)",
-      "10 Bigger Circle 29.2%"
+      "16 Quick Math 36.8%",
+      "14 Spinning Spiral 34.9%",
+      "10 Bigger Circle 30.7%"
     ],
     "ranking_by_views": [
-      "09 Spot the Difference 1,427",
+      "09 Spot the Difference 1,430",
       "03 Find the N 1,339",
-      "04 Straight Lines 1,283",
+      "04 Straight Lines 1,297",
       "06 Pink Dots 1,271",
       "01 Stare Test 1,255",
-      "07 Count the Squares 1,185",
-      "08 Say the Color 1,178",
-      "05 Same Color 919 (22h)",
-      "10 Bigger Circle 767 (27h)",
-      "14 Spinning Spiral 596 list / 844 card (3.4h)",
+      "07 Count the Squares 1,186",
+      "08 Say the Color 1,174",
+      "05 Same Color 1,161",
+      "16 Quick Math 1,108 (22h)",
+      "14 Spinning Spiral 1,036",
+      "10 Bigger Circle 855",
+      "12 Count The Triangles 778 list / 1.0K card (3.4h)",
       "02 Black Dots 320"
     ],
-    "takeaway": "Older Shorts are flat (+0 to +30 views in 24h) at ~1.2-1.4K; none has been pushed past the seed audience yet and there are still no shares or subscribers. Spot the Difference stays the leader (58.6% stayed, 102% viewed). Static size/brightness comparisons are now the weakest group: Bigger Circle settled at 29.2% stayed (worst on the channel) and Same Color at 42.5% / 919 views. Spinning Spiral had the fastest start (844 views in 3.4h) but only 33.8% stayed so far. Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-it variations and stare tests with new scenes first; one debatable-answer puzzle for comments; drop 'which is bigger/darker' size and brightness illusions and flicker grids.",
+    "takeaway": "Spot the Difference still leads (1,430 views, 58.6% stayed). Count the Triangles had a strong start (47.6% stayed, 4 comments in 3.4h): counting puzzles with a debatable answer drive comments (Count the Squares 5, Quick Math 4, Triangles 4). Quick Math earned the channel's first share but only 36.8% stayed. Weakest by stayed rate: Bigger Circle 30.7% and Spinning Spiral 34.9% (long 0:21 motion clip, high swipe). Every Short still plateaus at ~1.0-1.4K; Black Dots stuck at 320. Jan 4+ batch (Dec 29 run): timed find-it / spot-the-difference variations, counting puzzles with a reveal, stare tests with new scenes; avoid size/brightness comparisons, flicker grids and long motion-aftereffect clips.",
     "snapshot_2026-12-23_14:22_CT": {
       "09 Spot the Difference (vPffiioEF2g, live 2.4h)": "854 views, 57.7% stayed, avg 0:17, 0 comments",
       "03 Find the N (DoFIteRBgr4, live 21h)": "927 views, 51.6% stayed, avg 0:12, 0 comments",
@@ -406,6 +410,23 @@
       "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
       "shares_all_shorts": 0,
       "takeaway": "Older Shorts are flat (+0 to +30 views in 24h) at ~1.2-1.4K; none has been pushed past the seed audience yet and there are still no shares or subscribers. Spot the Difference stays the leader (58.6% stayed, 102% viewed). Static size/brightness comparisons are now the weakest group: Bigger Circle settled at 29.2% stayed (worst on the channel) and Same Color at 42.5% / 919 views. Spinning Spiral had the fastest start (844 views in 3.4h) but only 33.8% stayed so far. Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-it variations and stare tests with new scenes first; one debatable-answer puzzle for comments; drop 'which is bigger/darker' size and brightness illusions and flicker grids."
+    },
+    "snapshot_2026-12-26_15:24_CT": {
+      "12 Count The Triangles (n4D1u62ZjBg, live 3.4h)": "778 views in content list (1.0K on analytics card), 457 engaged, 47.6% stayed / 52.4% swiped, avg 0:14 of 0:14, 7 likes, 4 comments, 0 shares, 97% Shorts feed; retention curve not ready",
+      "16 Quick Math (IZ5AsDjNh5E, live 22h)": "1,108 views, 417 engaged, 36.8% stayed / 63.2% swiped, avg 0:13 (80% viewed), 6 likes, 4 comments, 1 share (first share on the channel), 244 unique viewers, 96% Shorts feed; only 3 views in last 60 min",
+      "14 Spinning Spiral (S7NxHx1CWns, live 27h)": "1,036 views, 334 engaged, 34.9% stayed / 65.1% swiped, avg 0:23 (110% viewed), 5 likes, 0 comments",
+      "05 Same Color (vomYCVL24nE, live 46h)": "1,161 views, 531 engaged, 43.7% stayed, avg 0:13 (87%), 3 likes, 1 comment",
+      "10 Bigger Circle (sAU60UF4v0Y, live 51h)": "855 views, 295 engaged, 30.7% stayed / 69.3% swiped, avg 0:15 (101%), 5 likes, 2 comments",
+      "04 Straight Lines (GIC78Q4R7k4)": "1,297 views, 608 engaged, 51.0% stayed, avg 0:14 (93%), 1 like, 0 comments",
+      "09 Spot the Difference (vPffiioEF2g)": "1,430 views, 719 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
+      "03 Find the N (DoFIteRBgr4)": "1,339 views, 656 engaged, 51.7% stayed, avg 0:13 (81%), 8 likes, 0 comments",
+      "08 Say the Color (92PoXvyPwWI)": "1,174 views, 678 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
+      "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+      "07 Count the Squares (uoLuzzeXjTk)": "1,186 views, 507 engaged, 47.0% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+      "01 Stare Test (nHvj-VBWRN8)": "1,255 views, 601 engaged, 50.4% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+      "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+      "shares_all_shorts": 1,
+      "takeaway": "Spot the Difference still leads (1,430 views, 58.6% stayed). Count the Triangles had a strong start (47.6% stayed, 4 comments in 3.4h): counting puzzles with a debatable answer drive comments (Count the Squares 5, Quick Math 4, Triangles 4). Quick Math earned the channel's first share but only 36.8% stayed. Weakest by stayed rate: Bigger Circle 30.7% and Spinning Spiral 34.9% (long 0:21 motion clip, high swipe). Every Short still plateaus at ~1.0-1.4K; Black Dots stuck at 320. Jan 4+ batch (Dec 29 run): timed find-it / spot-the-difference variations, counting puzzles with a reveal, stare tests with new scenes; avoid size/brightness comparisons, flicker grids and long motion-aftereffect clips."
     }
   },
   "upload_log": [
@@ -443,6 +464,11 @@
       "date": "2026-12-25",
       "attempted": 0,
       "result": "Nothing pending; schedule filled through Jan 3 (9 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 19 future Shorts show Scheduled (Quick Math 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 11 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
+    },
+    {
+      "date": "2026-12-26",
+      "attempted": 0,
+      "result": "Nothing pending; schedule filled through Jan 3 (8 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 17 future Shorts show Scheduled (Read Out Loud 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 13 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
     }
   ],
   "direction_from_user_session": {
