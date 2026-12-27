@@ -1,540 +1,568 @@
 {
-  "channel": {
-    "name": "The Eureka Archive",
-    "handle": "@TheEurekaArchive",
-    "previous_name": "Scary Sleeping Stories (renamed Dec 27, 2026)",
-    "studio_url": "https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw",
-    "public_url": "https://www.youtube.com/@TheEurekaArchive",
-    "brand": {
-      "colors": {
-        "background": "#0F3B3A",
-        "circle": "#164B49",
-        "accent_amber": "#FFB627",
-        "text": "#CFE3E1"
-      },
-      "fonts": "DM Serif Display (wordmark), Inter (body)",
-      "logo": "line-art light bulb with rays and a zigzag filament",
-      "files": "media/brand/eureka-archive-{avatar,banner,watermark}.png",
-      "tagline": "Brain teasers, illusions and puzzles from history's great minds",
-      "keywords": "brain teasers, optical illusions, eye test, brain test, puzzles, riddles, illusions, spot the difference, IQ puzzles, history of science, The Eureka Archive",
-      "note": "Name can change only twice per 14 days. Watermark set to show for the entire video. Home tab on (For You first). No links or contact email set."
-    }
-  },
-  "timezone": "America/Chicago",
-  "youtube_slots": [
-    "12:00 PM",
-    "5:00 PM"
-  ],
-  "youtube_daily_upload_limit_note": "Unverified channel: about 10 uploads per rolling 24h. Uploads beyond that fail with 'Daily upload limit reached' and must be retried later.",
-  "youtube_scheduled": [
-    {
-      "date": "Dec 20, 2026",
-      "time": "12:00 PM",
-      "video": "06 Pink Dots",
-      "video_id": "Xg83XToHPmE"
-    },
-    {
-      "date": "Dec 20, 2026",
-      "time": "5:00 PM",
-      "video": "01 Stare Test",
-      "video_id": "nHvj-VBWRN8"
-    },
-    {
-      "date": "Dec 21, 2026",
-      "time": "12:00 PM",
-      "video": "07 Count the Squares",
-      "video_id": "uoLuzzeXjTk"
-    },
-    {
-      "date": "Dec 21, 2026",
-      "time": "5:00 PM",
-      "video": "02 Black Dots",
-      "video_id": "9hGWdWIp-Uk"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "time": "12:00 PM",
-      "video": "08 Say the Color",
-      "video_id": "92PoXvyPwWI"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "time": "5:00 PM",
-      "video": "03 Find the N",
-      "video_id": "DoFIteRBgr4"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "time": "12:00 PM",
-      "video": "09 Spot the Difference",
-      "video_id": "vPffiioEF2g"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "time": "5:00 PM",
-      "video": "04 Straight Lines",
-      "video_id": "GIC78Q4R7k4"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "time": "12:00 PM",
-      "video": "10 Bigger Circle",
-      "video_id": "sAU60UF4v0Y"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "time": "5:00 PM",
-      "video": "05 Same Color",
-      "video_id": "vomYCVL24nE"
-    },
-    {
-      "date": "Dec 25, 2026",
-      "time": "12:00 PM",
-      "video": "14 Spinning Spiral",
-      "video_id": "S7NxHx1CWns"
-    },
-    {
-      "date": "Dec 25, 2026",
-      "time": "5:00 PM",
-      "video": "16 Quick Math",
-      "video_id": "IZ5AsDjNh5E"
-    },
-    {
-      "date": "Dec 26, 2026",
-      "time": "12:00 PM",
-      "video": "12 Count The Triangles",
-      "video_id": "n4D1u62ZjBg"
-    },
-    {
-      "date": "Dec 26, 2026",
-      "time": "5:00 PM",
-      "video": "13 Read Out Loud",
-      "video_id": "ZSdQpydj4Ls"
-    },
-    {
-      "date": "Dec 27, 2026",
-      "time": "12:00 PM",
-      "video": "20 Count The Fs",
-      "video_id": "_FyXH4jXi_E"
-    },
-    {
-      "date": "Dec 27, 2026",
-      "time": "5:00 PM",
-      "video": "11 Longer Line",
-      "video_id": "KZw1LGMbgRU"
-    },
-    {
-      "date": "Dec 28, 2026",
-      "time": "12:00 PM",
-      "video": "18 Stare Test Beach",
-      "video_id": "ibFYEZJpnvw"
-    },
-    {
-      "date": "Dec 28, 2026",
-      "time": "5:00 PM",
-      "video": "15 Find The 6",
-      "video_id": "BTsDHVwx4cg"
-    },
-    {
-      "date": "Dec 29, 2026",
-      "time": "12:00 PM",
-      "video": "17 Which Line Connects",
-      "video_id": "PD8SGzY3U7A"
-    },
-    {
-      "date": "Dec 29, 2026",
-      "time": "5:00 PM",
-      "video": "19 Railroad Bars",
-      "video_id": "i6ept16bR8k"
-    },
-    {
-      "date": "Dec 30, 2026",
-      "time": "12:00 PM",
-      "video": "24 Spinning Rings",
-      "video_id": "yhdEBgUn2oM"
-    },
-    {
-      "date": "Dec 30, 2026",
-      "time": "5:00 PM",
-      "video": "22 Count The Cubes",
-      "video_id": "du-tujIXruo"
-    },
-    {
-      "date": "Dec 31, 2026",
-      "time": "12:00 PM",
-      "video": "28 Stare Test Sunset",
-      "video_id": "5VVlMI0BJqE"
-    },
-    {
-      "date": "Dec 31, 2026",
-      "time": "5:00 PM",
-      "video": "30 Straw Holes",
-      "video_id": "mQBm29sLhIg"
-    },
-    {
-      "date": "Jan 1, 2027",
-      "time": "12:00 PM",
-      "video": "21 Odd Color",
-      "video_id": "Dw-MXvBDDmc"
-    },
-    {
-      "date": "Jan 1, 2027",
-      "time": "5:00 PM",
-      "video": "25 Two Tables",
-      "video_id": "5n6N1zaD3Zg"
-    },
-    {
-      "date": "Jan 2, 2027",
-      "time": "12:00 PM",
-      "video": "29 Read This",
-      "video_id": "TYfQ3lWHJLA"
-    },
-    {
-      "date": "Jan 2, 2027",
-      "time": "5:00 PM",
-      "video": "26 Hidden Triangle",
-      "video_id": "bI6gjpu8DxI"
-    },
-    {
-      "date": "Jan 3, 2027",
-      "time": "12:00 PM",
-      "video": "23 Next Number",
-      "video_id": "Ow5-NwUnvt0"
-    },
-    {
-      "date": "Jan 3, 2027",
-      "time": "5:00 PM",
-      "video": "27 Floating Circle",
-      "video_id": "3BQFHMdyV50"
-    }
-  ],
-  "youtube_pending_upload": [],
-  "formats_used": [
-    "afterimage stare (landscape, beach)",
-    "scintillating grid black dots",
-    "find the odd letter/number (N in Ms, 6 in 9s)",
-    "cafe wall lines",
-    "same-color squares on gradient",
-    "lilac chaser pink dots",
-    "count the squares 4x4",
-    "Stroop say the color",
-    "spot the difference",
-    "Ebbinghaus circles",
-    "Muller-Lyer lines",
-    "count the triangles",
-    "repeated word triangle (Paris in the the spring)",
-    "spinning spiral motion aftereffect",
-    "8÷2(2+2)",
-    "Poggendorff which line connects",
-    "Ponzo railroad bars",
-    "count the F's",
-    "odd color out grid",
-    "count the cubes (isometric, 14)",
-    "next number sequence (42)",
-    "peripheral drift rings (static image looks like it spins)",
-    "Shepard tables",
-    "Kanizsa triangle",
-    "Ouchi floating circle",
-    "stare test sunset",
-    "leetspeak read this",
-    "straw holes debate"
-  ],
-  "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
-  "performance": {
-    "checked_at": "2026-12-26 15:24 CT",
-    "note": "Thirteen brain-test Shorts live (Read Out Loud goes live 5 PM Dec 26).",
-    "videos": [
-      {
-        "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
-        "file": "06 Pink Dots",
-        "format": "lilac chaser pink dots",
-        "video_id": "Xg83XToHPmE",
-        "published": "Dec 20, 2026 12:00 PM",
-        "length": "0:21",
-        "views": 1266,
-        "engaged_views": 491,
-        "stayed_to_watch_pct": 45.7,
-        "swiped_away_pct": 54.3,
-        "avg_view_duration": "0:21",
-        "avg_pct_viewed": 103,
-        "comments": 0,
-        "likes": 5,
-        "shares": 0,
-        "subscribers": 0,
-        "unique_viewers": 400,
-        "traffic": "Shorts feed 95%, search 3%",
-        "views_trend": "1,152 (Dec 21 15:25) -> 1,266: +114 in 24h, slow tail"
-      },
-      {
-        "title": "Stare at the dot for 20 seconds 😳 #opticalillusion",
-        "file": "01 Stare Test",
-        "format": "afterimage stare (landscape)",
-        "video_id": "nHvj-VBWRN8",
-        "published": "Dec 20, 2026 5:00 PM",
-        "length": "0:30",
-        "views": 1250,
-        "engaged_views": 602,
-        "stayed_to_watch_pct": 50.3,
-        "swiped_away_pct": 49.7,
-        "avg_view_duration": "0:24",
-        "avg_pct_viewed": 80,
-        "comments": 1,
-        "likes": 5,
-        "shares": 0,
-        "subscribers": 0,
-        "views_trend": "1,058 -> 1,250: +192 in 24h"
-      },
-      {
-        "title": "How many squares do you see? 🤔 (It's not 16) #braintest",
-        "file": "07 Count the Squares",
-        "format": "count the squares 4x4",
-        "video_id": "uoLuzzeXjTk",
-        "published": "Dec 21, 2026 12:00 PM",
-        "length": "0:16",
-        "views": 1045,
-        "engaged_views": 447,
-        "stayed_to_watch_pct": 46.8,
-        "swiped_away_pct": 53.2,
-        "avg_view_duration": "0:14",
-        "comments": 4,
-        "likes": 6,
-        "shares": 0,
-        "subscribers": 0,
-        "views_trend": "302 at 3.4h -> 1,045 at 27h; stayed rate rose 34.6% -> 46.8%; most comments on channel"
-      },
-      {
-        "title": "How many black dots can you see? 👀 #opticalillusion",
-        "file": "02 Black Dots",
-        "format": "scintillating grid black dots",
-        "video_id": "9hGWdWIp-Uk",
-        "published": "Dec 21, 2026 5:00 PM",
-        "length": "0:15",
-        "views": 174,
-        "engaged_views": 60,
-        "stayed_to_watch_pct": 37.3,
-        "swiped_away_pct": 62.7,
-        "avg_view_duration": "0:15",
-        "comments": 1,
-        "likes": 1,
-        "shares": 0,
-        "subscribers": 0,
-        "note": "weakest: only 174 views after 22h; flicker grid also got 0 views on TikTok"
-      },
-      {
-        "title": "Say the COLOR, not the word 🧠 #braintest",
-        "file": "08 Say the Color",
-        "format": "Stroop say the color",
-        "video_id": "92PoXvyPwWI",
-        "published": "Dec 22, 2026 12:00 PM",
-        "length": "0:16",
-        "views": 658,
-        "engaged_views": 491,
-        "stayed_to_watch_pct": 49.6,
-        "swiped_away_pct": 50.4,
-        "avg_view_duration": "0:12",
-        "comments": 0,
-        "likes": 3,
-        "shares": 0,
-        "subscribers": 0,
-        "note": "fastest start: 658 views in 3.4h"
-      },
-      {
-        "title": "Cat Nap 1",
-        "video_id": "cIsfTDtebig",
-        "published": "Apr 2, 2025",
-        "length": "1:28",
-        "views": 65,
-        "stayed_to_watch_pct": 20.2,
-        "note": "old off-niche baseline"
-      }
-    ],
-    "ranking_by_stayed_pct": [
-      "09 Spot the Difference 58.6%",
-      "03 Find the N 51.7%",
-      "04 Straight Lines 51.0%",
-      "01 Stare Test 50.4%",
-      "08 Say the Color 49.8%",
-      "12 Count The Triangles 47.6% (3.4h)",
-      "07 Count the Squares 47.0%",
-      "06 Pink Dots 45.7%",
-      "05 Same Color 43.7%",
-      "02 Black Dots 39.8%",
-      "16 Quick Math 36.8%",
-      "14 Spinning Spiral 34.9%",
-      "10 Bigger Circle 30.7%"
-    ],
-    "ranking_by_views": [
-      "09 Spot the Difference 1,430",
-      "03 Find the N 1,339",
-      "04 Straight Lines 1,297",
-      "06 Pink Dots 1,271",
-      "01 Stare Test 1,255",
-      "07 Count the Squares 1,186",
-      "08 Say the Color 1,174",
-      "05 Same Color 1,161",
-      "16 Quick Math 1,108 (22h)",
-      "14 Spinning Spiral 1,036",
-      "10 Bigger Circle 855",
-      "12 Count The Triangles 778 list / 1.0K card (3.4h)",
-      "02 Black Dots 320"
-    ],
-    "takeaway": "Spot the Difference still leads (1,430 views, 58.6% stayed). Count the Triangles had a strong start (47.6% stayed, 4 comments in 3.4h): counting puzzles with a debatable answer drive comments (Count the Squares 5, Quick Math 4, Triangles 4). Quick Math earned the channel's first share but only 36.8% stayed. Weakest by stayed rate: Bigger Circle 30.7% and Spinning Spiral 34.9% (long 0:21 motion clip, high swipe). Every Short still plateaus at ~1.0-1.4K; Black Dots stuck at 320. Jan 4+ batch (Dec 29 run): timed find-it / spot-the-difference variations, counting puzzles with a reveal, stare tests with new scenes; avoid size/brightness comparisons, flicker grids and long motion-aftereffect clips.",
-    "snapshot_2026-12-23_14:22_CT": {
-      "09 Spot the Difference (vPffiioEF2g, live 2.4h)": "854 views, 57.7% stayed, avg 0:17, 0 comments",
-      "03 Find the N (DoFIteRBgr4, live 21h)": "927 views, 51.6% stayed, avg 0:12, 0 comments",
-      "08 Say the Color (live 26h)": "966 views, 50.0% stayed, avg 0:12, 0 comments",
-      "07 Count the Squares": "1,183 views, 5 comments",
-      "02 Black Dots": "277 views, 1 comment",
-      "01 Stare Test": "1,250 views (no change in 23h)",
-      "06 Pink Dots": "1,267 views (+1 in 23h)",
-      "takeaway": "Spot the Difference has the best stayed rate on the channel (57.7%) and fastest start; timed find-it formats are working. Dec 20 Shorts have stopped getting views at ~1.25K."
-    },
-    "snapshot_2026-12-23_15:24_CT": {
-      "09 Spot the Difference (vPffiioEF2g, live 3.4h)": "943 views in content list (1.2K on analytics card), 637 engaged, 57.6% stayed / 42.4% swiped, avg 0:17 of 0:17, 4 likes, 0 comments, +1 subscriber (channel's first from a Short), 98% Shorts feed",
-      "03 Find the N (DoFIteRBgr4, live 22h)": "987 views, 497 engaged, 51.6% stayed, avg 0:12 of 0:16, 6 likes, 0 comments",
-      "08 Say the Color (92PoXvyPwWI, live 27h)": "966 views (flat since 14:22), 570 engaged, 50.0% stayed, avg 0:12 of 0:16, 4 likes, 0 comments",
-      "07 Count the Squares (uoLuzzeXjTk)": "1,183 views, 508 engaged, 46.7% stayed, avg 0:14 (90% viewed), 6 likes, 5 comments",
-      "02 Black Dots (9hGWdWIp-Uk)": "281 views, 101 engaged, 39.1% stayed, avg 0:14-0:15 (102%), 3 likes, 1 comment",
-      "01 Stare Test (nHvj-VBWRN8)": "1,250 views, 603 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
-      "06 Pink Dots (Xg83XToHPmE)": "1,267 views, 491 engaged, 45.5% stayed, avg 0:21 (102%), 5 likes, 0 comments",
-      "shares_all_shorts": 0,
-      "takeaway": "Spot the Difference leads on stayed rate (57.6%) and earned the first subscriber; timed find-it formats (Spot the Difference, Find the N) are the strongest. Worst: Black Dots (39.1%, 281 views). Dec 20-21 Shorts have plateaued at ~1.2K. No new videos needed this run (schedule full through Jan 3). For the Jan 4+ batch: more timed find-it / spot-the-difference variations, stare tests with new scenes, Stroop-style interactive tests, debatable-answer puzzles; no flicker grids."
-    },
-    "snapshot_2026-12-24_16:42_CT": {
-      "10 Bigger Circle (sAU60UF4v0Y, live 4.7h)": "581 views in content list (709 on analytics card), 221 engaged, 28.3% stayed / 71.7% swiped, avg 0:15 of 0:15, 2 likes, 1 comment, 97% Shorts feed; retention curve not ready",
-      "04 Straight Lines (GIC78Q4R7k4, live 24h)": "1,253 views, 588 engaged, 51.0% stayed, avg 0:14 (94%), 1 like, 0 comments",
-      "09 Spot the Difference (vPffiioEF2g, live 29h)": "1,425 views, 715 engaged, 58.6% stayed, avg 0:17 (103%), 7 likes, 0 comments",
-      "03 Find the N (DoFIteRBgr4, live 48h)": "1,340 views, 656 engaged, 51.7% stayed, avg 0:12 (80%), 8 likes, 0 comments",
-      "08 Say the Color (92PoXvyPwWI, live 53h)": "1,177 views, 678 engaged, 49.8% stayed, avg 0:12 (77%), 5 likes, 0 comments",
-      "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
-      "07 Count the Squares (uoLuzzeXjTk)": "1,185 views, 508 engaged, 46.6% stayed, avg 0:14 (90%), 6 likes, 5 comments",
-      "01 Stare Test (nHvj-VBWRN8)": "1,256 views, 606 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
-      "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 493 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
-      "shares_all_shorts": 0,
-      "takeaway": "Spot the Difference is the clear leader (1,425 views, 58.6% stayed, 103% viewed, most likes) and Find the N is second on views (1,340) - timed find-it formats win. Straight Lines (cafe wall) hit 1,253 in 24h at 51% stayed. Weakest: Bigger Circle (Ebbinghaus) 28.3% stayed in its first 4.7h, lowest early rate yet (Count the Squares started at 34.6% and recovered, so recheck), and Black Dots (39.8%, 320 views). Every Short except Black Dots settles at ~1.2-1.4K views; still no shares. Jan 4+ batch (Dec 29 run): lead with timed spot-the-difference / find-it variations and stare tests with new scenes; keep a debatable-answer puzzle for comments; avoid flicker grids, and go light on static 'which is bigger' size illusions until Bigger Circle's numbers settle."
-    },
-    "snapshot_2026-12-25_15:24_CT": {
-      "14 Spinning Spiral (S7NxHx1CWns, live 3.4h)": "596 views in content list (844 on analytics card), 251 engaged, 33.8% stayed / 66.2% swiped, avg 0:22 of 0:21, 4 likes, 0 comments, 93% Shorts feed; 273 views in last 60 min, still climbing; retention curve not ready",
-      "05 Same Color (vomYCVL24nE, live 22h)": "919 views, 416 engaged, 42.5% stayed, avg 0:13 (89%), 1 like, 1 comment",
-      "10 Bigger Circle (sAU60UF4v0Y, live 27h)": "767 views, 259 engaged, 29.2% stayed / 70.8% swiped, avg 0:15 (103%), 4 likes, 1 comment - did not recover",
-      "04 Straight Lines (GIC78Q4R7k4)": "1,283 views, 604 engaged, 51.2% stayed, avg 0:14 (94%), 1 like, 0 comments",
-      "09 Spot the Difference (vPffiioEF2g)": "1,427 views, 717 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
-      "03 Find the N (DoFIteRBgr4)": "1,339 views, 656 engaged, 51.7% stayed, avg 0:13 (81%), 8 likes, 0 comments",
-      "08 Say the Color (92PoXvyPwWI)": "1,178 views, 678 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
-      "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
-      "07 Count the Squares (uoLuzzeXjTk)": "1,185 views, 508 engaged, 46.6% stayed, avg 0:14 (90%), 6 likes, 5 comments",
-      "01 Stare Test (nHvj-VBWRN8)": "1,255 views, 601 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
-      "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
-      "shares_all_shorts": 0,
-      "takeaway": "Older Shorts are flat (+0 to +30 views in 24h) at ~1.2-1.4K; none has been pushed past the seed audience yet and there are still no shares or subscribers. Spot the Difference stays the leader (58.6% stayed, 102% viewed). Static size/brightness comparisons are now the weakest group: Bigger Circle settled at 29.2% stayed (worst on the channel) and Same Color at 42.5% / 919 views. Spinning Spiral had the fastest start (844 views in 3.4h) but only 33.8% stayed so far. Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-it variations and stare tests with new scenes first; one debatable-answer puzzle for comments; drop 'which is bigger/darker' size and brightness illusions and flicker grids."
-    },
-    "snapshot_2026-12-26_15:24_CT": {
-      "12 Count The Triangles (n4D1u62ZjBg, live 3.4h)": "778 views in content list (1.0K on analytics card), 457 engaged, 47.6% stayed / 52.4% swiped, avg 0:14 of 0:14, 7 likes, 4 comments, 0 shares, 97% Shorts feed; retention curve not ready",
-      "16 Quick Math (IZ5AsDjNh5E, live 22h)": "1,108 views, 417 engaged, 36.8% stayed / 63.2% swiped, avg 0:13 (80% viewed), 6 likes, 4 comments, 1 share (first share on the channel), 244 unique viewers, 96% Shorts feed; only 3 views in last 60 min",
-      "14 Spinning Spiral (S7NxHx1CWns, live 27h)": "1,036 views, 334 engaged, 34.9% stayed / 65.1% swiped, avg 0:23 (110% viewed), 5 likes, 0 comments",
-      "05 Same Color (vomYCVL24nE, live 46h)": "1,161 views, 531 engaged, 43.7% stayed, avg 0:13 (87%), 3 likes, 1 comment",
-      "10 Bigger Circle (sAU60UF4v0Y, live 51h)": "855 views, 295 engaged, 30.7% stayed / 69.3% swiped, avg 0:15 (101%), 5 likes, 2 comments",
-      "04 Straight Lines (GIC78Q4R7k4)": "1,297 views, 608 engaged, 51.0% stayed, avg 0:14 (93%), 1 like, 0 comments",
-      "09 Spot the Difference (vPffiioEF2g)": "1,430 views, 719 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
-      "03 Find the N (DoFIteRBgr4)": "1,339 views, 656 engaged, 51.7% stayed, avg 0:13 (81%), 8 likes, 0 comments",
-      "08 Say the Color (92PoXvyPwWI)": "1,174 views, 678 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
-      "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
-      "07 Count the Squares (uoLuzzeXjTk)": "1,186 views, 507 engaged, 47.0% stayed, avg 0:14 (90%), 6 likes, 5 comments",
-      "01 Stare Test (nHvj-VBWRN8)": "1,255 views, 601 engaged, 50.4% stayed, avg 0:24 (80%), 5 likes, 1 comment",
-      "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
-      "shares_all_shorts": 1,
-      "takeaway": "Spot the Difference still leads (1,430 views, 58.6% stayed). Count the Triangles had a strong start (47.6% stayed, 4 comments in 3.4h): counting puzzles with a debatable answer drive comments (Count the Squares 5, Quick Math 4, Triangles 4). Quick Math earned the channel's first share but only 36.8% stayed. Weakest by stayed rate: Bigger Circle 30.7% and Spinning Spiral 34.9% (long 0:21 motion clip, high swipe). Every Short still plateaus at ~1.0-1.4K; Black Dots stuck at 320. Jan 4+ batch (Dec 29 run): timed find-it / spot-the-difference variations, counting puzzles with a reveal, stare tests with new scenes; avoid size/brightness comparisons, flicker grids and long motion-aftereffect clips."
-    },
-    "snapshot_2026-12-27_13:10_CT": {
-      "09 Spot the Difference": "1,433 views, 58.6% stayed, avg 0:17 (102%), 0 comments",
-      "03 Find the N": "1,339 views",
-      "04 Straight Lines": "1,308 views, 51.0% stayed, avg 0:14, 0 comments",
-      "06 Pink Dots": "1,271 views",
-      "01 Stare Test": "1,255 views, 1 comment",
-      "16 Quick Math 8÷2(2+2)": "1,230 views, 38.0% stayed, avg 0:13, 4 comments",
-      "14 Spinning Spiral": "1,197 views, 35.4% stayed, avg 0:22 (108%), 0 comments",
-      "07 Count the Squares": "1,186 views, 5 comments",
-      "08 Say the Color": "1,174 views",
-      "05 Same Color": "1,163 views, 43.6% stayed, avg 0:13, 1 comment",
-      "12 Count the Triangles": "1,047 views in ~25h, 47.6% stayed, avg 0:14 (104%), 5 comments",
-      "10 Bigger Circle": "855 views, 30.7% stayed, avg 0:15, 2 comments",
-      "13 Read Out Loud": "335 views in ~20h, 27.6% stayed, avg 0:11, 0 comments",
-      "02 Black Dots": "320 views, 1 comment",
-      "20 Count the Fs": "66 views in 1h10m, 11.1% stayed (too early to judge)",
-      "takeaway": "Every Short still caps at ~1.2-1.4K (seed audience only; none pushed wider, 0 shares, 0 subs). Best viewed rate: Spot the Difference 58.6%, then Straight Lines 51%, Stare Test 50%. Most comments: counting/debate puzzles (Triangles 5, Squares 5, 8÷2(2+2) 4). Weakest: Read Out Loud 27.6% / 335 views, Bigger Circle 30.7%, Black Dots, Spiral 35.4% (though Spiral is watched in full). For Jan 4+: more timed spot-the-difference/find-it, lines-style illusions with a clear yes/no, counting puzzles for comments; drop text-reading tricks and Ebbinghaus-style size comparisons."
-    }
-  },
-  "upload_log": [
-    {
-      "date": "2026-12-19",
-      "attempted": 10,
-      "result": "All 10 pending files rejected with 'Daily upload limit reached' (previous batch of 10 was uploaded within the last 24h). No drafts created; left in youtube_pending_upload."
-    },
-    {
-      "date": "2026-12-20",
-      "attempted": 10,
-      "result": "All 10 uploaded and scheduled Dec 25-29 (confirmed 'Video scheduled' for each). 10 remain pending for Dec 30 - Jan 3. No new videos made: queue already covers more than 6 days ahead."
-    },
-    {
-      "date": "2026-12-21",
-      "attempted": 10,
-      "result": "All 10 pending uploaded and scheduled Dec 30 - Jan 3 (confirmed 'Video scheduled' for each). No new videos made: queue covers through Jan 3, 13 days ahead, and this run used the 10-upload daily cap. Next run must make videos for Jan 4 onward."
-    },
-    {
-      "date": "2026-12-22",
-      "attempted": 0,
-      "result": "Nothing pending; schedule already filled through Jan 3 (12 days ahead), so no new videos made. Recorded performance for 5 live Shorts and filled in missing video IDs. First run that must make new videos (for Jan 4+): Dec 29."
-    },
-    {
-      "date": "2026-12-23",
-      "attempted": 0,
-      "result": "Nothing pending; schedule filled through Jan 3 (11 days ahead), so no new videos made. YouTube Studio signed in; all 24 future Shorts show Scheduled. Recorded performance for 7 live Shorts (Straight Lines goes live 5 PM today). Next run that must make videos (for Jan 4+): Dec 29."
-    },
-    {
-      "date": "2026-12-24",
-      "attempted": 0,
-      "result": "Nothing pending; schedule filled through Jan 3 (10 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 21 future Shorts show Scheduled. Recorded performance for 9 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
-    },
-    {
-      "date": "2026-12-25",
-      "attempted": 0,
-      "result": "Nothing pending; schedule filled through Jan 3 (9 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 19 future Shorts show Scheduled (Quick Math 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 11 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
-    },
-    {
-      "date": "2026-12-26",
-      "attempted": 0,
-      "result": "Nothing pending; schedule filled through Jan 3 (8 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 17 future Shorts show Scheduled (Read Out Loud 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 13 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
-    }
-  ],
-  "direction_from_user_session": {
-    "updated": "2026-12-21 14:40 CT",
-    "youtube": "Pink Dots 1,143 views / 46.7% stayed; Stare Test 1,052 / 51.0% stayed; Count the Squares 169 views in 2.6h / 34.5% stayed. 'Experience' illusions (stare tests, things that change while you watch) beat puzzles/counting so far.",
-    "tiktok": "Stare Test 193 views, 2 comments. Black Dots 0 views after 26h and Find the N 0 views after 2.6h: possibly held back or flagged; avoid flicker-heavy grids for TikTok.",
-    "make_next": "Lean toward experience illusions: more stare/afterimage tests with new scenes, motion aftereffect, Troxler fading, colour-changing illusions. Keep a few puzzles for variety but fewer counting grids. Dec 22 data: add interactive Stroop-style tests and debatable-answer puzzles (most comments); drop flicker grids."
-  },
-  "long_form": {
-    "narrator": {
-      "engine": "Kokoro-82M (Apache-2.0)",
-      "voice": "am_michael (US male)",
-      "chosen": "2026-12-27",
-      "setup": "Python 3.12 venv; pip install kokoro soundfile; English spaCy model wheel from huggingface.co/spacy/en_core_web_sm (rename to en_core_web_sm-3.7.1-py3-none-any.whl); uninstall spacy-curated-transformers; set HF_HUB_DISABLE_XET=1. Spell tricky names phonetically."
-    },
-    "limits": "Phone verified Dec 27, 2026: intermediate features enabled (videos over 15 min, custom thumbnails, live). Advanced features (higher daily upload limit, monetization application) show 'Eligible' but are not enabled; the user would enable them via ID/video verification.",
-    "topic_research_2026-12-27": {
-      "method": "YouTube search, videos only, top 12 results per topic: median views and number of videos from the last 2 years with 1M+ views.",
-      "strong": {
-        "how the pyramids were built": "5 recent 1M+ (12.9M DamiLee 10mo, 5.2M fern, 5.2M Uncharted Mysteries, 4.2M Joe Bartolozzi); median 4.2M",
-        "Dyatlov Pass solved": "4 recent 1M+ (2.4M Brew, 1.7M SciShow, 1.6M DarkFind); median 1.6M",
-        "lost colony of Roanoke": "3 recent 1M+ (2.5M First Humans 8mo, 2.3M Miniminuteman, 1.3M Brew); median 2.3M",
-        "ancient Roman engineering / concrete": "5.7M Lost in Time 1y, 1.5M Timeline",
-        "Library of Alexandria": "3.3M Nils History 3mo, 1.6M Luke Reagan",
-        "Gobekli Tepe": "3 recent 1M+ (1.8M Lex Clips, 1.5M NOVA)",
-        "ancient technology ahead of its time": "8.4M Professor Historian 7mo, 1.0M Lost in Time (avoid ancient-aliens framing)",
-        "Leonardo da Vinci": "7.1M bridge video 2y, 1.9M Lost in Time",
-        "Kryptos": "9.5M LEMMiNO 2y; K4 plaintext found in Smithsonian archive Sept 2025 (discovered, not cryptanalytically solved); archive sold for $963,000 at RR Auction Nov 2025"
-      },
-      "weak": "Voynich, Antikythera (old hits only), Tesla vs Edison, Semmelweis, Beale ciphers, Archimedes death ray, Oak Island, history of optical illusions, Bletchley Park, Mary Celeste",
-      "pattern": "'Finally solved / what really happened' framing pulls millions in 2025-26; faceless narrated channels (First Humans, Lost in Time, Brew, Nils History, fern) win, typically 12-50 min."
-    }
+ "channel": {
+  "name": "The Eureka Archive",
+  "handle": "@TheEurekaArchive",
+  "previous_name": "Scary Sleeping Stories (renamed Dec 27, 2026)",
+  "studio_url": "https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw",
+  "public_url": "https://www.youtube.com/@TheEurekaArchive",
+  "brand": {
+   "colors": {
+    "background": "#0F3B3A",
+    "circle": "#164B49",
+    "accent_amber": "#FFB627",
+    "text": "#CFE3E1"
+   },
+   "fonts": "DM Serif Display (wordmark), Inter (body)",
+   "logo": "line-art light bulb with rays and a zigzag filament",
+   "files": "media/brand/eureka-archive-{avatar,banner,watermark}.png",
+   "tagline": "Brain teasers, illusions and puzzles from history's great minds",
+   "keywords": "brain teasers, optical illusions, eye test, brain test, puzzles, riddles, illusions, spot the difference, IQ puzzles, history of science, The Eureka Archive",
+   "note": "Name can change only twice per 14 days. Watermark set to show for the entire video. Home tab on (For You first). No links or contact email set."
   }
+ },
+ "timezone": "America/Chicago",
+ "youtube_slots": [
+  "12:00 PM",
+  "5:00 PM"
+ ],
+ "youtube_daily_upload_limit_note": "Unverified channel: about 10 uploads per rolling 24h. Uploads beyond that fail with 'Daily upload limit reached' and must be retried later.",
+ "youtube_scheduled": [
+  {
+   "date": "Dec 20, 2026",
+   "time": "12:00 PM",
+   "video": "06 Pink Dots",
+   "video_id": "Xg83XToHPmE"
+  },
+  {
+   "date": "Dec 20, 2026",
+   "time": "5:00 PM",
+   "video": "01 Stare Test",
+   "video_id": "nHvj-VBWRN8"
+  },
+  {
+   "date": "Dec 21, 2026",
+   "time": "12:00 PM",
+   "video": "07 Count the Squares",
+   "video_id": "uoLuzzeXjTk"
+  },
+  {
+   "date": "Dec 21, 2026",
+   "time": "5:00 PM",
+   "video": "02 Black Dots",
+   "video_id": "9hGWdWIp-Uk"
+  },
+  {
+   "date": "Dec 22, 2026",
+   "time": "12:00 PM",
+   "video": "08 Say the Color",
+   "video_id": "92PoXvyPwWI"
+  },
+  {
+   "date": "Dec 22, 2026",
+   "time": "5:00 PM",
+   "video": "03 Find the N",
+   "video_id": "DoFIteRBgr4"
+  },
+  {
+   "date": "Dec 23, 2026",
+   "time": "12:00 PM",
+   "video": "09 Spot the Difference",
+   "video_id": "vPffiioEF2g"
+  },
+  {
+   "date": "Dec 23, 2026",
+   "time": "5:00 PM",
+   "video": "04 Straight Lines",
+   "video_id": "GIC78Q4R7k4"
+  },
+  {
+   "date": "Dec 24, 2026",
+   "time": "12:00 PM",
+   "video": "10 Bigger Circle",
+   "video_id": "sAU60UF4v0Y"
+  },
+  {
+   "date": "Dec 24, 2026",
+   "time": "5:00 PM",
+   "video": "05 Same Color",
+   "video_id": "vomYCVL24nE"
+  },
+  {
+   "date": "Dec 25, 2026",
+   "time": "12:00 PM",
+   "video": "14 Spinning Spiral",
+   "video_id": "S7NxHx1CWns"
+  },
+  {
+   "date": "Dec 25, 2026",
+   "time": "5:00 PM",
+   "video": "16 Quick Math",
+   "video_id": "IZ5AsDjNh5E"
+  },
+  {
+   "date": "Dec 26, 2026",
+   "time": "12:00 PM",
+   "video": "12 Count The Triangles",
+   "video_id": "n4D1u62ZjBg"
+  },
+  {
+   "date": "Dec 26, 2026",
+   "time": "5:00 PM",
+   "video": "13 Read Out Loud",
+   "video_id": "ZSdQpydj4Ls"
+  },
+  {
+   "date": "Dec 27, 2026",
+   "time": "12:00 PM",
+   "video": "20 Count The Fs",
+   "video_id": "_FyXH4jXi_E"
+  },
+  {
+   "date": "Dec 27, 2026",
+   "time": "5:00 PM",
+   "video": "11 Longer Line",
+   "video_id": "KZw1LGMbgRU"
+  },
+  {
+   "date": "Dec 28, 2026",
+   "time": "12:00 PM",
+   "video": "18 Stare Test Beach",
+   "video_id": "ibFYEZJpnvw"
+  },
+  {
+   "date": "Dec 28, 2026",
+   "time": "5:00 PM",
+   "video": "15 Find The 6",
+   "video_id": "BTsDHVwx4cg"
+  },
+  {
+   "date": "Dec 29, 2026",
+   "time": "12:00 PM",
+   "video": "17 Which Line Connects",
+   "video_id": "PD8SGzY3U7A"
+  },
+  {
+   "date": "Dec 29, 2026",
+   "time": "5:00 PM",
+   "video": "19 Railroad Bars",
+   "video_id": "i6ept16bR8k"
+  },
+  {
+   "date": "Dec 30, 2026",
+   "time": "12:00 PM",
+   "video": "24 Spinning Rings",
+   "video_id": "yhdEBgUn2oM"
+  },
+  {
+   "date": "Dec 30, 2026",
+   "time": "5:00 PM",
+   "video": "22 Count The Cubes",
+   "video_id": "du-tujIXruo"
+  },
+  {
+   "date": "Dec 31, 2026",
+   "time": "12:00 PM",
+   "video": "28 Stare Test Sunset",
+   "video_id": "5VVlMI0BJqE"
+  },
+  {
+   "date": "Dec 31, 2026",
+   "time": "5:00 PM",
+   "video": "30 Straw Holes",
+   "video_id": "mQBm29sLhIg"
+  },
+  {
+   "date": "Jan 1, 2027",
+   "time": "12:00 PM",
+   "video": "21 Odd Color",
+   "video_id": "Dw-MXvBDDmc"
+  },
+  {
+   "date": "Jan 1, 2027",
+   "time": "5:00 PM",
+   "video": "25 Two Tables",
+   "video_id": "5n6N1zaD3Zg"
+  },
+  {
+   "date": "Jan 2, 2027",
+   "time": "12:00 PM",
+   "video": "29 Read This",
+   "video_id": "TYfQ3lWHJLA"
+  },
+  {
+   "date": "Jan 2, 2027",
+   "time": "5:00 PM",
+   "video": "26 Hidden Triangle",
+   "video_id": "bI6gjpu8DxI"
+  },
+  {
+   "date": "Jan 3, 2027",
+   "time": "12:00 PM",
+   "video": "23 Next Number",
+   "video_id": "Ow5-NwUnvt0"
+  },
+  {
+   "date": "Jan 3, 2027",
+   "time": "5:00 PM",
+   "video": "27 Floating Circle",
+   "video_id": "3BQFHMdyV50"
+  }
+ ],
+ "youtube_pending_upload": [],
+ "formats_used": [
+  "afterimage stare (landscape, beach)",
+  "scintillating grid black dots",
+  "find the odd letter/number (N in Ms, 6 in 9s)",
+  "cafe wall lines",
+  "same-color squares on gradient",
+  "lilac chaser pink dots",
+  "count the squares 4x4",
+  "Stroop say the color",
+  "spot the difference",
+  "Ebbinghaus circles",
+  "Muller-Lyer lines",
+  "count the triangles",
+  "repeated word triangle (Paris in the the spring)",
+  "spinning spiral motion aftereffect",
+  "8÷2(2+2)",
+  "Poggendorff which line connects",
+  "Ponzo railroad bars",
+  "count the F's",
+  "odd color out grid",
+  "count the cubes (isometric, 14)",
+  "next number sequence (42)",
+  "peripheral drift rings (static image looks like it spins)",
+  "Shepard tables",
+  "Kanizsa triangle",
+  "Ouchi floating circle",
+  "stare test sunset",
+  "leetspeak read this",
+  "straw holes debate"
+ ],
+ "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
+ "performance": {
+  "checked_at": "2026-12-27 15:30 CT",
+  "note": "Fifteen brain-test Shorts live (Longer Line goes live 5 PM Dec 27).",
+  "videos": [
+   {
+    "title": "Stare at the cross… the pink dots disappear 😳 #opticalillusion",
+    "file": "06 Pink Dots",
+    "format": "lilac chaser pink dots",
+    "video_id": "Xg83XToHPmE",
+    "published": "Dec 20, 2026 12:00 PM",
+    "length": "0:21",
+    "views": 1266,
+    "engaged_views": 491,
+    "stayed_to_watch_pct": 45.7,
+    "swiped_away_pct": 54.3,
+    "avg_view_duration": "0:21",
+    "avg_pct_viewed": 103,
+    "comments": 0,
+    "likes": 5,
+    "shares": 0,
+    "subscribers": 0,
+    "unique_viewers": 400,
+    "traffic": "Shorts feed 95%, search 3%",
+    "views_trend": "1,152 (Dec 21 15:25) -> 1,266: +114 in 24h, slow tail"
+   },
+   {
+    "title": "Stare at the dot for 20 seconds 😳 #opticalillusion",
+    "file": "01 Stare Test",
+    "format": "afterimage stare (landscape)",
+    "video_id": "nHvj-VBWRN8",
+    "published": "Dec 20, 2026 5:00 PM",
+    "length": "0:30",
+    "views": 1250,
+    "engaged_views": 602,
+    "stayed_to_watch_pct": 50.3,
+    "swiped_away_pct": 49.7,
+    "avg_view_duration": "0:24",
+    "avg_pct_viewed": 80,
+    "comments": 1,
+    "likes": 5,
+    "shares": 0,
+    "subscribers": 0,
+    "views_trend": "1,058 -> 1,250: +192 in 24h"
+   },
+   {
+    "title": "How many squares do you see? 🤔 (It's not 16) #braintest",
+    "file": "07 Count the Squares",
+    "format": "count the squares 4x4",
+    "video_id": "uoLuzzeXjTk",
+    "published": "Dec 21, 2026 12:00 PM",
+    "length": "0:16",
+    "views": 1045,
+    "engaged_views": 447,
+    "stayed_to_watch_pct": 46.8,
+    "swiped_away_pct": 53.2,
+    "avg_view_duration": "0:14",
+    "comments": 4,
+    "likes": 6,
+    "shares": 0,
+    "subscribers": 0,
+    "views_trend": "302 at 3.4h -> 1,045 at 27h; stayed rate rose 34.6% -> 46.8%; most comments on channel"
+   },
+   {
+    "title": "How many black dots can you see? 👀 #opticalillusion",
+    "file": "02 Black Dots",
+    "format": "scintillating grid black dots",
+    "video_id": "9hGWdWIp-Uk",
+    "published": "Dec 21, 2026 5:00 PM",
+    "length": "0:15",
+    "views": 174,
+    "engaged_views": 60,
+    "stayed_to_watch_pct": 37.3,
+    "swiped_away_pct": 62.7,
+    "avg_view_duration": "0:15",
+    "comments": 1,
+    "likes": 1,
+    "shares": 0,
+    "subscribers": 0,
+    "note": "weakest: only 174 views after 22h; flicker grid also got 0 views on TikTok"
+   },
+   {
+    "title": "Say the COLOR, not the word 🧠 #braintest",
+    "file": "08 Say the Color",
+    "format": "Stroop say the color",
+    "video_id": "92PoXvyPwWI",
+    "published": "Dec 22, 2026 12:00 PM",
+    "length": "0:16",
+    "views": 658,
+    "engaged_views": 491,
+    "stayed_to_watch_pct": 49.6,
+    "swiped_away_pct": 50.4,
+    "avg_view_duration": "0:12",
+    "comments": 0,
+    "likes": 3,
+    "shares": 0,
+    "subscribers": 0,
+    "note": "fastest start: 658 views in 3.4h"
+   },
+   {
+    "title": "Cat Nap 1",
+    "video_id": "cIsfTDtebig",
+    "published": "Apr 2, 2025",
+    "length": "1:28",
+    "views": 65,
+    "stayed_to_watch_pct": 20.2,
+    "note": "old off-niche baseline"
+   }
+  ],
+  "ranking_by_stayed_pct": [
+   "09 Spot the Difference 58.6%",
+   "03 Find the N 52.0%",
+   "04 Straight Lines 51.0%",
+   "01 Stare Test 50.4%",
+   "08 Say the Color 49.8%",
+   "12 Count The Triangles 47.6%",
+   "07 Count the Squares 47.1%",
+   "06 Pink Dots 45.7%",
+   "05 Same Color 43.6%",
+   "02 Black Dots 40.0%",
+   "16 Quick Math 38.0%",
+   "14 Spinning Spiral 35.4%",
+   "10 Bigger Circle 30.7%",
+   "13 Read Out Loud 27.6%",
+   "20 Count the Fs 11.7% (3.4h)"
+  ],
+  "ranking_by_views": [
+   "09 Spot the Difference 1,433",
+   "03 Find the N 1,339",
+   "04 Straight Lines 1,309",
+   "06 Pink Dots 1,271",
+   "01 Stare Test 1,256",
+   "16 Quick Math 1,234",
+   "14 Spinning Spiral 1,197",
+   "07 Count the Squares 1,186",
+   "08 Say the Color 1,174",
+   "05 Same Color 1,163",
+   "12 Count The Triangles 1,048",
+   "10 Bigger Circle 855",
+   "13 Read Out Loud 347",
+   "02 Black Dots 320",
+   "20 Count the Fs 68 (3.4h)"
+  ],
+  "takeaway": "No movement on older Shorts (all flat at ~1.2-1.4K, seed audience only). Best: Spot the Difference 58.6% stayed / 1,433 views, then Find the N 52.0%, Straight Lines 51.0%, Stare Test 50.4%. Worst: Count the F's 11.7% stayed in its first 3.4h (lowest early rate yet) and Read Out Loud 27.6% / 347 views - text-reading tricks are the weakest format; Bigger Circle 30.7%. Comments still come only from counting/debate puzzles (Triangles 5, Squares 5, 8÷2(2+2) 4). Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-the-odd-one variations, stare tests with new scenes, lines-style yes/no illusions, one counting puzzle with a reveal; no more text-reading tricks (Count the F's, Read Out Loud, leetspeak), size comparisons or flicker grids.",
+  "snapshot_2026-12-23_14:22_CT": {
+   "09 Spot the Difference (vPffiioEF2g, live 2.4h)": "854 views, 57.7% stayed, avg 0:17, 0 comments",
+   "03 Find the N (DoFIteRBgr4, live 21h)": "927 views, 51.6% stayed, avg 0:12, 0 comments",
+   "08 Say the Color (live 26h)": "966 views, 50.0% stayed, avg 0:12, 0 comments",
+   "07 Count the Squares": "1,183 views, 5 comments",
+   "02 Black Dots": "277 views, 1 comment",
+   "01 Stare Test": "1,250 views (no change in 23h)",
+   "06 Pink Dots": "1,267 views (+1 in 23h)",
+   "takeaway": "Spot the Difference has the best stayed rate on the channel (57.7%) and fastest start; timed find-it formats are working. Dec 20 Shorts have stopped getting views at ~1.25K."
+  },
+  "snapshot_2026-12-23_15:24_CT": {
+   "09 Spot the Difference (vPffiioEF2g, live 3.4h)": "943 views in content list (1.2K on analytics card), 637 engaged, 57.6% stayed / 42.4% swiped, avg 0:17 of 0:17, 4 likes, 0 comments, +1 subscriber (channel's first from a Short), 98% Shorts feed",
+   "03 Find the N (DoFIteRBgr4, live 22h)": "987 views, 497 engaged, 51.6% stayed, avg 0:12 of 0:16, 6 likes, 0 comments",
+   "08 Say the Color (92PoXvyPwWI, live 27h)": "966 views (flat since 14:22), 570 engaged, 50.0% stayed, avg 0:12 of 0:16, 4 likes, 0 comments",
+   "07 Count the Squares (uoLuzzeXjTk)": "1,183 views, 508 engaged, 46.7% stayed, avg 0:14 (90% viewed), 6 likes, 5 comments",
+   "02 Black Dots (9hGWdWIp-Uk)": "281 views, 101 engaged, 39.1% stayed, avg 0:14-0:15 (102%), 3 likes, 1 comment",
+   "01 Stare Test (nHvj-VBWRN8)": "1,250 views, 603 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+   "06 Pink Dots (Xg83XToHPmE)": "1,267 views, 491 engaged, 45.5% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+   "shares_all_shorts": 0,
+   "takeaway": "Spot the Difference leads on stayed rate (57.6%) and earned the first subscriber; timed find-it formats (Spot the Difference, Find the N) are the strongest. Worst: Black Dots (39.1%, 281 views). Dec 20-21 Shorts have plateaued at ~1.2K. No new videos needed this run (schedule full through Jan 3). For the Jan 4+ batch: more timed find-it / spot-the-difference variations, stare tests with new scenes, Stroop-style interactive tests, debatable-answer puzzles; no flicker grids."
+  },
+  "snapshot_2026-12-24_16:42_CT": {
+   "10 Bigger Circle (sAU60UF4v0Y, live 4.7h)": "581 views in content list (709 on analytics card), 221 engaged, 28.3% stayed / 71.7% swiped, avg 0:15 of 0:15, 2 likes, 1 comment, 97% Shorts feed; retention curve not ready",
+   "04 Straight Lines (GIC78Q4R7k4, live 24h)": "1,253 views, 588 engaged, 51.0% stayed, avg 0:14 (94%), 1 like, 0 comments",
+   "09 Spot the Difference (vPffiioEF2g, live 29h)": "1,425 views, 715 engaged, 58.6% stayed, avg 0:17 (103%), 7 likes, 0 comments",
+   "03 Find the N (DoFIteRBgr4, live 48h)": "1,340 views, 656 engaged, 51.7% stayed, avg 0:12 (80%), 8 likes, 0 comments",
+   "08 Say the Color (92PoXvyPwWI, live 53h)": "1,177 views, 678 engaged, 49.8% stayed, avg 0:12 (77%), 5 likes, 0 comments",
+   "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+   "07 Count the Squares (uoLuzzeXjTk)": "1,185 views, 508 engaged, 46.6% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+   "01 Stare Test (nHvj-VBWRN8)": "1,256 views, 606 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+   "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 493 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+   "shares_all_shorts": 0,
+   "takeaway": "Spot the Difference is the clear leader (1,425 views, 58.6% stayed, 103% viewed, most likes) and Find the N is second on views (1,340) - timed find-it formats win. Straight Lines (cafe wall) hit 1,253 in 24h at 51% stayed. Weakest: Bigger Circle (Ebbinghaus) 28.3% stayed in its first 4.7h, lowest early rate yet (Count the Squares started at 34.6% and recovered, so recheck), and Black Dots (39.8%, 320 views). Every Short except Black Dots settles at ~1.2-1.4K views; still no shares. Jan 4+ batch (Dec 29 run): lead with timed spot-the-difference / find-it variations and stare tests with new scenes; keep a debatable-answer puzzle for comments; avoid flicker grids, and go light on static 'which is bigger' size illusions until Bigger Circle's numbers settle."
+  },
+  "snapshot_2026-12-25_15:24_CT": {
+   "14 Spinning Spiral (S7NxHx1CWns, live 3.4h)": "596 views in content list (844 on analytics card), 251 engaged, 33.8% stayed / 66.2% swiped, avg 0:22 of 0:21, 4 likes, 0 comments, 93% Shorts feed; 273 views in last 60 min, still climbing; retention curve not ready",
+   "05 Same Color (vomYCVL24nE, live 22h)": "919 views, 416 engaged, 42.5% stayed, avg 0:13 (89%), 1 like, 1 comment",
+   "10 Bigger Circle (sAU60UF4v0Y, live 27h)": "767 views, 259 engaged, 29.2% stayed / 70.8% swiped, avg 0:15 (103%), 4 likes, 1 comment - did not recover",
+   "04 Straight Lines (GIC78Q4R7k4)": "1,283 views, 604 engaged, 51.2% stayed, avg 0:14 (94%), 1 like, 0 comments",
+   "09 Spot the Difference (vPffiioEF2g)": "1,427 views, 717 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
+   "03 Find the N (DoFIteRBgr4)": "1,339 views, 656 engaged, 51.7% stayed, avg 0:13 (81%), 8 likes, 0 comments",
+   "08 Say the Color (92PoXvyPwWI)": "1,178 views, 678 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
+   "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+   "07 Count the Squares (uoLuzzeXjTk)": "1,185 views, 508 engaged, 46.6% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+   "01 Stare Test (nHvj-VBWRN8)": "1,255 views, 601 engaged, 50.2% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+   "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+   "shares_all_shorts": 0,
+   "takeaway": "Older Shorts are flat (+0 to +30 views in 24h) at ~1.2-1.4K; none has been pushed past the seed audience yet and there are still no shares or subscribers. Spot the Difference stays the leader (58.6% stayed, 102% viewed). Static size/brightness comparisons are now the weakest group: Bigger Circle settled at 29.2% stayed (worst on the channel) and Same Color at 42.5% / 919 views. Spinning Spiral had the fastest start (844 views in 3.4h) but only 33.8% stayed so far. Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-it variations and stare tests with new scenes first; one debatable-answer puzzle for comments; drop 'which is bigger/darker' size and brightness illusions and flicker grids."
+  },
+  "snapshot_2026-12-26_15:24_CT": {
+   "12 Count The Triangles (n4D1u62ZjBg, live 3.4h)": "778 views in content list (1.0K on analytics card), 457 engaged, 47.6% stayed / 52.4% swiped, avg 0:14 of 0:14, 7 likes, 4 comments, 0 shares, 97% Shorts feed; retention curve not ready",
+   "16 Quick Math (IZ5AsDjNh5E, live 22h)": "1,108 views, 417 engaged, 36.8% stayed / 63.2% swiped, avg 0:13 (80% viewed), 6 likes, 4 comments, 1 share (first share on the channel), 244 unique viewers, 96% Shorts feed; only 3 views in last 60 min",
+   "14 Spinning Spiral (S7NxHx1CWns, live 27h)": "1,036 views, 334 engaged, 34.9% stayed / 65.1% swiped, avg 0:23 (110% viewed), 5 likes, 0 comments",
+   "05 Same Color (vomYCVL24nE, live 46h)": "1,161 views, 531 engaged, 43.7% stayed, avg 0:13 (87%), 3 likes, 1 comment",
+   "10 Bigger Circle (sAU60UF4v0Y, live 51h)": "855 views, 295 engaged, 30.7% stayed / 69.3% swiped, avg 0:15 (101%), 5 likes, 2 comments",
+   "04 Straight Lines (GIC78Q4R7k4)": "1,297 views, 608 engaged, 51.0% stayed, avg 0:14 (93%), 1 like, 0 comments",
+   "09 Spot the Difference (vPffiioEF2g)": "1,430 views, 719 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
+   "03 Find the N (DoFIteRBgr4)": "1,339 views, 656 engaged, 51.7% stayed, avg 0:13 (81%), 8 likes, 0 comments",
+   "08 Say the Color (92PoXvyPwWI)": "1,174 views, 678 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
+   "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 39.8% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+   "07 Count the Squares (uoLuzzeXjTk)": "1,186 views, 507 engaged, 47.0% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+   "01 Stare Test (nHvj-VBWRN8)": "1,255 views, 601 engaged, 50.4% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+   "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+   "shares_all_shorts": 1,
+   "takeaway": "Spot the Difference still leads (1,430 views, 58.6% stayed). Count the Triangles had a strong start (47.6% stayed, 4 comments in 3.4h): counting puzzles with a debatable answer drive comments (Count the Squares 5, Quick Math 4, Triangles 4). Quick Math earned the channel's first share but only 36.8% stayed. Weakest by stayed rate: Bigger Circle 30.7% and Spinning Spiral 34.9% (long 0:21 motion clip, high swipe). Every Short still plateaus at ~1.0-1.4K; Black Dots stuck at 320. Jan 4+ batch (Dec 29 run): timed find-it / spot-the-difference variations, counting puzzles with a reveal, stare tests with new scenes; avoid size/brightness comparisons, flicker grids and long motion-aftereffect clips."
+  },
+  "snapshot_2026-12-27_13:10_CT": {
+   "09 Spot the Difference": "1,433 views, 58.6% stayed, avg 0:17 (102%), 0 comments",
+   "03 Find the N": "1,339 views",
+   "04 Straight Lines": "1,308 views, 51.0% stayed, avg 0:14, 0 comments",
+   "06 Pink Dots": "1,271 views",
+   "01 Stare Test": "1,255 views, 1 comment",
+   "16 Quick Math 8÷2(2+2)": "1,230 views, 38.0% stayed, avg 0:13, 4 comments",
+   "14 Spinning Spiral": "1,197 views, 35.4% stayed, avg 0:22 (108%), 0 comments",
+   "07 Count the Squares": "1,186 views, 5 comments",
+   "08 Say the Color": "1,174 views",
+   "05 Same Color": "1,163 views, 43.6% stayed, avg 0:13, 1 comment",
+   "12 Count the Triangles": "1,047 views in ~25h, 47.6% stayed, avg 0:14 (104%), 5 comments",
+   "10 Bigger Circle": "855 views, 30.7% stayed, avg 0:15, 2 comments",
+   "13 Read Out Loud": "335 views in ~20h, 27.6% stayed, avg 0:11, 0 comments",
+   "02 Black Dots": "320 views, 1 comment",
+   "20 Count the Fs": "66 views in 1h10m, 11.1% stayed (too early to judge)",
+   "takeaway": "Every Short still caps at ~1.2-1.4K (seed audience only; none pushed wider, 0 shares, 0 subs). Best viewed rate: Spot the Difference 58.6%, then Straight Lines 51%, Stare Test 50%. Most comments: counting/debate puzzles (Triangles 5, Squares 5, 8÷2(2+2) 4). Weakest: Read Out Loud 27.6% / 335 views, Bigger Circle 30.7%, Black Dots, Spiral 35.4% (though Spiral is watched in full). For Jan 4+: more timed spot-the-difference/find-it, lines-style illusions with a clear yes/no, counting puzzles for comments; drop text-reading tricks and Ebbinghaus-style size comparisons."
+  },
+  "snapshot_2026-12-27_15:30_CT": {
+   "20 Count the Fs (_FyXH4jXi_E, live 3.4h)": "68 views in content list (53 on card), 11 engaged, 11.7% stayed / 88.3% swiped, avg 0:08, 0 likes, 0 comments, 100% Shorts feed; retention not ready",
+   "13 Read Out Loud (ZSdQpydj4Ls, live 22h)": "347 views, 110 engaged, 27.6% stayed / 72.4% swiped, avg 0:11-0:12 (87%), 2 likes, 0 comments",
+   "12 Count the Triangles (n4D1u62ZjBg)": "1,048 views, 466 engaged, 47.6% stayed, avg 0:14 (104%), 5 likes, 5 comments",
+   "16 Quick Math 8÷2(2+2) (IZ5AsDjNh5E)": "1,234 views, 469 engaged, 38.0% stayed, avg 0:13 (85%), 6 likes, 1 share, 4 comments",
+   "14 Spinning Spiral (S7NxHx1CWns)": "1,197 views, 388 engaged, 35.4% stayed, avg 0:22 (108%), 8 likes, 0 comments",
+   "05 Same Color (vomYCVL24nE)": "1,163 views, 531 engaged, 43.6% stayed, avg 0:13 (87%), 3 likes, 1 comment",
+   "10 Bigger Circle (sAU60UF4v0Y)": "855 views, 295 engaged, 30.7% stayed, avg 0:15 (101%), 5 likes, 2 comments",
+   "04 Straight Lines (GIC78Q4R7k4)": "1,309 views, 614 engaged, 51.0% stayed, avg 0:14 (93%), 2 likes, 0 comments",
+   "09 Spot the Difference (vPffiioEF2g)": "1,433 views, 719 engaged, 58.6% stayed, avg 0:17 (102%), 7 likes, 0 comments",
+   "03 Find the N (DoFIteRBgr4)": "1,339 views, 654 engaged, 52.0% stayed, avg 0:13 (81%), 8 likes, 0 comments",
+   "08 Say the Color (92PoXvyPwWI)": "1,174 views, 674 engaged, 49.8% stayed, avg 0:12 (78%), 5 likes, 0 comments",
+   "02 Black Dots (9hGWdWIp-Uk)": "320 views, 108 engaged, 40.0% stayed, avg 0:14 (98%), 3 likes, 1 comment",
+   "07 Count the Squares (uoLuzzeXjTk)": "1,186 views, 507 engaged, 47.1% stayed, avg 0:14 (90%), 6 likes, 5 comments",
+   "01 Stare Test (nHvj-VBWRN8)": "1,256 views, 601 engaged, 50.4% stayed, avg 0:24 (80%), 5 likes, 1 comment",
+   "06 Pink Dots (Xg83XToHPmE)": "1,271 views, 492 engaged, 45.7% stayed, avg 0:21 (102%), 5 likes, 0 comments",
+   "shares_all_shorts": 1,
+   "takeaway": "No movement on older Shorts (all flat at ~1.2-1.4K, seed audience only). Best: Spot the Difference 58.6% stayed / 1,433 views, then Find the N 52.0%, Straight Lines 51.0%, Stare Test 50.4%. Worst: Count the F's 11.7% stayed in its first 3.4h (lowest early rate yet) and Read Out Loud 27.6% / 347 views - text-reading tricks are the weakest format; Bigger Circle 30.7%. Comments still come only from counting/debate puzzles (Triangles 5, Squares 5, 8÷2(2+2) 4). Jan 4+ batch (Dec 29 run): timed spot-the-difference / find-the-odd-one variations, stare tests with new scenes, lines-style yes/no illusions, one counting puzzle with a reveal; no more text-reading tricks (Count the F's, Read Out Loud, leetspeak), size comparisons or flicker grids."
+  }
+ },
+ "upload_log": [
+  {
+   "date": "2026-12-19",
+   "attempted": 10,
+   "result": "All 10 pending files rejected with 'Daily upload limit reached' (previous batch of 10 was uploaded within the last 24h). No drafts created; left in youtube_pending_upload."
+  },
+  {
+   "date": "2026-12-20",
+   "attempted": 10,
+   "result": "All 10 uploaded and scheduled Dec 25-29 (confirmed 'Video scheduled' for each). 10 remain pending for Dec 30 - Jan 3. No new videos made: queue already covers more than 6 days ahead."
+  },
+  {
+   "date": "2026-12-21",
+   "attempted": 10,
+   "result": "All 10 pending uploaded and scheduled Dec 30 - Jan 3 (confirmed 'Video scheduled' for each). No new videos made: queue covers through Jan 3, 13 days ahead, and this run used the 10-upload daily cap. Next run must make videos for Jan 4 onward."
+  },
+  {
+   "date": "2026-12-22",
+   "attempted": 0,
+   "result": "Nothing pending; schedule already filled through Jan 3 (12 days ahead), so no new videos made. Recorded performance for 5 live Shorts and filled in missing video IDs. First run that must make new videos (for Jan 4+): Dec 29."
+  },
+  {
+   "date": "2026-12-23",
+   "attempted": 0,
+   "result": "Nothing pending; schedule filled through Jan 3 (11 days ahead), so no new videos made. YouTube Studio signed in; all 24 future Shorts show Scheduled. Recorded performance for 7 live Shorts (Straight Lines goes live 5 PM today). Next run that must make videos (for Jan 4+): Dec 29."
+  },
+  {
+   "date": "2026-12-24",
+   "attempted": 0,
+   "result": "Nothing pending; schedule filled through Jan 3 (10 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 21 future Shorts show Scheduled. Recorded performance for 9 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
+  },
+  {
+   "date": "2026-12-25",
+   "attempted": 0,
+   "result": "Nothing pending; schedule filled through Jan 3 (9 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 19 future Shorts show Scheduled (Quick Math 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 11 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
+  },
+  {
+   "date": "2026-12-26",
+   "attempted": 0,
+   "result": "Nothing pending; schedule filled through Jan 3 (8 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 17 future Shorts show Scheduled (Read Out Loud 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 13 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
+  },
+  {
+   "date": "2026-12-27",
+   "attempted": 0,
+   "result": "Nothing pending; schedule filled through Jan 3 (7 days ahead, more than the 6-day target), so no new videos made. YouTube Studio signed in; 15 future Shorts show Scheduled (Longer Line 5 PM today through Floating Circle Jan 3 5 PM). Recorded performance for 15 live Shorts. Next run that must make videos (for Jan 4+): Dec 29."
+  }
+ ],
+ "direction_from_user_session": {
+  "updated": "2026-12-21 14:40 CT",
+  "youtube": "Pink Dots 1,143 views / 46.7% stayed; Stare Test 1,052 / 51.0% stayed; Count the Squares 169 views in 2.6h / 34.5% stayed. 'Experience' illusions (stare tests, things that change while you watch) beat puzzles/counting so far.",
+  "tiktok": "Stare Test 193 views, 2 comments. Black Dots 0 views after 26h and Find the N 0 views after 2.6h: possibly held back or flagged; avoid flicker-heavy grids for TikTok.",
+  "make_next": "Lean toward experience illusions: more stare/afterimage tests with new scenes, motion aftereffect, Troxler fading, colour-changing illusions. Keep a few puzzles for variety but fewer counting grids. Dec 22 data: add interactive Stroop-style tests and debatable-answer puzzles (most comments); drop flicker grids."
+ },
+ "long_form": {
+  "narrator": {
+   "engine": "Kokoro-82M (Apache-2.0)",
+   "voice": "am_michael (US male)",
+   "chosen": "2026-12-27",
+   "setup": "Python 3.12 venv; pip install kokoro soundfile; English spaCy model wheel from huggingface.co/spacy/en_core_web_sm (rename to en_core_web_sm-3.7.1-py3-none-any.whl); uninstall spacy-curated-transformers; set HF_HUB_DISABLE_XET=1. Spell tricky names phonetically."
+  },
+  "limits": "Phone verified Dec 27, 2026: intermediate features enabled (videos over 15 min, custom thumbnails, live). Advanced features (higher daily upload limit, monetization application) show 'Eligible' but are not enabled; the user would enable them via ID/video verification.",
+  "topic_research_2026-12-27": {
+   "method": "YouTube search, videos only, top 12 results per topic: median views and number of videos from the last 2 years with 1M+ views.",
+   "strong": {
+    "how the pyramids were built": "5 recent 1M+ (12.9M DamiLee 10mo, 5.2M fern, 5.2M Uncharted Mysteries, 4.2M Joe Bartolozzi); median 4.2M",
+    "Dyatlov Pass solved": "4 recent 1M+ (2.4M Brew, 1.7M SciShow, 1.6M DarkFind); median 1.6M",
+    "lost colony of Roanoke": "3 recent 1M+ (2.5M First Humans 8mo, 2.3M Miniminuteman, 1.3M Brew); median 2.3M",
+    "ancient Roman engineering / concrete": "5.7M Lost in Time 1y, 1.5M Timeline",
+    "Library of Alexandria": "3.3M Nils History 3mo, 1.6M Luke Reagan",
+    "Gobekli Tepe": "3 recent 1M+ (1.8M Lex Clips, 1.5M NOVA)",
+    "ancient technology ahead of its time": "8.4M Professor Historian 7mo, 1.0M Lost in Time (avoid ancient-aliens framing)",
+    "Leonardo da Vinci": "7.1M bridge video 2y, 1.9M Lost in Time",
+    "Kryptos": "9.5M LEMMiNO 2y; K4 plaintext found in Smithsonian archive Sept 2025 (discovered, not cryptanalytically solved); archive sold for $963,000 at RR Auction Nov 2025"
+   },
+   "weak": "Voynich, Antikythera (old hits only), Tesla vs Edison, Semmelweis, Beale ciphers, Archimedes death ray, Oak Island, history of optical illusions, Bletchley Park, Mary Celeste",
+   "pattern": "'Finally solved / what really happened' framing pulls millions in 2025-26; faceless narrated channels (First Humans, Lost in Time, Brew, Nils History, fern) win, typically 12-50 min."
+  }
+ }
 }
