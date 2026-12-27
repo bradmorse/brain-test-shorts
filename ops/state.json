@@ -519,7 +519,7 @@
       "chosen": "2026-12-27",
       "setup": "Python 3.12 venv; pip install kokoro soundfile; English spaCy model wheel from huggingface.co/spacy/en_core_web_sm (rename to en_core_web_sm-3.7.1-py3-none-any.whl); uninstall spacy-curated-transformers; set HF_HUB_DISABLE_XET=1. Spell tricky names phonetically."
     },
-    "limits": "Channel not phone-verified: uploads capped at 15 min; custom thumbnails need verification too.",
+    "limits": "Phone verified Dec 27, 2026: intermediate features enabled (videos over 15 min, custom thumbnails, live). Advanced features (higher daily upload limit, monetization application) show 'Eligible' but are not enabled; the user would enable them via ID/video verification.",
     "topic_research_2026-12-27": {
       "method": "YouTube search, videos only, top 12 results per topic: median views and number of videos from the last 2 years with 1M+ views.",
       "strong": {
