@@ -1,4 +1,4 @@
-# Restock runbook: YouTube Shorts (Scary Sleeping Stories)
+# Restock runbook: YouTube Shorts (The Eureka Archive, @TheEurekaArchive; formerly Scary Sleeping Stories)
 
 Goal: keep two Shorts a day scheduled (12:00 PM and 5:00 PM Central) at least 5 days ahead, with videos built for maximum views.
 
@@ -8,6 +8,7 @@ Goal: keep two Shorts a day scheduled (12:00 PM and 5:00 PM Central) at least 5 
 - Question or instruction on screen from frame 0. No intro, no fade from black.
 - End on the same frame the video starts on so replays loop seamlessly (every replay counts as a view).
 - Comment bait that is honest: "comment your answer before the reveal", "comment your score". No made-up statistics ("only 1% can…").
+- Brand: The Eureka Archive (teal #0F3B3A, amber #FFB627, light-bulb logo). Where it fits, give a test its history in one honest line (who discovered it and when), checked before it goes on screen.
 - Stay in the niche: eye tests, optical illusions, brain teasers. Vary the format every video; YouTube can demonetize near-identical template videos.
 
 ## Steps for each run

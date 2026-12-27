@@ -1,7 +1,24 @@
 {
   "channel": {
-    "name": "Scary Sleeping Stories",
-    "studio_url": "https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw"
+    "name": "The Eureka Archive",
+    "handle": "@TheEurekaArchive",
+    "previous_name": "Scary Sleeping Stories (renamed Dec 27, 2026)",
+    "studio_url": "https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw",
+    "public_url": "https://www.youtube.com/@TheEurekaArchive",
+    "brand": {
+      "colors": {
+        "background": "#0F3B3A",
+        "circle": "#164B49",
+        "accent_amber": "#FFB627",
+        "text": "#CFE3E1"
+      },
+      "fonts": "DM Serif Display (wordmark), Inter (body)",
+      "logo": "line-art light bulb with rays and a zigzag filament",
+      "files": "media/brand/eureka-archive-{avatar,banner,watermark}.png",
+      "tagline": "Brain teasers, illusions and puzzles from history's great minds",
+      "keywords": "brain teasers, optical illusions, eye test, brain test, puzzles, riddles, illusions, spot the difference, IQ puzzles, history of science, The Eureka Archive",
+      "note": "Name can change only twice per 14 days. Watermark set to show for the entire video. Home tab on (For You first). No links or contact email set."
+    }
   },
   "timezone": "America/Chicago",
   "youtube_slots": [
