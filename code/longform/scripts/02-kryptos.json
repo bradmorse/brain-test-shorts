@@ -1,0 +1,481 @@
+{
+  "slug": "02-kryptos",
+  "title_options": [
+    "The CIA's Unbreakable Code Wasn't Cracked. It Was Found.",
+    "35 Years Unsolved: The Answer to Kryptos Was in a Box",
+    "Someone Found the Answer to the CIA's Kryptos. It's Still Secret.",
+    "Kryptos: The CIA Sculpture Nobody Could Crack",
+    "The $962,500 Secret Hidden at CIA Headquarters"
+  ],
+  "title": "The CIA's Unbreakable Code Wasn't Cracked. It Was Found.",
+  "thumbnail": {
+    "text": "FOUND, NOT CRACKED",
+    "concept": "A glowing amber copper wall of cipher letters on deep teal; the bottom block of letters is torn open like paper to reveal a small grey archive box with light pouring out. A bold red question mark stamp in the corner."
+  },
+  "description_hook": "For 35 years the last 97 letters of Kryptos, the copper sculpture at CIA headquarters, beat the CIA, the NSA and thousands of amateurs. In 2025 two writers found the answer in the Smithsonian's archives, and the secret sold for $962,500. Here's how the first three codes were broken, what was really found, and what's still hidden. #Kryptos #CIA #Cryptography",
+  "tags": [
+    "Kryptos",
+    "Kryptos K4",
+    "CIA sculpture",
+    "CIA code",
+    "unsolved codes",
+    "Jim Sanborn",
+    "Vigenere cipher",
+    "cryptography history",
+    "codebreaking",
+    "NSA",
+    "Smithsonian archives",
+    "Kryptos solved",
+    "K4 answer found",
+    "famous ciphers",
+    "unsolved mysteries"
+  ],
+  "pronounce": {
+    "Kryptos": "KRIP-tose",
+    "Sanborn": "SAN-born",
+    "Scheidt": "Shide",
+    "Vigenère": "VEE-zhuh-nair",
+    "PALIMPSEST": "PAL-imp-sest",
+    "ABSCISSA": "ab-SISS-uh",
+    "Gillogly": "GILL-uh-glee",
+    "Kobek": "KOH-bek",
+    "Elonka Dunin": "eh-LONK-uh DOO-nin",
+    "Tutankhamun": "Too-tahn-KAH-moon",
+    "Alexanderplatz": "Ah-lex-AHN-der-plots",
+    "Langley": "LANG-lee"
+  },
+  "beats": [
+    {
+      "chapter": "Cold open",
+      "say": "In a courtyard at CIA headquarters, there's a wall of copper covered in about seventeen hundred letters. Most of them have been decoded. The last ninety-seven never have been.",
+      "visual": "Night. Flat 2D courtyard seen from above, a curving S-shaped copper screen glowing amber against deep teal. Camera pushes in until rows of tiny cut-out letters fill the frame."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "For thirty-five years, the CIA, the NSA and thousands of amateurs have attacked those ninety-seven letters. Every one of them failed.",
+      "visual": "Silhouettes multiply around the screen: suited agents, a figure at a 1990s computer, people at kitchen tables with pencils. Each gets a small red X stamped over it. A counter ticks from 1990 to 2025."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Then, in September 2025, two writers emailed the sculptor the full answer. They hadn't cracked the code. They'd found it, sitting in a box at the Smithsonian.",
+      "visual": "An email icon slides in, labeled 'September 3, 2025'. It cross-fades into a grey archive box on a library shelf, lid lifting slightly, amber light leaking out."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "So is Kryptos solved? Who knows the answer now, and why did someone pay nearly a million dollars for it? By the end of this video, you'll know exactly what's known, and what's still hidden.",
+      "visual": "Kinetic text: 'SOLVED?' stamps onto screen, then a question mark wobbles. A price tag flips up to '$962,500'. Title card 'KRYPTOS' types itself letter by letter in amber."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "The story starts in 1988. The CIA was building a new headquarters in Langley, Virginia, and it wanted art for the courtyard.",
+      "visual": "Map of the United States zooms to northern Virginia; a pin drops on Langley. A simple isometric building rises from the ground, a courtyard space left empty in the middle."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "A panel picked a sculptor named Jim Sanborn, and the commission was two hundred and fifty thousand dollars. His idea was perfect for a spy agency: a sculpture that keeps a secret.",
+      "visual": "A flat silhouette of a sculptor with a cutting torch. A '$250,000' tag drops beside him. A thought bubble shows a padlock morphing into a sheet of copper."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "There was one problem. Sanborn was an artist, not a codebreaker. So the agency paired him with Ed Scheidt, a retiring CIA cryptographer who had run the agency's cryptographic center.",
+      "visual": "Two silhouettes at a drafting table: one with paint-stained apron, one with a tie and a stack of cipher charts. A dotted line connects their heads, labeled 'crash course in secrecy'."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "Scheidt taught Sanborn the tricks of the trade. Then Sanborn took those tricks and added changes of his own. That detail is going to matter.",
+      "visual": "Cipher charts slide across the table. Sanborn's silhouette picks one up and scribbles on it in amber; a small 'MODIFIED' stamp appears and pulses, then fades to a lingering glow."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "On November 3, 1990, the sculpture was dedicated. Sanborn called it Kryptos, from the ancient Greek word for hidden.",
+      "visual": "Calendar page flips to 'November 3, 1990'. The word 'KRYPTOS' appears, then a Greek-style letterform 'κρυπτός' fades beneath it with the English word 'hidden'."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "It's not just one wall. There's red granite, quartz, a lodestone with a compass rose, petrified wood, and a pool of water. The centerpiece is that S-shaped copper screen, with letters cut straight through the metal.",
+      "visual": "Exploded cutaway of the courtyard: granite slabs, a lodestone with a compass needle swinging, a petrified tree trunk, rippling water. Last, the copper screen slots into place and light shines through the cut letters."
+    },
+    {
+      "chapter": "A secret in the courtyard",
+      "say": "On the left side, the coded message. On the right side, a giant grid of alphabets, a key to how part of it works. Sanborn assumed someone would crack it fairly quickly. He was very wrong.",
+      "visual": "Split screen: left half dense scrambled letters, right half a neat grid of shifted alphabets. A clock icon above labeled 'Sanborn's guess: soon' spins faster and faster until the hands blur."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "To see why Kryptos is so hard, you need to see how its first two parts work. It's simpler than you'd think.",
+      "visual": "The screen zooms into the top-left lines of letters, which lift off the copper and float into a clean diagram workspace."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "Start with a basic trick: shift every letter. A becomes B, B becomes C. That's easy to break, because the most common letters in English, like E and T, still stand out.",
+      "visual": "An alphabet strip slides one notch over another. Word 'HELLO' becomes 'IFMMP'. A bar chart of letter frequencies pops up with a tall spike for E, and an arrow labeled 'giveaway'."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "So in the 1500s, cryptographers came up with something smarter. Use a keyword, and shift each letter by a different amount. This is called the Vigenère cipher.",
+      "visual": "A parchment scroll unrolls labeled '1500s'. Above a short message, a repeating keyword is written letter by letter; each pair is connected by a little arrow with a different shift number."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "Kryptos adds a twist. Its alphabet isn't in normal order. It begins with the word KRYPTOS, then runs through the rest of the letters, skipping the ones already used.",
+      "visual": "Kinetic text: letters K-R-Y-P-T-O-S slam down in amber, then the remaining letters A, B, C, D... slide in after them in teal, with the used letters visibly skipped and greyed out."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "Here's how it works. Take the first letter of the message, B, and the first letter of the key, P. Find each one's position in that scrambled alphabet, add them together, and read off the new letter. You get E.",
+      "visual": "Keyed alphabet strip with numbered positions. B lights up at position 8, P at position 3. An adding-machine animation: 8 plus 3 equals 11. Position 11 lights up: E."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "Do that for every letter, with the key repeating, and the first section turns into gibberish. Run it backwards, and the gibberish turns back into words.",
+      "visual": "A typewriter-style row converts 'BETWEENSUBTLESHADING' into 'EMUFPHZLRFAXYUSDJKZL' letter by letter, then the animation reverses, decoding back."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "The keyword for part one was PALIMPSEST, a page that's been scraped clean and written over. The message reads: between subtle shading and the absence of light lies the nuance of illusion. Except Sanborn spelled illusion with a Q.",
+      "visual": "A parchment page has old faint writing scraped off and new writing on top, labeled 'palimpsest'. Then the K1 sentence types out in amber; the word 'IQLUSION' flashes with the Q circled."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "That misspelling was deliberate. Sanborn has said so. And it's a warning: on Kryptos, even the mistakes might be clues.",
+      "visual": "The circled Q rotates into a magnifying glass icon. Small text slides in: 'deliberate, says Sanborn'. The magnifying glass hovers over other letters, hinting at more."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "Part two used the same scrambled alphabet with a new key, ABSCISSA. And its message is far stranger.",
+      "visual": "The key 'ABSCISSA' drops in over the second block of text. The text begins to unscramble from left to right like a wave."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "It describes something totally invisible, using the Earth's magnetic field, with information sent underground to an unknown location. It asks whether Langley knows. It says it's buried out there somewhere. It gives map coordinates. And it ends: who knows the exact location? Only WW.",
+      "visual": "A cutaway of the earth with curved magnetic field lines; a dotted signal travels underground to a glowing '?'. Latitude and longitude numbers tick into place over a stylised map of the CIA grounds, then 'ONLY WW' appears in bold amber."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "WW is widely understood to be William Webster, the CIA director at the time. The coordinates point to a spot on the CIA grounds, a little over fifty meters from the sculpture. Nobody has publicly reported finding anything buried there.",
+      "visual": "A simple plan view of the HQ grounds; a dashed line runs from the sculpture to a small X about 170 feet away. A shovel icon appears beside the X, then fades with a 'nothing reported' tag."
+    },
+    {
+      "chapter": "How to hide a sentence",
+      "say": "But how do you break a code like that, if you don't know the key? The answer, it turns out, was found by three different groups, and for years, none of them knew about the others.",
+      "visual": "Three spotlights switch on in three separate rooms: an NSA office, a CIA office, a home study in California. Walls between them are drawn thick, then a question mark hangs over each room."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "CIA Director William Webster challenged the National Security Agency to read the sculpture. And by 1992, a small NSA team had quietly cracked the first three sections. They didn't announce it.",
+      "visual": "A memo icon labeled 'Challenge, 1992' slides from a CIA building to an NSA building on a flat map of Maryland and Virginia. Inside, a team of four silhouettes pins up letter grids. A 'CLASSIFIED' stamp lands on the door."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Their weapon was the same weakness that kills every repeating key. If a key is eight letters long, every eighth letter is shifted the same way. Split the text into those groups, and the familiar letter patterns of English come right back.",
+      "visual": "The K2 ciphertext lays out in eight colored columns. Each column gets its own frequency bar chart; spikes start to appear. One chart snaps to match the shape of normal English frequencies with a satisfying click."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Then, a CIA analyst named David Stein solved the same three sections in 1998, with nothing but pencil and paper, in his spare time.",
+      "visual": "A lone desk lamp in a dark room. A pencil scratches grids across graph paper; a calendar flips to 1998. Crumpled pages pile up and then one page glows with readable words."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "And in 1999, a California computer scientist named Jim Gillogly cracked them too, using software. He went public first, and only then did the NSA reveal it had got there years earlier.",
+      "visual": "Split screen: a 1990s beige computer screen scrolling through millions of key guesses, with a news headline flying out labeled '1999'. On the other side, the NSA door's 'CLASSIFIED' stamp peels off to reveal '1992'."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Part three needed a different trick. Its letters weren't swapped at all. They were shuffled, like writing a message into a grid and then reading it out in a different direction.",
+      "visual": "A short message is written row by row into a grid. The grid rotates ninety degrees, and the letters are read off column by column, producing scrambled text. Then the animation plays in reverse."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Unscrambled, part three is a paraphrase of the archaeologist Howard Carter's account of opening Tutankhamun's tomb in 1922. A candle flickers through a hole in the wall. It ends with a question: can you see anything?",
+      "visual": "Flat Egyptian tomb interior: a sealed doorway, a small breach, a candle pushed through. Flickering light reveals golden silhouettes of treasures. The question 'CAN YOU SEE ANYTHING?' fades in."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Carter's famous reply was: yes, wonderful things. Three sections down. But there was a hidden problem in part two, and it took until 2006 to surface.",
+      "visual": "Speech bubble 'Yes, wonderful things.' Then the three solved panels light up with green checks. A crack-like red line shoots across the K2 panel, freezing the frame."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "For years, everyone's solution of part two ended with the words: I D by rows. Solvers took it as a strange instruction. Then, in April 2006, Sanborn admitted he had left a letter off the copper.",
+      "visual": "The phrase 'ID BY ROWS' sits at the end of the K2 text, with puzzled question marks orbiting it. A calendar flips to 'April 2006'. An empty slot appears in the copper where one letter should be."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Put the missing letter back, and the ending shifts. It now reads: X, layer two. One letter changed everything after it, and it hinted there was more beneath the surface.",
+      "visual": "A single amber 'S' drops into the empty slot. The final letters shuffle and re-decode on screen from 'IDBYROWS' to 'XLAYERTWO', and the panel peels back to reveal a second layer underneath."
+    },
+    {
+      "chapter": "The race nobody knew about",
+      "say": "Which leaves the part nobody has cracked. Part four. Ninety-seven letters. And this is where things get strange.",
+      "visual": "Camera tilts down to the bottom of the copper screen, where a short final block of 97 letters glows ominously. A counter reads '97'."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "Part four doesn't behave like the others. The NSA's own internal summary noted its letters are spread out almost evenly, with no long repeats. The tools that cracked parts one and two just bounce off.",
+      "visual": "A frequency chart for K4 builds bar by bar but stays flat, no spikes. Tools from the previous chapter, a frequency chart, a column splitter, are thrown at the block and ricochet off like rubber balls."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "Remember those changes Sanborn added to Scheidt's methods? Many solvers suspect that's exactly what makes part four different. But only Sanborn and Scheidt know how it was built.",
+      "visual": "The 'MODIFIED' stamp from earlier returns, now large and glowing over the K4 block. Two silhouettes stand behind a locked door; a keyhole glows but stays shut."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "Meanwhile, Kryptos went mainstream. In 2003, Dan Brown hid snippets of its solutions on the cover of The Da Vinci Code. A whole new wave of puzzle hunters wanted in.",
+      "visual": "A stylised hardcover book with an abstract cover (no real artwork) spins; tiny glowing coordinates and letters appear hidden in its design. A crowd counter beside it shoots up into the millions."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "The guesses never stopped. For about two decades, one person contacted Sanborn regularly with solutions, so he began charging fifty dollars just to check an answer.",
+      "visual": "An inbox overflows with envelopes, then emails. A toll booth gate drops in front of the inbox with a '$50' sign. Envelopes slow to a trickle."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "So Sanborn started dropping hints. In 2010, on the sculpture's twentieth anniversary, he revealed that six letters, numbers sixty-four to sixty-nine, decode to BERLIN.",
+      "visual": "The 97-letter block is laid out as a numbered strip. Positions 64 to 69 light up and flip, one by one, from ciphertext to B-E-R-L-I-N. A '2010' tag appears."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "In 2014, near the twenty-fifth anniversary of the fall of the Berlin Wall, he revealed the next five: CLOCK. Berlin clock.",
+      "visual": "A flat Berlin Wall graphic crumbles, tagged '1989'. Positions 70 to 74 flip to C-L-O-C-K, joining BERLIN to read 'BERLINCLOCK'. Tag '2014'."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "In January 2020 came NORTHEAST, at positions twenty-six to thirty-four. And later that year, he confirmed the four letters just before it: EAST.",
+      "visual": "Positions 26 to 34 flip to NORTHEAST, tagged 'Jan 2020'. Then 22 to 25 flip to EAST, tagged '2020'. The strip now reads with four amber islands among grey unknowns."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "Add it up and the world knew twenty-four of the ninety-seven letters. East northeast. Berlin clock. And still, nobody could read the rest.",
+      "visual": "A tally counter clicks to '24 / 97'. The known words pulse; the 73 unknown letters stay grey and shimmer. A compass needle swings to east-northeast."
+    },
+    {
+      "chapter": "Ninety-seven letters",
+      "say": "Then, in 2025, Sanborn decided he was done. He was turning eighty, and he announced he would sell the answer at auction. That announcement contained a tiny detail. And two writers spotted it.",
+      "visual": "A calendar jumps to '2025'. An auction gavel icon appears beside an envelope marked 'K4 ANSWER'. A magnifying glass sweeps across the small print of an announcement and stops on one highlighted line."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "The auction listing mentioned Sanborn's original coding charts, and noted they were held at the Smithsonian. A novelist named Jarett Kobek read that line and wondered: what else is in there?",
+      "visual": "A stylised web page with a listing (generic layout, no logos). One line highlights: 'coding charts... Smithsonian'. A silhouette at a laptop leans in; a lightbulb flickers on."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Here's the backstory. Years earlier, Sanborn had been treated for metastatic cancer. Not sure how long he had left, he donated his papers to the Smithsonian's Archives of American Art.",
+      "visual": "A hospital-room silhouette fades into a figure packing folders into boxes, quickly, papers sticking out. The boxes slide along a conveyor into a grand archive building labeled 'Archives of American Art'."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "He later told The New York Times: I was not sure how long I would be around and I hastily gathered all of my papers together.",
+      "visual": "Quote card in kinetic type, attributed 'Jim Sanborn, to The New York Times'. Papers flutter in the background."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Kobek asked a friend in Washington, the writer Richard Byrne, to pull Sanborn's file. Byrne photographed what was inside, and sent the pictures to Kobek.",
+      "visual": "Map of the US: a dotted line from Kobek's pin to a Washington pin. A silhouette at a reading-room table lifts pages one by one; camera-flash icons pop, and photos fly back along the dotted line."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "In those photos were scraps of paper with strips of text taped together out of order. And among them were words everyone recognized: BERLIN CLOCK. EAST NORTHEAST.",
+      "visual": "Torn paper strips drift onto screen and tape themselves together in a jumbled collage. Most text is blurred and unreadable by design. Only 'BERLIN CLOCK' and 'EAST NORTHEAST' are sharp, glowing amber."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "According to the auction house, these were copies of pages Sanborn made back in 1990, to show the CIA that his hidden text wasn't offensive. He had cut the sentences into strips and shuffled them.",
+      "visual": "A 1990 desk: scissors cut a page into horizontal strips, which shuffle like cards and are taped onto a sheet. A small CIA-style seal icon (generic eagle silhouette) gives a nod of approval."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Using those strips, plus the clues Sanborn had released, the pair reassembled what they believed was the full message of part four. On September 3, 2025, they emailed it to Sanborn. He confirmed it was right.",
+      "visual": "The strips slide and rearrange, snapping into a single line that stays deliberately blurred. An email whooshes off, tagged 'September 3, 2025'. A reply bubble returns with a green check mark."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Think about that. Thirty-five years of computers, spies and mathematicians, and the answer was sitting in a public archive.",
+      "visual": "Split screen: on the left, rows of humming server racks and stacks of math; on the right, one grey archive box on a shelf. The box gets a spotlight."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "But here's the catch. They had the words. They did not have the method.",
+      "visual": "The blurred line of text sits above an empty, locked box labeled 'METHOD'. The lock rattles but doesn't open."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Kobek himself said there's no way on earth that this is a cryptographic solve. Byrne said you absolutely had to have the clues the artist had provided.",
+      "visual": "Two quote cards slide in, one after the other, attributed to Kobek and Byrne. Under them, a small tag: 'discovered, not deciphered'."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Sanborn put it bluntly: the important distinction is that they discovered it. They did not decipher it. They do not have the key.",
+      "visual": "Quote card attributed to Jim Sanborn. The words 'DISCOVERED' and 'DECIPHERED' sit side by side; a bold line slices between them."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Sanborn asked the Smithsonian to seal his files until 2075, and it did. He asked the two writers to sign nondisclosure agreements. They refused. But they promised not to publish the answer anyway.",
+      "visual": "The archive box gets wrapped in chains and a seal stamped '2075'. A contract slides toward two silhouettes; they push it back. Then each puts a finger to their lips."
+    },
+    {
+      "chapter": "The answer in the archive",
+      "say": "Then the auction house's lawyers warned them against releasing it. And the sale that was supposed to deliver the only copy of the answer was about to deliver something else.",
+      "visual": "A legal letter with a gavel icon flies onto the screen. Behind it, a price tag spins and wobbles uncertainly, as if the value might collapse."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "Before the discovery, the answer was expected to sell for three hundred to five hundred thousand dollars. Now someone else knew it. So the auction house expanded the sale from part four to Sanborn's entire archive.",
+      "visual": "A price range '$300,000 to $500,000' hovers. A second figure appears next to the envelope, a question mark. Then the single envelope expands into a whole crate of charts, notebooks and a copper plate."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "The lot included his handwritten plaintext of part four, his original coding system, charts for the first three parts, and an unpublished alternate message now known as K5. Plus a private afternoon with Sanborn himself.",
+      "visual": "Items fly out of the crate and line up like museum exhibits: a handwritten page (blurred), a coding chart, three smaller charts, a sealed envelope marked 'K5', and a calendar page with a clock labeled 'private afternoon'."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "On November 20, 2025, bidding closed. The winning price was nine hundred sixty-two thousand five hundred dollars, including the buyer's premium. The buyer was anonymous.",
+      "visual": "A countdown clock hits zero, 'November 20, 2025'. A gavel slams. A digital counter spins up to '$962,500'. A silhouette with a hidden face and a question mark appears."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "Seven months later, the mystery buyer stepped forward. It was Paradigm, a crypto investment firm. And they made a surprising claim: they had not looked at the answer.",
+      "visual": "Calendar flips to 'June 2026'. The silhouette's question mark lifts away to reveal a simple, generic building icon labeled 'Paradigm'. A sealed envelope stays sealed, with a little 'unopened' tag."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "They wrote that they decided not to ruin the mystery, even for themselves. Sanborn typed his answer into a brand new laptop. It was turned into a digital fingerprint that can check guesses without revealing the answer. Then the laptop was wiped.",
+      "visual": "A clean laptop: an answer is typed (shown only as dots). The dots fold into a glowing fingerprint shape that drifts into a cloud icon. The laptop screen goes blank with a wipe animation."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "Now anyone can submit a guess online, for one dollar instead of fifty, and the system says yes or no. They've also said Sanborn gave them K5, another ninety-seven letter cipher, which they plan to release in the future.",
+      "visual": "A submission box with a '$1' button. A guess slides in; a red 'NO' flashes, then another guess, 'NO'. A sealed tile labeled 'K5: 97 letters' waits on the side with a 'coming later' badge."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "So let's be precise about what we know. The words of part four have been found and confirmed by Sanborn. They have not been published. And the method that turns those ninety-seven letters into words has never been revealed.",
+      "visual": "A clean three-row checklist: 'Plaintext found: ✓ confirmed', 'Plaintext published: ✗', 'Method revealed: ✗'. Each row animates in with a sound-design cue."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "And that method is the real prize. As Elonka Dunin, who co-runs one of the largest Kryptos fan groups, put it: one thing is to have the words. It's another to have the method.",
+      "visual": "Quote card attributed to Elonka Dunin. The words drift apart on one side; on the other, a gear mechanism turns slowly, labeled 'method'."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "Sanborn has even given new hints. He said two events matter: his trip to Egypt in 1986 and the fall of the Berlin Wall in 1989. And he confirmed the Berlin clock is the World Clock in Alexanderplatz.",
+      "visual": "A timeline with two pins: a pyramid icon at '1986' and a crumbling wall icon at '1989'. A flat, tall, rotating world-clock column turns slowly on a stylised Berlin square."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "So, is Kryptos solved? The honest answer is: discovered, not cracked. Somewhere out there, the right sequence of steps still turns those ninety-seven letters into a message, and nobody has publicly found it.",
+      "visual": "The copper screen returns, full frame. The 97-letter block glows, with 24 known letters in amber and the rest flickering. The word 'DISCOVERED' stays; 'CRACKED' types out and then blinks with a cursor."
+    },
+    {
+      "chapter": "The million-dollar secret",
+      "say": "Part two said it best. It's buried out there somewhere. If you want more codes and mysteries like this, told with the evidence, the Eureka Archive has plenty more.",
+      "visual": "Kinetic text: 'IT'S BURIED OUT THERE SOMEWHERE.' Camera pulls back from the sculpture, up into the night sky, as the channel's teal and amber logo resolves. End screen slots for two videos appear."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Dedicated Nov 3, 1990; $250,000 commission chosen 1988; materials; S-shaped copper screen; Vigenere tableau; 97-character K4",
+      "title": "About the \"Kryptos\" Sculpture (CIA)",
+      "url": "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/"
+    },
+    {
+      "claim": "Overview: name from Greek 'hidden', keyed alphabet KRYPTOSABCDEFGHIJLMNQUVWXZ, keys PALIMPSEST/ABSCISSA, K1-K3 plaintexts, K2 coordinates ~174 ft from sculpture, NSA 1992/1993, Paradigm disclosure June 2026",
+      "title": "Kryptos - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kryptos"
+    },
+    {
+      "claim": "Webster challenged NSA in 1992; NSA read three parts; Stein 1998/99 pencil and paper; Gillogly June 1999 by computer; K4 flat letter distribution; 2006 missing letter ID BY ROWS -> LAYER TWO",
+      "title": "KRYPTOS SUMMARY (NSA, released via defense.gov)",
+      "url": "https://media.defense.gov/2021/Jul/12/2002760463/-1/-1/0/KRYPTOS_SUMMARY.PDF"
+    },
+    {
+      "claim": "April 19, 2006 correction: missing character; ending changed from IDBYROWS to XLAYERTWO; Sanborn confirmed",
+      "title": "The Kryptos Group announces a corrected answer to Kryptos Part 2",
+      "url": "https://elonka.com/kryptos/CorrectedK2Announcement.html"
+    },
+    {
+      "claim": "Stein (CIA) pencil and paper; Gillogly computer programs; 1999",
+      "title": "CIA Puzzle: Man Vs. Machine (CBS News, 1999)",
+      "url": "https://www.cbsnews.com/news/cia-puzzle-man-vs-machine/"
+    },
+    {
+      "claim": "Scheidt as former head of CIA Cryptographic Center; Sanborn added his own changes; Dan Brown put snippets on The Da Vinci Code cover in 2003; Webster died Aug 2025",
+      "title": "The CIA's Kryptos Sculpture Mystery (History.com)",
+      "url": "https://www.history.com/articles/kryptos-cia-sculpture-mystery-code"
+    },
+    {
+      "claim": "BERLIN clue = positions 64-69 (2010); Scheidt crash course; Sanborn: 'I assumed the code would be cracked in a fairly short time'; Webster given a key",
+      "title": "Sculptor dangles clues to secret in CIA's backyard (NBC News/AP)",
+      "url": "https://www.nbcnews.com/id/wbna40294019"
+    },
+    {
+      "claim": "CLOCK clue, positions 70-74, November 2014",
+      "title": "Artist Reveals Another Clue to 24-Year-Old Mystery at CIA (artnet News)",
+      "url": "https://news.artnet.com/art-world/artist-reveals-another-clue-to-24-year-old-mystery-at-cia-178462"
+    },
+    {
+      "claim": "NORTHEAST clue, positions 26-34, January 2020; NSA solved first in 1993, announced 2013",
+      "title": "Third and Final Clue Released for CIA Sculpture's Last Puzzling Passage (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smart-news/third-and-final-clue-released-ci-sculptures-last-puzzling-passage-180974102/"
+    },
+    {
+      "claim": "EAST clue confirmed by Sanborn in 2020 (EASTNORTHEAST)",
+      "title": "Jim Sanborn publishes another new Kryptos clue (Klaus Schmeh)",
+      "url": "https://scienceblogs.de/klausis-krypto-kolumne/2020/08/24/jim-sanborn-publishes-another-new-kryptos-clue/"
+    },
+    {
+      "claim": "Sept 3, 2025 email to Sanborn; scraps with BERLIN CLOCK and EAST NORTHEAST; Sanborn confirmed; files sealed 50 years; $300k-$500k estimate; legal warnings; Dunin quote 'One thing is to have the words...'",
+      "title": "A Solution to the CIA's Kryptos Code Is Found after 35 Years (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/"
+    },
+    {
+      "claim": "Writers refused NDAs but agreed to keep plaintext secret; plaintext not public",
+      "title": "How the CIA's Kryptos Sculpture Gave Up Its Final Secret (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/how-the-cias-kryptos-sculpture-gave-up-its-final-secret/"
+    },
+    {
+      "claim": "Kobek read listing, asked Byrne to pull the file, Byrne photographed it; metastatic cancer; Sanborn quote 'I was not sure how long I would be around...'; sealed until 2075; NDA refused",
+      "title": "This CIA code went unsolved for 35 years. An amateur discovered the answer in plain sight (via Yahoo, reporting NYT)",
+      "url": "https://www.yahoo.com/news/articles/cia-code-went-unsolved-35-215443791.html"
+    },
+    {
+      "claim": "Five pages of 1990 strips shown to CIA's Department of Historical Intelligence; Kobek 'no way on earth...cryptographic solve'; Byrne quote; Sanborn 'They did not solve K4...'",
+      "title": "Kryptos K4: Discovered, Not Solved (RR Auction)",
+      "url": "https://content.rrauction.com/kryptos-k4-discovered-not-solved-heres-what-actually-happened/"
+    },
+    {
+      "claim": "Sold for $962,500 incl. buyer's premium; auction Oct 16 - Nov 20, 2025; lot contents incl. K4 plaintext, coding system, K5, private afternoon; anonymous buyer",
+      "title": "Jim Sanborn's Complete Kryptos Archive Sells for $962,500 at Auction (RR Auction)",
+      "url": "https://content.rrauction.com/jim-sanborns-complete-kryptos-archive-sells-for-962500-at-auction/"
+    },
+    {
+      "claim": "AP: sold for about $963,000 to anonymous bidder; Sanborn 80; $50 fee; sale expanded to entire archive; 'they discovered it. They did not decipher it' quote",
+      "title": "Kryptos sculpture info sells for close to $1M (WBUR / AP)",
+      "url": "https://www.wbur.org/news/2025/11/24/kryptos-sculpture-cia-headquarters-decipher-boston-auction"
+    },
+    {
+      "claim": "Sanborn Nov 2025 clues: Egypt 1986 trip, fall of Berlin Wall 1989, BERLINCLOCK = World Clock; K5 97 characters",
+      "title": "CIA Kryptos Puzzle Creator Releases Final Clues (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/"
+    },
+    {
+      "claim": "Paradigm (June 12, 2026) new stewards; did not look at answer; HMAC verifier on wiped laptop; $1 submissions; CTF; K5 to be released later",
+      "title": "Project Kryptos (Paradigm)",
+      "url": "https://www.paradigm.xyz/writing/kryptos"
+    },
+    {
+      "claim": "Paradigm became stewards in November 2025; preserving the answer 'even from ourselves'",
+      "title": "About Kryptos (Paradigm)",
+      "url": "https://paradigm.xyz/kryptos/about"
+    },
+    {
+      "claim": "Schneier summary: found via research not cryptanalysis; solvers not publishing",
+      "title": "Part Four of the Kryptos Sculpture (Schneier on Security)",
+      "url": "https://www.schneier.com/blog/archives/2025/10/part-four-of-the-kryptos-sculpture.html"
+    }
+  ]
+}

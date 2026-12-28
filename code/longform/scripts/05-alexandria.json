@@ -1,0 +1,632 @@
+{
+  "slug": "05-alexandria",
+  "title_options": [
+    "Who Really Destroyed the Library of Alexandria?",
+    "The Library of Alexandria Didn't Burn in One Night",
+    "The Library of Alexandria: What Really Happened",
+    "Caesar, a Bishop, a Caliph: Who Killed the Great Library?",
+    "The Library of Alexandria Myth Everyone Believes"
+  ],
+  "title": "Who Really Destroyed the Library of Alexandria?",
+  "thumbnail": {
+    "text": "NOT ONE FIRE",
+    "concept": "A grand amber-lit classical library facade on a dark teal background, with a single scroll in the foreground whose edge is crumbling into dust rather than burning. Behind the building, four faint suspect silhouettes (Roman general, bishop, emperor, caliph) stand in a lineup with amber question marks. Bold white-and-amber text top left."
+  },
+  "description_hook": "Everyone knows the Library of Alexandria burned in one terrible fire. The ancient sources tell a different story. We follow the Ptolemies' book-seizing ships and Galen's tale of the stolen Athenian tragedies, Eratosthenes measuring the Earth with a shadow, and every suspect from Julius Caesar to the Caliph Umar, to find what the evidence really shows about how the greatest library of the ancient world disappeared. #LibraryOfAlexandria #AncientHistory #History",
+  "tags": [
+    "Library of Alexandria",
+    "who destroyed the Library of Alexandria",
+    "Library of Alexandria fire",
+    "Library of Alexandria myth",
+    "ancient Alexandria",
+    "Ptolemy",
+    "Julius Caesar Alexandria fire",
+    "Eratosthenes",
+    "Serapeum",
+    "Ptolemy II Philadelphus",
+    "Caliph Omar library",
+    "lost books of antiquity",
+    "ancient history documentary",
+    "history mysteries",
+    "Mouseion"
+  ],
+  "pronounce": {
+    "Alexandria": "al-ig-ZAN-dree-uh",
+    "Ptolemy": "TOL-uh-mee",
+    "Ptolemies": "TOL-uh-meez",
+    "Ptolemaic": "tol-uh-MAY-ik",
+    "Demetrius of Phalerum": "deh-MEE-tree-us of fuh-LEER-um",
+    "Phalerum": "fuh-LEER-um",
+    "Aristotle": "AIR-iss-tot-ul",
+    "Letter of Aristeas": "Letter of air-iss-TEE-us",
+    "Aristeas": "air-iss-TEE-us",
+    "Mouseion": "moo-SAY-on",
+    "Strabo": "STRAY-bo",
+    "Galen": "GAY-len",
+    "Aeschylus": "ESS-kih-lus",
+    "Sophocles": "SOFF-uh-kleez",
+    "Euripides": "yoo-RIP-ih-deez",
+    "Roger Bagnall": "Roger BAG-null",
+    "Bagnall": "BAG-null",
+    "Eratosthenes": "air-uh-TOSS-thuh-neez",
+    "Pentathlos": "pen-TATH-loss",
+    "Syene": "sy-EE-nee",
+    "Aswan": "ass-WAHN",
+    "stadia": "STAY-dee-uh",
+    "stadion": "STAH-dee-on",
+    "Callimachus": "kuh-LIM-uh-kus",
+    "Pinakes": "PIN-uh-keez",
+    "Euclid": "YOO-klid",
+    "Archimedes": "ar-kih-MEE-deez",
+    "Syracuse": "SEER-uh-kyooss",
+    "Aristarchus": "air-iss-TAR-kus",
+    "Pompey": "POM-pee",
+    "Plutarch": "PLOO-tark",
+    "Seneca": "SEN-uh-kuh",
+    "Cassius Dio": "KASH-us DEE-oh",
+    "Aulus Gellius": "AW-lus JEL-ee-us",
+    "Ammianus Marcellinus": "am-ee-AY-nus mar-seh-LY-nus",
+    "Ammianus": "am-ee-AY-nus",
+    "Zenobia": "zeh-NO-bee-uh",
+    "Palmyra": "pal-MY-ruh",
+    "Aurelian": "aw-REE-lee-un",
+    "Brucheion": "broo-KAY-on",
+    "Serapeum": "sair-uh-PEE-um",
+    "Serapis": "seh-RAH-piss",
+    "Tzetzes": "TSET-seez",
+    "Theodosius": "thee-uh-DOH-shus",
+    "Theophilus": "thee-OFF-ih-lus",
+    "Jonathan Theodore": "Jonathan THEE-uh-dor",
+    "Amr ibn al-As": "AHM-r ibn al-AHSS",
+    "Amr": "AHM-r",
+    "Umar": "OO-mar",
+    "Quran": "kor-AHN",
+    "Abd al-Latif": "AHB-dul la-TEEF",
+    "Ibn al-Qifti": "IB-un al-KIF-tee",
+    "Ibn Khaldun": "IB-un kal-DOON",
+    "Saladin": "SAL-uh-din",
+    "Fatimid": "FAT-ih-mid",
+    "Grenfell": "GREN-fel",
+    "Oxyrhynchus": "ox-ee-RINK-us",
+    "Sappho": "SAF-oh"
+  },
+  "beats": [
+    {
+      "chapter": "Cold open",
+      "say": "Two thousand two hundred years ago, a merchant ship docks at Alexandria, and royal officials climb aboard.",
+      "visual": "Flat 2D harbor at dawn: teal water, amber sky, a tall lighthouse silhouette on the horizon. A small sailing ship glides in and docks; three official silhouettes with staffs stride up the gangplank."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "They're not after gold. They want books.",
+      "visual": "Inside the cargo hold: crates, amphorae and a sack of coins are pushed aside by an official's hand, which lifts out a rolled papyrus scroll. Kinetic text stamps in: NOT GOLD. BOOKS."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Every scroll is copied. The owners get the copies. The king keeps the originals.",
+      "visual": "Split screen: left, a scribe silhouette copying a scroll; right, the copy goes back to a sailor while the original slides onto a palace shelf. Amber arrows trace each path."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "That hunger built the most famous library in history. And most people think it ended in one terrible night of fire.",
+      "visual": "Camera pulls up to reveal a grand colonnaded building glowing amber among teal rooftops; title text THE LIBRARY OF ALEXANDRIA. Then its windows flash orange, flames rise, and scrolls curl into ash drifting across the screen. Kinetic text: ONE NIGHT?"
+    },
+    {
+      "chapter": "Cold open",
+      "say": "But the ancient sources blame a Roman general, a bishop, an emperor and a caliph. They can't all be right.",
+      "visual": "Four flat silhouette cards slam down in a row like suspects in a lineup: a Roman general in a cloak, a bishop with a staff, an emperor with a laurel, a caliph in a turban. Each gets a big amber question mark."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "By the end of this video, you'll know what really destroyed the Library of Alexandria, and what we truly lost.",
+      "visual": "The suspect cards flip face down one by one. A single scroll unrolls across the screen as a timeline spanning centuries; the words SLOWER. STRANGER. SADDER. appear on it in turn."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "To understand how the library died, you first have to understand why it was born.",
+      "visual": "The ash particles from earlier reverse and reassemble into a fresh scroll. A clock-style dial spins backward, numbers racing down to 331 BC."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "Around 331 BC, Alexander the Great founded a new city on Egypt's Mediterranean coast and named it after himself. Eight years later, he was dead.",
+      "visual": "Map of the eastern Mediterranean from a world-map outline; Egypt highlighted in teal. An amber pin drops on the coast labeled ALEXANDRIA, c. 331 BC. A small crowned silhouette appears beside it, then fades to grey with '323 BC'."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "His empire shattered among his generals. One of them, Ptolemy, took Egypt and eventually crowned himself king. His family would rule Egypt for nearly three hundred years, down to Cleopatra.",
+      "visual": "Alexander's empire on the map cracks into colored shards that drift apart. The Egypt shard turns amber; a family tree grows down from a figure labeled PTOLEMY I, ending at a silhouette labeled CLEOPATRA."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "At Ptolemy's court was a famous exile: Demetrius of Phalerum, a philosopher from Aristotle's school who had once ruled Athens. Ancient writers credit him with the idea of a royal library.",
+      "visual": "Flat portrait-less silhouette of a robed philosopher holding a scroll, standing beside a seated king. A thought bubble rises from him showing a shelf of scrolls. Label: DEMETRIUS OF PHALERUM."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "But careful. Our main source for that, the Letter of Aristeas, was written over a century later and gets other facts wrong. Many historians think the library was really built under his son, Ptolemy the Second, who took the throne around 283 BC.",
+      "visual": "A scroll labeled LETTER OF ARISTEAS unrolls; a magnifying glass passes over it and two lines turn red with small X marks. A timeline below shows a gap arrow '100+ years' between the events and the letter, then a crown passes from Ptolemy I to Ptolemy II at 283 BC."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "The library sat inside something even bigger: the Mouseion, a shrine to the Muses, the goddesses of the arts. It's where we get the word museum.",
+      "visual": "Cutaway of a temple-like complex; nine small Muse silhouettes appear on its frieze. The Greek word MOUSEION morphs letter by letter into the English word MUSEUM."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "It worked less like a library and more like a think tank. According to the geographer Strabo, its scholars got salaries, free meals in a shared hall, and no taxes. Their only job was to think.",
+      "visual": "Flat cutaway of a long dining hall with a row of scholars at one table. Icons pop above them: a coin bag (SALARY), a bowl (FREE MEALS), a crossed-out tax scroll (NO TAXES). A big lightbulb glows over the table."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "The ambition was staggering. The Letter of Aristeas claims the collection reached two hundred thousand scrolls, with a target of five hundred thousand. In effect, every book in the world.",
+      "visual": "A counter ticks rapidly up to 200,000 with a scroll icon, then a dotted target line appears at 500,000. Behind it, a globe icon fills with tiny scrolls."
+    },
+    {
+      "chapter": "A king who wanted every book",
+      "say": "So how do you collect every book in the world, centuries before printing? The Ptolemies had a method. And it wasn't exactly polite.",
+      "visual": "A royal seal stamps down onto a blank papyrus with a heavy thud; the camera pushes in on the seal as the screen darkens. Kinetic text: NOT POLITE."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Our source for that method is a surprising one: Galen, the most famous doctor of the Roman world, writing roughly four centuries later.",
+      "visual": "A flat doctor silhouette at a desk with medical tools and an open scroll. A timeline arrow stretches back about 400 years from his desk to a tiny Alexandria icon."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Galen reports that ships arriving at Alexandria had their books taken and copied. The originals went into the royal collection with a simple label: from the ships. The owners sailed away with the copies.",
+      "visual": "Conveyor-belt style animation: scrolls come off a ship, pass a scribe desk, and split. Originals get an amber tag reading 'FROM THE SHIPS' and slide onto a shelf; copies ride back to a departing ship."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Then Galen tells an even bolder story. Athens kept official master copies of the plays of its three great tragedians: Aeschylus, Sophocles and Euripides.",
+      "visual": "Map flies from Alexandria north across the sea to Athens. Inside a stone archive, three labeled scroll cases glow: AESCHYLUS, SOPHOCLES, EURIPIDES. Two theater masks hang above them."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "A Ptolemy, most scholars think Ptolemy the Third, asked to borrow them so his scribes could make copies. Athens was nervous, so it demanded a security deposit: fifteen talents of silver. A fortune.",
+      "visual": "A ship carries a stack of silver ingots from Alexandria to Athens; a counter reads '15 TALENTS'. In exchange, the three scroll cases are carried aboard. A nervous Athenian official taps a contract."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Ptolemy had expensive new copies made. Then he sent the copies back to Athens, kept the originals, and told the Athenians to keep the silver.",
+      "visual": "Back in Alexandria, scribes produce three shiny new scroll cases. The new ones sail to Athens; the old originals are locked behind a palace door that slams shut. Silver stays in Athens with a shrug icon."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "In other words, the king of Egypt paid a fortune to keep a library book. And Athens could only take the money.",
+      "visual": "Kinetic text in amber: HE PAID A FORTUNE ... TO KEEP A LIBRARY BOOK. An overdue stamp slams onto a scroll with the date stamped 'NEVER'."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Is it true? Some historians, like the papyrologist Roger Bagnall, find these stories hard to believe. Others note they fit a real pattern: Alexandrian scholars compared editions of Homer gathered from cities across the Greek world.",
+      "visual": "A balance scale: left pan labeled 'LEGEND?' with a single anecdote scroll, right pan labeled 'PATTERN' gaining scrolls tagged MARSEILLE, CHIOS, SINOPE. The scale wobbles and stays nearly level."
+    },
+    {
+      "chapter": "The greatest book heist",
+      "say": "Either way, the Ptolemies got their mountain of books. Then they gathered the minds to use them, including a man who measured the entire planet with nothing more than a shadow.",
+      "visual": "Scrolls pile into a towering mountain silhouette. On its peak, a lone figure plants a stick; the stick casts a long amber shadow that sweeps across the screen."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "His name was Eratosthenes. Ptolemy the Third invited him to Alexandria, and he went on to become the library's chief librarian.",
+      "visual": "Name card animates in: ERATOSTHENES, CHIEF LIBRARIAN. A simple robed silhouette walks through a doorway into rows of scroll shelves."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "He was so good at so many subjects that people called him Pentathlos, the all-rounder. They also called him Beta, perhaps because he came second in everything. Nobody's quite sure.",
+      "visual": "Five event icons spin around him (a map, a star, a lyre, a compass, a quill) under the word PENTATHLOS. Then a giant Greek letter beta drops in with a '2nd place' ribbon and a question mark."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "Here's his trick. He'd heard that at Syene, today's Aswan, far to the south, the noon sun on midsummer's day shone almost straight down. Upright sticks cast no shadow.",
+      "visual": "Map of Egypt along the Nile: pins at ALEXANDRIA (north) and SYENE / ASWAN (south). At Syene, a vertical stick under a sun directly overhead casts no shadow; a 'NO SHADOW' tag pops up."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "At Alexandria, at the same moment, a stick did cast a shadow. The angle came out to about one fiftieth of a full circle.",
+      "visual": "At the Alexandria pin, the same stick casts a slanted shadow. A protractor arc appears, and the angle is labeled '1/50 OF A CIRCLE (about 7 degrees)'."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "If the sun's rays are parallel, that angle tells you how much of Earth's curve lies between the two cities. The distance was put at five thousand stadia. Multiply by fifty: two hundred fifty thousand stadia around the entire Earth.",
+      "visual": "Classic cutaway diagram: a large Earth circle, parallel amber sun rays from the right, two sticks on the surface. Lines from both sticks meet at Earth's center forming a thin wedge. The wedge copies itself around the circle 50 times as a counter climbs to 250,000 STADIA."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "How close was he? That depends on the length of his stadion, which historians still argue about. On some estimates he was within a few percent. On others, about fifteen percent too high. Either way, the method was brilliant.",
+      "visual": "Two ruler bars of slightly different lengths labeled 'SHORT STADION' and 'LONG STADION'. Each converts 250,000 into a bar compared to Earth's true circumference: one nearly matches, the other overshoots by about 15%. A gold star lands on the word METHOD."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "Meanwhile, the poet Callimachus tackled a different monster: organizing it all. His Pinakes, or Tables, sorted authors into categories, with short biographies and the opening words of each work. The catalogue alone filled one hundred twenty scrolls.",
+      "visual": "A scholar silhouette at a giant table; scroll tags fly out of a heap and snap into labeled drawers: POETS, HISTORY, PHILOSOPHY, MEDICINE. A stack grows beside him with a counter to 120 SCROLLS."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "It's one of the earliest bibliographies we know of. And, painfully, it's lost too. Only fragments survive.",
+      "visual": "The tall stack of 120 scrolls crumbles away like sand until only eight small torn scraps remain, floating in a pool of amber light."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "What about the superstars? Later writers place Euclid, the father of geometry, in Alexandria. But we know astonishingly little about him, and no ancient source says he worked in the Mouseion.",
+      "visual": "A blank silhouette with a question mark for a face, holding a compass. Around him, geometry diagrams from the Elements draw themselves (triangle, circle, bisected line). Label: EUCLID: WORK SURVIVES, MAN UNKNOWN."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "And Archimedes? He lived in Syracuse, in Sicily, and stories that he studied in Egypt are hard to confirm. But he did write to Eratosthenes. One of his greatest works, The Method, is addressed to him.",
+      "visual": "Map line from Sicily to Alexandria. A letter scroll flies along the line, sealed with an amber wax seal; it unrolls to show the heading 'TO ERATOSTHENES'. Label: THE METHOD."
+    },
+    {
+      "chapter": "The minds inside",
+      "say": "This was the brain of the ancient world. So when did it start to die? Most people would say, the night Julius Caesar came to town. But the first blow landed about a century earlier. And it wasn't fire.",
+      "visual": "A glowing brain-shaped network of lines over the city map pulses amber. Then a crack runs through it. Kinetic text: NOT FIRE."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "In 145 BC, Ptolemy the Eighth seized power in a bloody struggle for the throne. And the scholars of Alexandria were on the wrong side of it.",
+      "visual": "A throne silhouette; two crowned figures pull at it in a tug-of-war; one is shoved off. The date 145 BC stamps in red over the palace."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "The head librarian, Aristarchus, the greatest Homer scholar of his day, had backed the losing side. He fled to Cyprus and died soon after.",
+      "visual": "Map: a small boat icon carries a robed silhouette from Alexandria north-east to Cyprus. The figure's name card ARISTARCHUS fades to grey on arrival."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "The new king purged his opponents, and foreign scholars were driven out. Ancient writers describe Alexandria's intellectuals scattering across the Greek world, to places like Rhodes and Athens.",
+      "visual": "Dozens of tiny scholar dots burst outward from Alexandria across the Mediterranean map like sparks, landing at labeled pins RHODES, ATHENS, PERGAMUM."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "One caveat: ancient writers hated this king, so details may be exaggerated. But the lesson is clear. The library's real power was never the shelves. It was the people. And many were gone.",
+      "visual": "The library shelves stay full while the scholars' desks in front of them empty one by one, chairs pushed back. Kinetic text: THE POWER WAS THE PEOPLE."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "The library survived that blow. But a century later, a Roman general was trapped in the city with his back to the sea, and he reached for a torch.",
+      "visual": "Night falls over the harbor in deep teal. A single torch flares amber in a gloved hand at the edge of the frame."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "It's 48 BC. Julius Caesar has chased his rival Pompey to Egypt and gotten tangled in a civil war between Cleopatra and her brother.",
+      "visual": "Map arrow sweeps from Rome to Alexandria labeled CAESAR, 48 BC. Two crowned silhouettes, CLEOPATRA and HER BROTHER, face off over the palace."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "Caesar is outnumbered and besieged in the palace quarter. To stop the Egyptian fleet, his men set fire to the ships in the harbor.",
+      "visual": "Top-down harbor diagram: Egyptian ship icons crowd the water. Flaming arrows arc out from the palace; the ships ignite one after another in orange."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "The flames spread from the docks. And this is where the story splits.",
+      "visual": "Fire spreads along the waterfront buildings. The screen splits down the middle into two paths labeled VERSION A and VERSION B."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "Writing well over a century later, Plutarch says the fire destroyed the great library. Case closed?",
+      "visual": "Version A: a writer silhouette labeled PLUTARCH points; the library building is engulfed. A stamp reads 'CASE CLOSED?' with a wobbling question mark."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "Not quite. Seneca, writing earlier, gives a number: forty thousand books burned. And the historian Cassius Dio describes the fire hitting storehouses of grain and books near the docks.",
+      "visual": "Version B: the fire stays by the water. A row of harbor warehouses burns, with icons of grain sacks and scroll crates inside; a counter beside it reads 40,000."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "So many scholars think what burned were books stored by the harbor, perhaps waiting to be shelved or shipped, rather than the library itself.",
+      "visual": "Camera pulls back: the warehouses smolder at the waterfront while the library building, further inland, stands with only a little smoke."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "And here's a clue. About a generation later, Strabo visited the Mouseion and found it still working, with scholars dining together and a priest in charge.",
+      "visual": "Daylight returns. A traveler silhouette with a walking stick, labeled STRABO, enters the Mouseion; the dining-hall scene from earlier reappears with scholars at the table."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "Strangely, he doesn't describe the library itself. Gone? Shrunken? Not worth mentioning? We don't know.",
+      "visual": "Strabo's notebook page fills with drawings of gardens and halls, but a blank box labeled LIBRARY stays empty, with a blinking cursor of a question mark."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "The numbers for Caesar's fire grew over time, too. Seneca says forty thousand. Later writers, Aulus Gellius and Ammianus Marcellinus, say seven hundred thousand. Same fire, about seventeen times bigger.",
+      "visual": "A bar chart: a short bar labeled SENECA 40,000, then a towering bar labeled GELLIUS / AMMIANUS 700,000 shoots up and off the top of the screen. Kinetic text: SAME FIRE, 17x BIGGER."
+    },
+    {
+      "chapter": "Exile and fire",
+      "say": "So Caesar may have scorched the library, but he didn't kill it. The next suspect brought an army right into the neighborhood where the library stood.",
+      "visual": "The torch from earlier is extinguished with a puff. On the city map, a cluster of soldier icons marches toward the royal quarter, which is circled in red."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "Jump ahead three centuries. In the early 270s AD, Egypt was caught in a war between Rome and Queen Zenobia of Palmyra, who had seized it.",
+      "visual": "Timeline zips forward from 48 BC to about 272 AD. Map shows Palmyra in Syria with a crowned queen silhouette, ZENOBIA; her color spreads over Egypt."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "The emperor Aurelian took Egypt back. According to Ammianus Marcellinus, Alexandria lost most of the district called the Brucheion in that fighting. That was the royal quarter, where the Mouseion and the library had stood.",
+      "visual": "Roman army icons sweep across the map under the name AURELIAN. Zoom into an Alexandria street map: the Brucheion district, outlined in amber, crumbles into grey rubble blocks."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "Ammianus doesn't actually say the library burned. But here's the telling part. After the mid two hundreds, the library simply vanishes from the record. The last known members of the Mouseion date to the 260s.",
+      "visual": "A long scroll timeline where mentions of the library appear as small glowing dots, frequent at first, then sparse, then none after a marker at 260s AD. The final stretch of the scroll is blank."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "For many historians, this is the likeliest end of the main library. Not a famous blaze. A war in the streets, then silence.",
+      "visual": "Rubble settles; dust clears to an empty plaza. Kinetic text fades in quietly: NOT A BLAZE. SILENCE."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "But Alexandria had a second collection, a daughter library, in the Serapeum, the great temple of the god Serapis across town. A twelfth century scholar named Tzetzes put it at forty-two thousand eight hundred scrolls.",
+      "visual": "Pan across the map to a hilltop temple with columns, labeled SERAPEUM. Inside, a smaller set of shelves; a counter ticks to 42,800 with a footnote tag 'figure from 1100s'."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "In 391 AD, under the Christian emperor Theodosius, the bishop of Alexandria, Theophilus, pushed to shut down the pagan temples. After violent clashes between pagans and Christians, a Christian crowd tore the Serapeum down.",
+      "visual": "Date card 391 AD. Silhouette of a bishop with a staff; crowd silhouettes surge up the temple steps; columns topple in flat animation and a giant statue silhouette of Serapis cracks."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "That destruction was real, and a cultural disaster. But here's the surprise. The accounts focus on the temple and the great statue of Serapis. None clearly describes books going up in flames.",
+      "visual": "Three small source scrolls float up (RUFINUS, SOCRATES, THEODORET). Highlighted words appear: TEMPLE, STATUE. A search icon scans for BOOKS and returns an empty result."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "Were any scrolls still there by 391? That's genuinely debated. The historian Jonathan Theodore argues that by then, no great library was left to destroy.",
+      "visual": "Two speech bubbles from opposite sides: 'SOME SCROLLS?' and 'NOTHING LEFT'. Between them, the empty temple shelves sway slightly."
+    },
+    {
+      "chapter": "Death by a thousand cuts",
+      "say": "So by the end of the fourth century, the great library was almost certainly gone. Which makes the most famous destruction story of all very strange, because it supposedly happens two and a half centuries later.",
+      "visual": "The timeline zooms out: a big amber X at the 270s and a smaller one at 391, then a bright flashing marker far to the right labeled 640s with a question mark."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "In the early 640s, Arab armies under the general Amr ibn al-As captured Alexandria.",
+      "visual": "Map: an arrow from Arabia sweeps across Egypt to Alexandria. A rider silhouette with a banner, labeled AMR IBN AL-AS, arrives at the city walls."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "In a famous story, a scholar begs Amr to spare the library's books. Amr writes to Caliph Umar, often spelled Omar, for orders. The reply: if the books agree with the Quran, we don't need them. If they disagree, destroy them.",
+      "visual": "A letter flies from Alexandria to Medina and back. It unrolls with two branching arrows: 'AGREE → NOT NEEDED' and 'DISAGREE → DESTROY'. Label in corner: THE STORY."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "So, the story goes, the scrolls were handed out to the city's bathhouses as fuel, and it took six months to burn them all.",
+      "visual": "Flat cutaway of bathhouses with domed roofs; scrolls feed into furnaces, steam rises. A calendar flips through six months."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "It's a perfect story. Almost too perfect. Here's why historians reject it.",
+      "visual": "The whole bathhouse scene freezes and turns into a paper illustration; a giant red stamp slams down: LEGEND. Text: FOUR PROBLEMS."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "Problem one: timing. The story first appears around 1200, in a passing remark by a Baghdad physician named Abd al-Latif. The full version comes from Ibn al-Qifti, a few decades later. That's more than five centuries after the conquest.",
+      "visual": "Timeline from 642 to 1200: a long empty stretch, then two small author icons pop up at the far end labeled ABD AL-LATIF and IBN AL-QIFTI. A bracket labels the gap '550+ YEARS OF SILENCE'."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "Problem two: silence. Writers from around the time of the conquest, and medieval historians of every faith, say nothing about it.",
+      "visual": "A row of book icons labeled CHRISTIAN, BYZANTINE, COPTIC, MUSLIM, JEWISH chroniclers; each opens to a blank page with a 'no mention' tag."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "Problem three: the cast. The scholar who supposedly pleaded for the books, John the Grammarian, had most likely died long before the Arabs arrived.",
+      "visual": "A character card for JOHN THE GRAMMARIAN slides in, then a timeline shows his lifespan bar ending well before the 640s marker. The card flips to 'NOT AVAILABLE'."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "Problem four: the plot is recycled. The historian Ibn Khaldun tells an almost identical tale about books in conquered Persia.",
+      "visual": "Two story cards side by side, ALEXANDRIA and PERSIA, with the same illustration of scrolls and a caliph's letter. A 'COPY' stamp links them with an amber line."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "So where did it come from? The historian Bernard Lewis suggested it spread after Saladin broke up and sold off the great library of the Fatimid caliphs in Cairo. A tale of the revered Caliph Umar destroying books made that look far more respectable.",
+      "visual": "Map shifts to Cairo in the 1170s. A palace library's shelves are emptied, scrolls stacked under an auction gavel icon. A small scroll labeled 'UMAR STORY' rises from the scene like a shield."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "That part is a theory, not a certainty. But on the main point, modern historians are close to unanimous. The caliph story is a later legend. The library was gone before Amr ever arrived.",
+      "visual": "Lewis's theory gets a small 'THEORY' tag. Then a bold summary card: CALIPH STORY = LATER LEGEND. LIBRARY = ALREADY GONE."
+    },
+    {
+      "chapter": "The caliph who wasn't there",
+      "say": "So, no single villain and no single night. That leaves one last question: how much did we actually lose? And here, the numbers get slippery.",
+      "visual": "The suspect lineup from the cold open returns; all four cards fade out. A single number counter appears, digits spinning wildly and refusing to settle."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "Ancient writers give figures from forty thousand scrolls to seven hundred thousand. Tzetzes, writing over a thousand years later, offers a suspiciously precise breakdown: four hundred ninety thousand in the palace library, plus the Serapeum's forty-two thousand eight hundred.",
+      "visual": "A number line from 40,000 to 700,000 with source tags dropping onto it: SENECA, ARISTEAS, TZETZES, GELLIUS, AMMIANUS. Tzetzes' tag shows a neat breakdown 490,000 + 42,800 with a raised-eyebrow icon."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "And remember, a scroll is not a book. One long work could fill dozens of scrolls, and libraries kept duplicates.",
+      "visual": "A single bound book icon splits apart into a fan of 24 small scrolls. Then several scrolls duplicate with 'COPY' tags."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "Roger Bagnall ran the numbers the other way. He counted the Greek authors we know of up to the end of the third century BC: about six hundred twenty-five. Even if each filled fifty scrolls, that's only about thirty-one thousand.",
+      "visual": "A grid of about 625 tiny author silhouettes fills the screen, labeled 'KNOWN AUTHORS TO 200 BC'. Each multiplies into a bundle of 50 scrolls; a total counter climbs and stops at 31,250."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "His verdict: the ancient figures \"do not deserve any credence,\" and the real numbers were probably lower, perhaps by as much as ten times. Others put it higher. The honest answer is, nobody knows.",
+      "visual": "The towering 700,000 bar from earlier shrinks down by a factor of ten. A second, taller dashed bar labeled OTHER ESTIMATES flickers beside it. Kinetic text: NOBODY KNOWS."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "What we do know is what's missing. Aeschylus wrote around eighty plays, maybe more. Seven survive. Sophocles wrote more than a hundred twenty. Seven survive. Euripides wrote around ninety. Fewer than twenty survive.",
+      "visual": "Three grids of tiny theater-mask icons, one per playwright. Most masks fade to grey outlines; only a few stay lit in amber, with counters: 7, 7, and about 18."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "Eratosthenes' Geography? Lost, known only through quotations by other writers.",
+      "visual": "An empty display plinth labeled GEOGRAPHY by ERATOSTHENES. A few floating quotation marks circle it like ghosts, each tagged with a later author (STRABO)."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "But here's what most people miss. Those works didn't vanish because one building burned. Papyrus decays. In a humid port city, scrolls had to be recopied again and again, or they crumbled.",
+      "visual": "A time-lapse of a single scroll: it browns, curls, develops holes and crumbles. A hand appears just in time to copy it onto a fresh scroll, and the cycle repeats faster and faster."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "A book survived only if, generation after generation, someone cared enough to copy it.",
+      "visual": "A relay-race line of copyist silhouettes passes a glowing scroll down through the centuries. Near the end, a copyist is missing; the scroll drops and its glow goes out."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "And sometimes, the lost come back. In the 1890s, two young Oxford scholars, Grenfell and Hunt, dug into ancient rubbish mounds at Oxyrhynchus in Egypt and pulled out papyri by the basketful, including a lost poem by Sappho.",
+      "visual": "Desert dig scene: two explorer silhouettes with shovels at a mound labeled OXYRHYNCHUS. Baskets overflow with papyrus scraps; one scrap glows amber with the label SAPPHO."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "So, what really happened to the Library of Alexandria? The best evidence points to a slow death, not a single fire. Scholars driven out in 145 BC. Books burned by Caesar's harbor in 48 BC. The royal quarter wrecked in the 270s. The last great temple torn down in 391.",
+      "visual": "The full timeline returns and lights up four amber markers in sequence: 145 BC (scholars scatter), 48 BC (harbor fire), 270s AD (Brucheion rubble), 391 AD (Serapeum falls). The 640s marker is crossed out as LEGEND."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "And beneath it all, centuries when the patrons, the funding and the copying quietly ran out. As Bagnall bluntly put it, \"The destruction simply is not important.\"",
+      "visual": "The timeline's background slowly fades from bright amber to grey from left to right, like a light dimming. Kinetic text: NOT ONE FIRE. CENTURIES OF NEGLECT."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "Great libraries rarely die in a blaze. They die when people stop caring for them. The Library of Alexandria wasn't murdered in a night. It was forgotten over centuries. And that can happen anywhere.",
+      "visual": "Slow pullback from the empty site of the ancient library to a modern city skyline and then a single modern bookshelf, its lamp flickering. The flicker steadies and glows amber."
+    },
+    {
+      "chapter": "What we really lost",
+      "say": "If you love it when the real story beats the legend, there are more mysteries like this one waiting here on The Eureka Archive.",
+      "visual": "A scroll rolls shut and becomes The Eureka Archive logo in teal and amber, with a single amber spark."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Alexander the Great founded Alexandria c. 332/331 BC; died 323 BC; Ptolemy I took control",
+      "title": "Alexandria (New World Encyclopedia)",
+      "url": "https://www.newworldencyclopedia.org/entry/Alexandria"
+    },
+    {
+      "claim": "Ptolemy I and Demetrius of Phalerum; library opened under Ptolemy II; foreign scholars expelled by Ptolemy VIII c. 145 BC; Caesar's 48 BC harbor fire; Plutarch vs Seneca's 40,000; Serapeum torn down 391; Amr took Alexandria; Umar bathhouse story from 13th century, rejected by modern historians",
+      "title": "Who burned the Library of Alexandria? (National Geographic)",
+      "url": "https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt"
+    },
+    {
+      "claim": "Library probably built under Ptolemy II (283-246 BC); Letter of Aristeas late and inaccurate; Mouseion in the Brucheion; scholars' salaries, meals, tax exemption (Strabo); Pinakes 120 books; Eratosthenes third head librarian; Archimedes-in-Alexandria is legend; estimates 40,000-700,000; Cassius Dio storehouses of grain and books; Aristarchus fled to Cyprus; Aurelian destroyed Brucheion; last Mouseion references 260s; Jonathan Theodore on no Great Library by 391; al-Qifti earliest full source; MacLeod, Lewis critiques",
+      "title": "Library of Alexandria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+    },
+    {
+      "claim": "Ancient figures (Aristeas 200,000/500,000; Tzetzes 400,000+90,000+42,800; Gellius and Ammianus 700,000; Seneca 40,000) 'do not deserve any credence'; numbers probably lower by up to an order of magnitude; 625 known authors x 50 rolls = 31,250; Galen anecdotes doubted; Aurelian suspect; humidity and decay; 'The destruction simply is not important'",
+      "title": "Alexandria: Library of Dreams, Roger S. Bagnall, Proceedings of the American Philosophical Society 146 (2002)",
+      "url": "https://archive.nyu.edu/bitstream/2451/28263/2/D172-Alexandria%20Library%20of%20Dreams.pdf"
+    },
+    {
+      "claim": "Galen: books seized from ships, originals kept and labeled 'from the ships'; Athens' official copies of Aeschylus, Sophocles, Euripides borrowed against 15 talents, originals kept, copies returned",
+      "title": "Library of Alexandria: books copy (Antiquitatem)",
+      "url": "https://www.antiquitatem.com/en/library-of-alexandria-books-copy/"
+    },
+    {
+      "claim": "Galen, Commentary on Hippocrates' Epidemics 3: Ptolemy Euergetes and the fifteen talents of silver",
+      "title": "Keep the Silver, Give Me the Books! (Sententiae Antiquae)",
+      "url": "https://sententiaeantiquae.com/2019/03/03/keep-the-silver-give-me-the-books/"
+    },
+    {
+      "claim": "Galen's acquisition stories attributed to Ptolemy III; evidence anecdotal; library gathered city editions of Homer (Marseilles, Chios, Sinope); Demetrius a pupil of Theophrastus, ruled Athens 317-307 BC, counsellor to Ptolemy I",
+      "title": "The Enlightened King: Francesca Schironi (University of Michigan, Department of Classical Studies)",
+      "url": "https://ancphil.lsa.umich.edu/-/downloads/faculty/schironi/enlightened-king.pdf"
+    },
+    {
+      "claim": "Seneca 40,000 books; Livy quote; Plutarch Caesar 49 'destroyed the great library'; Cassius Dio 42.38; Strabo on Mouseion; Gellius 700,000; Aurelian and the Bruchion (Ammianus 22.16.15)",
+      "title": "The Library of Alexandria (Encyclopaedia Romana, University of Chicago)",
+      "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_Romana/greece/paganism/library.html"
+    },
+    {
+      "claim": "Serapeum daughter library; Tzetzes 42,800 scrolls; Theodosius' 391 decrees; Theophilus; Rufinus' description of the Serapeum does not mention books",
+      "title": "The Daughter Library (Encyclopaedia Romana, University of Chicago)",
+      "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_Romana/greece/paganism/daughter.html"
+    },
+    {
+      "claim": "Ammianus: 700,000 books burned in the Alexandrine war under Caesar; Bruchion lost under Aurelian",
+      "title": "Ammianus Marcellinus, Res Gestae 22.16 (Perseus)",
+      "url": "https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/22.16.12-22.16.19"
+    },
+    {
+      "claim": "Ammianus Marcellinus 22.16.13-14 text",
+      "title": "Ammianus Marcellinus, Histories 22.16.13-14 (Open University)",
+      "url": "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-6.5"
+    },
+    {
+      "claim": "Strabo's Mouseion: common dining hall, priest appointed formerly by kings now by Caesar; salaries, no taxes",
+      "title": "Musaeum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Musaeum"
+    },
+    {
+      "claim": "Ptolemy VIII's 145 BC purge; intellectuals among victims and exiles (to Athens, Rhodes); hostile ancient sources",
+      "title": "Ptolemy VIII Physcon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ptolemy_VIII_Physcon"
+    },
+    {
+      "claim": "Ptolemy VIII's persecution scattered Museum scholars across Greek lands (Menecles of Barca)",
+      "title": "E. R. Bevan, The House of Ptolemy, ch. 10 (LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Africa/Egypt/_Texts/BEVHOP/10*.html"
+    },
+    {
+      "claim": "Eratosthenes invited by Ptolemy III, chief librarian; nicknames Pentathlos and Beta (Suda), meaning uncertain; Archimedes dedicated the Method to him; Cleomedes' account: 1/50 of a circle, 5,000 stadia, 250,000 stadia",
+      "title": "Eratosthenes, Dictionary of Scientific Biography (MacTutor, St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Eratosthenes.pdf"
+    },
+    {
+      "claim": "Syene/Alexandria method; stadion length debated (157 m vs 185 m); 185 m gives about 15% too large, 157 m much closer",
+      "title": "Measuring the Earth (Ohio State University Astronomy 161)",
+      "url": "https://www.astronomy.ohio-state.edu/thompson.1847/161/measearth.html"
+    },
+    {
+      "claim": "Archimedes' Method addressed to Eratosthenes",
+      "title": "Archimedes on mechanical and geometric methods (MacTutor)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_The_Method/"
+    },
+    {
+      "claim": "Callimachus' Pinakes: 120 rolls, authors in classes, biographical data, opening words; one of the earliest bibliographies; survives in fragments",
+      "title": "Callimachus Produces the Pinakes (History of Information)",
+      "url": "https://www.historyofinformation.com/detail.php?id=136"
+    },
+    {
+      "claim": "Euclid: almost nothing reliably known; no ancient source states he worked in the Museum; Alexandria link comes from later writers (Proclus, Pappus)",
+      "title": "Alexander Jones, Euclid the Elusive Geometer (NYU)",
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/63988/2/Jones%202005%20Euclid%20the%20Elusive%20Geometer%20Oxford.pdf"
+    },
+    {
+      "claim": "Umar story first in Abd al-Latif (c. 1200), full in Ibn al-Qifti; John the Grammarian lived earlier; Ibn Khaldun's parallel Persia story; no contemporary or medieval historian mentions it; possible origin in Saladin's sale of the Fatimid library",
+      "title": "The Vanished Library, Bernard Lewis (New York Review of Books, 1990)",
+      "url": "https://www.nybooks.com/articles/1990/09/27/the-vanished-library-2/"
+    },
+    {
+      "claim": "Bar Hebraeus' version: Caliph's reply on the Quran; books distributed to the baths and burned in six months",
+      "title": "Bar Hebraeus, Chronicum Syriacum extract (Open University)",
+      "url": "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-6.7"
+    },
+    {
+      "claim": "Decline gradual over centuries; contemporary writers (John of Nikiou, John Moschus, Sophronius) silent on the 640s destruction; Aurelian's campaign 270s",
+      "title": "The Destruction of the Great Library of Alexandria (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/article/207/the-destruction-of-the-great-library-of-alexandria/"
+    },
+    {
+      "claim": "Aeschylus ~80+ plays, 7 survive; Sophocles 120+ (123 per Suda), 7 survive; Euripides ~90, 18-19 survive",
+      "title": "Greek Tragedies: list of surviving plays (University of Vermont)",
+      "url": "https://www.uvm.edu/~jbailly/courses/tragedy2016/listOfTragedies.html"
+    },
+    {
+      "claim": "Grenfell and Hunt, two young Oxford scholars, found the rubbish mounds of Oxyrhynchus in 1896/7; papyri by the basketful; a poem of Sappho in volume 1",
+      "title": "Oxyrhynchus Papyri: Introduction (University of Oxford)",
+      "url": "https://oxyrhynchus.site.ox.ac.uk/introduction"
+    },
+    {
+      "claim": "Word museum from Greek mouseion, seat of the Muses; first used in English for the Alexandrian institution",
+      "title": "museum (Online Etymology Dictionary)",
+      "url": "https://www.etymonline.com/word/museum"
+    }
+  ]
+}

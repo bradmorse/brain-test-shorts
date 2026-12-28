@@ -563,6 +563,29 @@
       },
       "weak": "Voynich, Antikythera (old hits only), Tesla vs Edison, Semmelweis, Beale ciphers, Archimedes death ray, Oak Island, history of optical illusions, Bletchley Park, Mary Celeste",
       "pattern": "'Finally solved / what really happened' framing pulls millions in 2025-26; faceless narrated channels (First Humans, Lost in Time, Brew, Nils History, fern) win, typically 12-50 min."
-    }
+    },
+    "schedule": "Daily at 3:00 PM Central, one long-form video per day, in topic order 01-08.",
+    "upload_method": "Video >100MB: split into 90MB parts (split -b 90m -d -a 1) committed to orphan branch 'staging-longform' (force-pushed, one commit), browser fetches raw parts, new File([blobs]) -> ytcp-uploads-dialog input. Title/description via execCommand insertText; thumbnail via #file-loader; Show more -> paid promotion No, altered content No, tags typed for real then Enter; End screen: Add -> '2 videos' template -> Save; subtitles need a video language first (skipped). Releases API is blocked in this session.",
+    "videos": [
+      {
+        "n": 1,
+        "slug": "01-pyramids",
+        "title": "How the Pyramids Were Actually Built (The Real Evidence)",
+        "video_id": "cO-ns8knxvQ",
+        "length": "16:19",
+        "scheduled": "Dec 28, 2026 3:00 PM",
+        "thumbnail_text": "NOT ALIENS"
+      }
+    ],
+    "scripts_ready": [
+      "01-pyramids",
+      "02-kryptos",
+      "03-roman-concrete",
+      "04-dyatlov",
+      "05-alexandria",
+      "06-roanoke",
+      "07-gobekli-tepe",
+      "08-ancient-inventions"
+    ]
   }
 }

@@ -1,0 +1,618 @@
+{
+ "slug": "07-gobekli-tepe",
+ "title_options": [
+  "Göbekli Tepe: Who Built a Temple 6,000 Years Before Stonehenge?",
+  "Göbekli Tepe: The Temple Older Than Writing",
+  "Hunter-Gatherers Built This 11,000 Years Ago. Then It Got Stranger",
+  "Göbekli Tepe: Was the World's First Temple Ever a Temple?",
+  "The Stone Giants That Broke the Story of Civilization"
+ ],
+ "title": "Göbekli Tepe: Who Built a Temple 6,000 Years Before Stonehenge?",
+ "thumbnail": {
+  "text": "BEFORE FARMING?",
+  "concept": "One towering T-shaped stone pillar dead center on a dark teal background, lit from below in amber, with two carved arms and hands glowing along its sides. A tiny human silhouette at its base for scale. Far in the background, a very small Stonehenge silhouette. Bold white-and-amber text top left."
+ },
+ "description_hook": "Eleven and a half thousand years ago, before writing, metal or farming, someone raised ten-ton stone giants with carved arms on a hill in southeastern Turkey. We follow the survey that missed Göbekli Tepe, the radiocarbon clues that dated it, the comet and lost-civilization claims, and the new discoveries of houses, cisterns and graves that are changing what archaeologists think it was. #GobekliTepe #AncientHistory #Archaeology",
+ "tags": [
+  "Göbekli Tepe",
+  "Gobekli Tepe",
+  "Gobekli Tepe explained",
+  "oldest temple in the world",
+  "Klaus Schmidt",
+  "Karahan Tepe",
+  "Taş Tepeler",
+  "Vulture Stone",
+  "Neolithic",
+  "older than Stonehenge",
+  "Graham Hancock",
+  "Ancient Apocalypse",
+  "ancient mysteries",
+  "history documentary",
+  "archaeology"
+ ],
+ "pronounce": {
+  "Göbekli Tepe": "Guh-bek-LEE TEH-peh",
+  "GÖBEKLI TEPE": "Guh-bek-LEE TEH-peh",
+  "Şanlıurfa": "Shahn-luh-OOR-fah",
+  "Klaus Schmidt": "Klowss Shmit",
+  "Schmidt": "Shmit",
+  "Schmidt's": "Shmits",
+  "Karacadağ": "Kah-rah-jah-DAH",
+  "einkorn": "INE-korn",
+  "Sweatman": "SWET-man",
+  "Dimitrios Tsikritsis": "Dee-MEE-tree-oss Tsee-KREET-sees",
+  "Julia Schönicke": "YOO-lee-ah SHUH-nih-keh",
+  "Julia Gresky": "YOO-lee-ah GRESS-kee",
+  "Taş Tepeler": "Tahsh Teh-peh-LEHR",
+  "Karahan Tepe": "Kah-rah-HAHN TEH-peh",
+  "Necmi Karul": "Nedge-MEE Kah-ROOL",
+  "Karul": "Kah-ROOL",
+  "BCE": "B C E",
+  "UNESCO": "you-NESS-koh",
+  "NPR": "N P R"
+ },
+ "beats": [
+  {
+   "chapter": "Cold open",
+   "say": "Imagine you're standing on a bare hilltop in southeastern Turkey, about eleven and a half thousand years ago. In front of you, a ring of stone giants.",
+   "visual": "Dawn over a rolling dry plain. Camera rises up a hill to reveal a circle of tall T-shaped stone pillars in silhouette against an amber sky. Wind lines drift past."
+  },
+  {
+   "chapter": "Cold open",
+   "say": "The tallest stand more than five meters high and weigh up to ten tons. And they have arms.",
+   "visual": "Three human silhouettes stack on each other's shoulders beside the tallest pillar and still fall short; a height marker pops up. A counter ticks up to '10 TONS'. Then two carved arms slowly fade in along the pillar's sides."
+  },
+  {
+   "chapter": "Cold open",
+   "say": "Carved hands meet across a stone belly. Foxes, snakes and vultures crawl across the surface.",
+   "visual": "Close-up of the pillar's side: engraved lines draw on in amber, two hands meeting at the front above a belt. A fox, a snake and a vulture outline themselves in sequence."
+  },
+  {
+   "chapter": "Cold open",
+   "say": "Now here's the problem. The people who raised these stones had no writing. No metal. No pottery. And, as far as we can tell, no farms.",
+   "visual": "Kinetic text: four icons appear in a row (a clay tablet, a bronze axe, a pot, a wheat field) and each gets a bold amber X stamped over it."
+  },
+  {
+   "chapter": "Cold open",
+   "say": "So who built this? How do we know how old it is? And why are the archaeologists digging it today rethinking the famous story that this was the world's first temple?",
+   "visual": "Three question cards flip in one after another: WHO? HOW OLD? A TEMPLE? The last card cracks down the middle."
+  },
+  {
+   "chapter": "Cold open",
+   "say": "By the end of this video, you'll know what the evidence actually shows, and why it may be even stranger than the legend.",
+   "visual": "Title card: GÖBEKLI TEPE in big amber letters over the stone circle, subtitle 'older than writing' types on beneath."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "The place is called Göbekli Tepe. In Turkish, that means Potbelly Hill. And until the 1990s, almost nobody had heard of it.",
+   "visual": "Map of Turkey (country outline) slides in; a pin drops in the southeast. The name GÖBEKLI TEPE appears, then a cartoon hill with a round belly-shaped bulge and the translation 'Potbelly Hill'."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "It sits on a ridge about fifteen kilometers northeast of the city of Şanlıurfa, in southeastern Turkey. The mound itself rises about fifteen meters.",
+   "visual": "Zoom into the map: a dot for Şanlıurfa, a dotted line 15 km to the northeast ending at the hill. A vertical ruler beside the mound reads 15 m."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "In 1963, a survey team from Istanbul University and the University of Chicago walked across it.",
+   "visual": "Flat silhouettes of surveyors with clipboards and a jeep cross the hill. A date tag '1963' and two small university pennants (generic, no logos) flap above them."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "They noticed flint tools scattered on the slopes. They also saw slabs of limestone poking out of the ground.",
+   "visual": "Top-down view of the hill: tiny flint flake icons sprinkle across it. A few pale rectangles stick up out of the soil."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "And they made an understandable mistake. They took those slabs for grave markers, and decided part of the hill was a much later cemetery.",
+   "visual": "One surveyor points at a slab; a thought bubble shows a row of tombstones. A label stamps on: 'MEDIEVAL CEMETERY?' The team walks away."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "Those slabs were the tops of the pillars. One of the most important archaeological sites on Earth sat right under their feet, and it would wait three more decades.",
+   "visual": "Cutaway: the ground turns transparent beneath the walking surveyors, revealing the full buried pillars below them. A calendar flips rapidly from 1963 to 1994."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "In 1994, a German archaeologist named Klaus Schmidt was revisiting old survey reports. He drove out to the hill.",
+   "visual": "A simple flat figure with glasses flips through a stack of papers; one page glows amber with the words 'Göbekli Tepe'. A small car drives along a road to the hill."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "He recognized what the first team hadn't. These weren't gravestones. They were the heads of something huge.",
+   "visual": "Close-up of a slab top. Dotted outline extends downward through the soil, sketching a giant T-shaped pillar. Text: NOT A GRAVESTONE."
+  },
+  {
+   "chapter": "The hill everyone missed",
+   "say": "In 1995, he began digging, working with the Şanlıurfa Museum and the German Archaeological Institute. What came out of the ground would make headlines around the world.",
+   "visual": "Timeline marker '1995'. Shovels and brushes animate; soil peels back layer by layer to reveal the first pillar. Newspaper icons spin in from the edges."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "Here's what Schmidt's team found. Great rings of stone, roughly ten to thirty meters across.",
+   "visual": "Top-down diagram: a large circular wall draws on, with a scale bar from 10 m to 30 m. Pillars appear as small dark rectangles set into the wall."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "The excavators labeled the first four Enclosures A, B, C and D. Each has T-shaped limestone pillars set into a stone wall, and two even bigger pillars standing in the middle.",
+   "visual": "Four circles labeled A, B, C, D arrange themselves on a plan. In D, two tall central pillars rise up in a 3/4 view, ringed by smaller ones."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "The tallest are up to five and a half meters high. Schmidt estimated the biggest weighed between seven and ten tons.",
+   "visual": "A pillar stands beside a height scale reaching 5.5 m. A balance scale tips: the pillar on one side, a stack of seven to ten small car icons on the other."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "And these aren't just posts. Look closely at the two central pillars of Enclosure D.",
+   "visual": "Camera glides between the two central pillars of D. Light sweeps across their sides."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "Running down the sides are arms, bent at the elbow. Hands meet across the stomach. Below them, a belt, and a loincloth.",
+   "visual": "On one pillar, carved arms draw on along both sides, bending at the elbow; hands with long fingers meet at the front. A belt line and a hanging loincloth appear below. Labels: ARM, HANDS, BELT."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "The T is a body. The excavators read the top bar as a head. These pillars are stylized giant people, standing in a ring.",
+   "visual": "The T-pillar morphs briefly into a simple human silhouette with a head and torso, then morphs back. Text: THE T IS A BODY."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "And the carvings around them are wild. Every enclosure seems to have its own favorite animal.",
+   "visual": "The four enclosure circles return; each one fills with a small animal icon in turn."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "Snakes dominate in Enclosure A. Foxes in B. Wild boars in C. And in D, birds.",
+   "visual": "Enclosure A: wavy snake lines slither down a pillar. B: a leaping fox. C: a boar with tusks. D: a flock of birds, with a vulture landing in front."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "Some archaeologists think the animals may have stood for different groups of people, like emblems. Nobody knows for sure.",
+   "visual": "Four simple family-group silhouettes, each holding a banner with one of the animals. A question mark floats above them."
+  },
+  {
+   "chapter": "Stone giants with hands",
+   "say": "But before we can ask who these people were, we need to answer a harder question. How do we actually know any of this is eleven thousand years old?",
+   "visual": "The camera pulls back from the pillars; a giant stopwatch fades in over the site with its hands spinning backward."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "You can't carbon date a stone. So the team had to get clever. Radiocarbon dating only works on things that were once alive.",
+   "visual": "A pillar with a lab sample tube held up to it; a red 'NO CARBON' sign flashes. A lightbulb pops on above a researcher silhouette. Text: ONCE-LIVING THINGS ONLY."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "Living things take in carbon fourteen. When they die, it decays, and half of it disappears about every five thousand seven hundred and thirty years. Measure what's left, and you have a clock.",
+   "visual": "A leaf and a bone icon glowing with little carbon dots. When a skull-and-crossbones tag appears, dots begin to blink out. A half-life graph draws a downward curve with a label at 5,730 years, then the curve curls into the face of a clock whose hands click into place."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "First, the team tried dating thin mineral crusts that formed on the stones after they were buried. The results came back clearly too young.",
+   "visual": "Close-up of a pillar surface: a thin amber crust grows on it. A result card slides up and gets stamped TOO YOUNG."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "So they looked for something better. Buried inside the plaster on Enclosure D's walls were tiny bits of organic material.",
+   "visual": "Cutaway of a wall: plaster layer magnified; small dark specks of plant matter glow inside it. A pair of tweezers lifts one out."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "That plaster dated to roughly 9700 to 9300 BCE. Charcoal from the deepest layers, near the bedrock, gave dates in the same range.",
+   "visual": "Timeline bar stretches across the screen. A bright amber block lands between 9700 and 9300 BCE. A charcoal icon drops in and lands in the same block."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "Put it all together, and UNESCO, which made the site World Heritage in 2018, puts the monuments between about 9600 and 8200 BCE.",
+   "visual": "A heritage-style badge (generic) stamps '2018'. The timeline widens to show a long band from 9600 to 8200 BCE."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "Let's make that real. The first ditch at Stonehenge was dug around 3000 BCE. Göbekli Tepe is more than six thousand years older.",
+   "visual": "Two-column timeline: Göbekli Tepe pillar on the far left, a Stonehenge silhouette far to the right. A bracket between them counts up: 6,000+ YEARS."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "And the oldest known writing, from ancient Mesopotamia, comes about six thousand years after Göbekli Tepe's first enclosures.",
+   "visual": "A clay tablet icon with wedge marks appears at the Stonehenge end of the timeline. A small arrow labels it 'first writing'."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "Think about that. If you stood at Göbekli Tepe when it was new, Stonehenge would be further in your future than Stonehenge is in ours today.",
+   "visual": "A figure stands at the far left of the timeline, looking right through a telescope; the Stonehenge silhouette is tiny and distant. Mirror image: a modern figure looking back left at Stonehenge."
+  },
+  {
+   "chapter": "Older than anyone thought",
+   "say": "And that date caused a huge problem. Because according to the textbooks, people this early weren't supposed to build anything like this.",
+   "visual": "A textbook icon slams shut; a crack runs down its cover."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "For generations, the story of civilization went like this. First, people learn to farm. Farming creates surplus food, and surplus lets people settle down and build villages.",
+   "visual": "An old-style textbook opens; a flowchart builds left to right across its pages: wheat icon, arrow, grain sacks, arrow, village of huts. Each box clicks in."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "Only then do you get specialists, priests, temples and monuments. Göbekli Tepe seemed to flip that chart upside down.",
+   "visual": "The flowchart continues: arrow, a priest silhouette, arrow, a temple. Then the whole chart spins and reverses: the temple jumps to the front of the chain."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "Researchers found no domesticated crops. The animal bones came from wild game. The builders looked like hunter-gatherers.",
+   "visual": "Left: a wild wheat stalk with a label 'WILD'. Right: a gazelle silhouette bounding across the plain. A small hunter silhouette with a bow follows."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "Schmidt put it bluntly to Smithsonian magazine. 'This is the first human-built holy place.'",
+   "visual": "Kinetic quote text types on in amber: 'This is the first human-built holy place.' Attribution: Klaus Schmidt, Smithsonian. A flat silhouette of the pillars behind."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "His idea was thrilling. Maybe it wasn't farming that brought people together. Maybe it was religion.",
+   "visual": "Silhouettes of small groups walk in from every edge of a map toward the hill, converging on the stone circle."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "In this picture, big groups gathered to raise the pillars and to feast. And feeding all those workers might have nudged people toward cultivating wild grain.",
+   "visual": "Crowd silhouettes haul a pillar on log rollers with ropes. Nearby, figures gather wild wheat into baskets; a large stone basin steams."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "There was even a tantalizing clue nearby. A 1997 DNA study of wheat suggested that einkorn, one of the first crops ever domesticated, was tamed in the Karacadağ mountains, in the same region of southeastern Turkey.",
+   "visual": "Map zooms out slightly; a range of mountains labeled Karacadağ lights up near the Göbekli Tepe pin. A double-helix icon twists, then turns into an einkorn wheat ear."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "Temple first, farming second. It was one of the biggest ideas in archaeology. And it made Göbekli Tepe famous.",
+   "visual": "Big kinetic text: TEMPLE FIRST? Flashbulb sparks and a montage of magazine-cover silhouettes (generic) fly past."
+  },
+  {
+   "chapter": "Temple before farming?",
+   "say": "But once a site is famous enough, it starts to attract other theories too. Some of them involve a comet.",
+   "visual": "The night sky darkens over the hill. A bright streak cuts across it from top left."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "Meet Pillar 43, in Enclosure D. People call it the Vulture Stone, and it has launched a thousand internet theories.",
+   "visual": "A single pillar slides center screen. Label: PILLAR 43, 'THE VULTURE STONE'. Carvings start drawing on."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "It's crowded with carvings. A vulture with a circle near its wing. A scorpion. And near the bottom, a man with no head.",
+   "visual": "Carvings appear one by one with soft pops: a vulture with outstretched wing and a small circle beside it, a scorpion below, and a simple headless human figure at the base."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "In 2017, two researchers at the University of Edinburgh, Martin Sweatman and Dimitrios Tsikritsis, offered a dramatic reading.",
+   "visual": "Two flat researcher silhouettes at a computer. Date tag 2017. A screen shows the pillar with star dots overlaid."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "They argued the animals were constellations. Matching them to the sky, they said, pointed to a date around 10,950 BCE, when they believe a comet struck the Earth. Most scientists doubt that impact ever happened.",
+   "visual": "Animal carvings lift off the pillar and turn into dot-and-line constellations in a planetarium sky. A date counter spins to 10,950 BCE; a comet streaks down toward a cartoon globe, and a small 'DISPUTED' tag stamps beside it."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "Then there's a bigger claim. In books, and in the 2022 Netflix series Ancient Apocalypse, writer Graham Hancock has argued that an advanced civilization was wiped out at the end of the Ice Age.",
+   "visual": "A TV screen icon with a play button. Behind it, an imagined glowing city skyline crumbles under a wave and falling sky. Text: 'THE LOST CIVILIZATION CLAIM'."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "In this view, survivors taught hunter-gatherers farming, monumental building and astronomy, and a lost civilization had a hand in places like Göbekli Tepe.",
+   "visual": "A robed silhouette hands glowing icons (wheat, a pillar, a star) to a group of hunter silhouettes. A giant fingerprint stamps over the stone circle."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "The headless man, the comet theory suggests, stands for catastrophe. It's a gripping story. So here's what the evidence says.",
+   "visual": "The headless figure glows briefly, then the glowing city fades out. The plain stone circle remains under a neutral sky. Text: THE EVIDENCE."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "Göbekli Tepe's own excavators wrote a formal reply. The comet date for Pillar 43 was roughly seven hundred to a thousand years older than the oldest radiocarbon date from Enclosure D.",
+   "visual": "Timeline: an amber marker at 10,950 BCE, a teal block for Enclosure D's dates starting later. A bracket between them reads '700 to 1,000 YEARS TOO EARLY'."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "They pointed out it's very unlikely Stone Age people saw the same constellations later named by Greek and Middle Eastern astronomers. And with more than sixty pillars known, focusing on just a few is risky.",
+   "visual": "A Greek-style scorpion constellation and the Stone Age scorpion carving side by side, with a 'not the same' symbol between. Then a grid of sixty small pillar icons; only three highlighted."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "Even the headless man is ambiguous. The excavators noted the figure is carved with its genitals emphasized, which hardly says lifeless. And vultures and severed heads show up in Stone Age funeral imagery across the region.",
+   "visual": "The headless figure with a small abstract emphasis mark (no explicit detail). Beside it, icons of a skull and a vulture link to a map dot labeled 'other Neolithic sites'."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "As for a lost civilization, nobody has found its tools, cities, crops or writing. The Society for American Archaeology even asked Netflix to reclassify the series as science fiction.",
+   "visual": "An empty display case with four labeled empty plinths: TOOLS, CITIES, CROPS, WRITING. Then a letter icon with a 'SCIENCE FICTION?' label slides toward a TV screen."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "Lee Clare, who now coordinates the German team's work, told NPR: 'Some of these guys go to the site for half an hour and think they can explain the whole site.'",
+   "visual": "Kinetic quote text in amber over a slow pan across the pillars. Attribution: Lee Clare, NPR."
+  },
+  {
+   "chapter": "Comets and lost civilizations",
+   "say": "But there's one more mystery here, and for years even the archaeologists believed it. The whole site, they said, was buried. On purpose.",
+   "visual": "The stone circle sits in daylight; suddenly dirt begins pouring in from above, filling the ring. Text: BURIED ON PURPOSE?"
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "When Schmidt dug into the enclosures, they were packed full of rubble, flint and animal bone, all the way up.",
+   "visual": "Cutaway of an enclosure: the space between pillars is stuffed with layers of rocks, flint chips and bone icons, right to the pillar tops."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "His explanation was dramatic. When an enclosure was finished, people deliberately filled it in, burying it and then building again.",
+   "visual": "Animated sequence: figures carry baskets and dump soil into a ring until it vanishes; then a new ring is built beside it. Loop shows this happening several times."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "It's one of the most repeated facts about Göbekli Tepe. And the team that took over after Schmidt's death in 2014 now doubts it.",
+   "visual": "The 'FACT' label above the buried ring wobbles, then a big amber question mark replaces it. Date tag '2014' fades in softly."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Remember, this is a hill. And people kept building on it, higher and higher, for well over a thousand years.",
+   "visual": "Side-view cutaway of the hill: building outlines stack up the slope over time, with a timeline ticking beside them."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Archaeologist Julia Schönicke studied the fill and concluded it was mainly the result of slope slides. Soil and debris slumped down from above and poured into the hollows where the enclosures sat.",
+   "visual": "Same cross-section: the upper slope gives way. A brown wave of soil, stones and rubble slides downhill and pours into the round enclosure. Arrows show the flow."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Some of the walls nearest the slope show clear signs of being pushed by the hillside behind them.",
+   "visual": "A wall in the cross-section tilts slowly inward, with pressure arrows from the slope behind it."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "That's not to say people never shaped the fill. The same work suggests one enclosure may have been partly left open for a while, like a place of memory.",
+   "visual": "Enclosure D shown with its upper section still open to the sky while soil builds up slowly around it. A faint glow over the central pillars."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Then came a new clue. For decades, excavators had found hundreds of loose fragments of human bone scattered across the site, but almost no intact graves.",
+   "visual": "Scattered small bone fragment icons appear all over a site plan. A counter ticks up to 928."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "In September 2026, a team led by Julia Gresky of the German Archaeological Institute published two intact burials: a shared pit holding three people, and a single grave, both around ten and a half thousand years old.",
+   "visual": "Two grave outlines draw on: a kidney-shaped pit with three simple figure outlines, and a separate oval with one flexed figure. Labels: 3 PEOPLE, 1 PERSON. Date tag SEPT 2026."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "They argue many of the loose bones started out in graves higher up the mound and slid down into the buildings when the slopes gave way.",
+   "visual": "Graves near the top of the hill; a slide carries tiny bone icons down the slope into the enclosures below."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Graves. Homes uphill. That raises a question that turns the old story on its head. Did people actually live here?",
+   "visual": "Kinetic text: DID PEOPLE LIVE HERE? A doorway outline pops up on the hilltop."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "The answer, increasingly, is yes. Higher up the mound, the excavators uncovered smaller rectangular buildings. The Taş Tepeler project's own guide to the site says these are now interpreted as houses.",
+   "visual": "The hill becomes a busy settlement map: dozens of small rectangular buildings fill in around the round enclosures. One rectangle zooms up into a cutaway house with a flat roof and a ladder."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "They found rock-cut cisterns that, by one estimate, could hold at least a hundred and fifty cubic meters of rainwater, and a channel carved to collect it.",
+   "visual": "Rain falls on the hill; water runs along carved channels into round pits in the bedrock, which fill up. A counter: 150 m³."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "And they found thousands of grinding stones, worn from processing grain and legumes. Some big stone vessels could hold about a hundred and sixty liters, perhaps of porridge, perhaps of beer.",
+   "visual": "A grid of grinding-stone icons multiplies across the screen. Close-up: a hand rolls a stone over grain. A large stone tub fills with bubbling liquid; label 160 L."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Even UNESCO now mentions domestic buildings. And Lee Clare summed it up to Archaeology magazine: 'For me, there was domestic activity from the beginning right to the very end.'",
+   "visual": "The heritage badge from earlier gains a small house icon. Then kinetic quote text types on over a warm hearth with figures sitting around it. Attribution: Lee Clare, Archaeology magazine."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "And Göbekli Tepe turns out not to be alone. Since about 2020, the Taş Tepeler, or Stone Hills, project has explored a whole network of sites across the Şanlıurfa region.",
+   "visual": "Map of the region: Göbekli Tepe pin, then eleven more excavation pins pop up around it one at a time, connected by faint lines. Label: TAŞ TEPELER, 'STONE HILLS'."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "One of them, Karahan Tepe, lies about fifty kilometers away. There, Necmi Karul's team found a room carved into bedrock, with ten pillars rising from the floor and a human head staring out of the wall.",
+   "visual": "Cut to Karahan Tepe pin. Cutaway of an oval rock-cut chamber: ten pillars rise from the floor; a carved human head pushes out from the wall. Torchlight flickers."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "In 2023, they found a seated human statue about two and a half meters tall, its ribs carved into its body.",
+   "visual": "A seated figure silhouette rises, with a height scale reaching 2.45 m. Simple rib lines draw across its chest. Date tag 2023."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "And here's the twist. At Karahan Tepe, Karul argues some buildings really were filled in on purpose, first with clean soil, then with stones, perhaps to symbolically bury what happened inside.",
+   "visual": "Cross-section: a chamber fills with a clean pale layer of soil, then a layer of stones on top. Label: DELIBERATE FILL."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "So the 'buried on purpose' idea isn't dead. It just turns out to be more complicated, and it may differ from site to site.",
+   "visual": "Split screen: Göbekli Tepe with a slide arrow; Karahan Tepe with a basket of soil. A balance scale between them."
+  },
+  {
+   "chapter": "Buried, or lived in?",
+   "say": "Even Karul is careful with the famous word. He has said it's difficult to call these structures temples until we know what took place inside them.",
+   "visual": "The word TEMPLE hangs above the chamber, then gains quotation marks around it as a question mark appears beside it."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "So let's go back to that hilltop, eleven and a half thousand years ago, and answer the question.",
+   "visual": "Return to the opening dawn shot of the stone circle, now with small houses around it and smoke rising from hearths."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "Who built Göbekli Tepe? Not a lost civilization. The best evidence points to local Stone Age people who hunted wild animals, processed huge amounts of wild grain, and, it seems, lived right there on the hill.",
+   "visual": "Silhouettes of families appear among the houses: a hunter returning with a gazelle, people grinding grain, children running between buildings."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "How old is it? Radiocarbon dates from plaster, charcoal and bone put its first great enclosures around 9500 BCE, more than six thousand years before Stonehenge or writing.",
+   "visual": "Timeline returns: plaster, charcoal and bone icons drop into the 9500 BCE slot. Far to the right, tiny icons of Stonehenge and a clay tablet."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "Was it a temple? Probably something more surprising. Not a lonely sanctuary for wandering hunters, but special buildings at the heart of a living community.",
+   "visual": "The word TEMPLE dissolves letter by letter and reforms as 'A COMMUNITY'. The round enclosures glow amber among the houses."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "That doesn't make it less amazing. It makes it more amazing. Without metal or writing, these people carved and raised stone giants weighing up to ten tons, and built a village around them.",
+   "visual": "Crowd silhouettes raise a final pillar into place with ropes and ramps; the camera pulls back to show the whole hilltop village."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "And with only a small fraction of the site excavated, and more Stone Hills being dug every year, the biggest discoveries may still be underground.",
+   "visual": "Cutaway of the hill: the excavated area is a small lit patch; the rest of the mound shows faint dotted outlines of unexcavated rings, at least twenty in total."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "Potbelly Hill kept its secrets for some ten thousand years. We're only just starting to listen to what it has to say.",
+   "visual": "Final wide shot: sun rises over the hill; the pillars cast long shadows. Text fades in: GÖBEKLI TEPE, c. 9500 BCE."
+  },
+  {
+   "chapter": "What Göbekli Tepe really is",
+   "say": "The Eureka Archive has more mysteries where the real story beats the legend. The next one is already waiting.",
+   "visual": "Channel wordmark THE EUREKA ARCHIVE in amber on teal, with small icons (a pillar, a scroll, a gear) sliding past. Fade out."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "UNESCO World Heritage 2018; monuments erected 9,600-8,200 BCE by hunter-gatherers; T-shaped pillars up to 5.50 m; reliefs of wild animals, belts and loincloths; remains of domestic buildings",
+   "title": "Göbekli Tepe (UNESCO World Heritage Centre)",
+   "url": "https://whc.unesco.org/en/list/1572/"
+  },
+  {
+   "claim": "About 15 km northeast of Şanlıurfa; occupation c. 9600-7750 BCE; non-pillar buildings now interpreted as houses; Taş Tepeler project from 2020",
+   "title": "Göbeklitepe (Taş Tepeler project)",
+   "url": "https://tastepeler.org/en/settlements/gobeklitepe"
+  },
+  {
+   "claim": "1963 Istanbul-Chicago survey; Peter Benedict saw flint and took features for later cemeteries; Schmidt visited October 1994; excavation from 1995 with Şanlıurfa Museum and DAI",
+   "title": "Part 1: A (Re-) Discovery (1994-1996) (The Tepe Telegrams, DAI)",
+   "url": "https://www.dainst.blog/the-tepe-telegrams/?p=861"
+  },
+  {
+   "claim": "Name means Potbelly Hill; 15 m high tell; surveyors mistook pillar tops for grave markers; Schmidt died 2014, work coordinated by Lee Clare; enclosures 10-30 m across; at least 20 enclosures by geophysics; backfill view out of favour; cisterns at least 150 cubic metres",
+   "title": "Göbekli Tepe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gobekli_Tepe"
+  },
+  {
+   "claim": "1960s Chicago/Istanbul survey assumed a medieval cemetery; tallest pillars 7-10 tons per Schmidt; predates Stonehenge by some 6,000 years; Schmidt quote 'This is the first human-built holy place'",
+   "title": "Göbekli Tepe: The World's First Temple? (Smithsonian Magazine)",
+   "url": "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/"
+  },
+  {
+   "claim": "Pillar 18, eastern central pillar of Building D: arm bent at elbow, hands on stomach, belt and loincloth",
+   "title": "The Tepe Telegrams (DAI) post on Pillar 18",
+   "url": "https://dainst.blog/the-tepe-telegrams/?p=7401"
+  },
+  {
+   "claim": "Dominant animals: snakes in Enclosure A, foxes in B, boars in C, birds in D",
+   "title": "The Tepe Telegrams (DAI) post on enclosure iconography",
+   "url": "https://www.dainst.blog/the-tepe-telegrams/?p=1596"
+  },
+  {
+   "claim": "Dating: pedogenic carbonates too young; Enclosure D wall plaster 9745-9314 calBC; charcoal near bedrock 9664-9311 calBC",
+   "title": "How old is it? Dating Göbekli Tepe (The Tepe Telegrams, DAI)",
+   "url": "https://dainst.blog/the-tepe-telegrams/2016/06/22/how-old-ist-it-dating-gobekli-tepe/"
+  },
+  {
+   "claim": "Carbon-14 half-life about 5,730 years; absorption stops at death",
+   "title": "Carbon-14 dating, explained (University of Chicago News)",
+   "url": "https://news.uchicago.edu/explainer/what-is-carbon-14-dating"
+  },
+  {
+   "claim": "Stonehenge: circular ditch and banks about 3000 BC; stones set up about 2500 BC",
+   "title": "History of Stonehenge (English Heritage)",
+   "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history"
+  },
+  {
+   "claim": "Earliest writing: Uruk tablets c. 3100-2900 BCE; proto-cuneiform possibly mid-4th millennium BCE",
+   "title": "The Origins of Writing (The Met)",
+   "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+  },
+  {
+   "claim": "Einkorn domestication traced by DNA to the Karacadag Mountains of southeastern Turkey",
+   "title": "Einkorn's origins (Archaeology Magazine archive, on Heun et al. 1997)",
+   "url": "https://archive.archaeology.org/9801/newsbriefs/einkorn.html"
+  },
+  {
+   "claim": "Houses with flat roofs; rock-cut cistern and rainwater channel; thousands of grinding tools used on grains and legumes; vessels up to 43 gallons; Schmidt backfill view; slope slide evidence; Clare quote on domestic activity",
+   "title": "Last Stand of the Hunter-Gatherers? (Archaeology Magazine, 2021)",
+   "url": "https://archaeology.org/issues/online/collection/turkey-gobekli-tepe-hunter-gatherers/"
+  },
+  {
+   "claim": "Roofed buildings, residential occupation, cisterns, 7,268 grinding tools analysed; critique of the pre-farming cult-centre model",
+   "title": "Paradise Found or Common Sense Lost? Göbekli Tepe's Last Decade as a Pre-Farming Cult Centre (Banning, Open Archaeology 2023)",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/opar-2022-0317/html"
+  },
+  {
+   "claim": "Sweatman and Tsikritsis comet claim: Vulture Stone dated to 10,950 BC, headless man as disaster; University of Edinburgh",
+   "title": "Ancient stone carvings confirm date of devastating comet strike (University of Edinburgh press release, 2017)",
+   "url": "https://www.ed.ac.uk/sites/default/files/2024-11/Ancient%20stone%20carvings%20confirm%20date%20of%20devastating%20comet%20strike%2024/04/2017.pdf"
+  },
+  {
+   "claim": "Excavators' rebuttal: date 700-1000 years older than oldest Enclosure D date; constellations unlikely to match; more than 60 pillars; headless man's emphasized phallus; vultures and skulls in Neolithic mortuary ritual",
+   "title": "More than a vulture: A response to Sweatman and Tsikritsis (Notroff et al., The Tepe Telegrams / MAA 2017)",
+   "url": "https://www.dainst.blog/the-tepe-telegrams/2017/07/03/more-than-a-vulture-a-response-to-sweatman-and-tsikritsis/"
+  },
+  {
+   "claim": "Ancient Apocalypse (2022): survivors of a lost civilization taught agriculture, architecture, astronomy; Episode 5 covers Göbekli Tepe and Karahan Tepe",
+   "title": "Ancient Apocalypse (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Apocalypse"
+  },
+  {
+   "claim": "Younger Dryas impact hypothesis described as controversial and comprehensively refuted",
+   "title": "Ancient Apocalypse (Wikipedia), Younger Dryas section",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Apocalypse"
+  },
+  {
+   "claim": "SAA letter to Netflix, 30 November 2022, asking it to reclassify the series as science fiction; no evidence of an advanced Ice Age civilization",
+   "title": "SAA letter on Ancient Apocalypse (Society for American Archaeology)",
+   "url": "https://documents.saa.org/container/docs/default-source/doc-governmentaffairs/saa-letter-ancient-apocalypse.pdf"
+  },
+  {
+   "claim": "Hancock's lost-civilization claim; Lee Clare 'half an hour' quote",
+   "title": "An ancient archaeological site meets conspiracy theories, and Joe Rogan (NPR, 2025)",
+   "url": "https://npr.org/2025/08/09/nx-s1-5492477/gobleki-tepe-archaeology"
+  },
+  {
+   "claim": "Schönicke: fill mainly the result of slope slide events; opposes 'ritual backfilling'; Building D possibly left partly open as memory space",
+   "title": "There and Back Again: Towards a New Understanding of Abandonment Practices at Göbekli Tepe (Schönicke 2022)",
+   "url": "https://www.academia.edu/70845886"
+  },
+  {
+   "claim": "Gresky et al., PLOS One, Sept 2026: two intact burials (pit with three people, single burial); bones carried down by slope slides; 928 loose fragments",
+   "title": "Intact Burials Excavated at Göbekli Tepe (Archaeology Magazine, 2026)",
+   "url": "https://archaeology.org/news/2026/09/25/intact-burials-excavated-at-gobekli-tepe/"
+  },
+  {
+   "claim": "928 human bone fragments since 1995; collective pit and single burial; slid downhill",
+   "title": "Graves found at Göbekli Tepe (Ecoticias, on Gresky and Clare, PLOS One)",
+   "url": "https://www.ecoticias.com/en/archaeologists-finally-found-graves-at-gobekli-tepe-after-decades-of-digging-and-they-suggest-many-of-the-928-human-bone-fragments-scattered-among-its-giant-pillars-may-have-slid-downhill-with-the-so/53515/"
+  },
+  {
+   "claim": "Karahantepe about 30 miles from Göbeklitepe; rock-cut Structure AB with 10 pillars and carved human head; deliberate filling with sterile soil then stones; Karul: difficult to call them temples",
+   "title": "Discovering a New Neolithic World (Archaeology Magazine)",
+   "url": "https://archaeology.org/?p=28612"
+  },
+  {
+   "claim": "Karahantepe seated human statue 2.45 m found October 2023, ribs visible",
+   "title": "Taş Tepeler Project Info Note (Stockholm University)",
+   "url": "https://www.su.se/polopoly_fs/1.713298.1707483615!/menu/standard/file/Tas%CC%A7%20Tepeler%20Project%20-%20Info%20Note.pdf"
+  },
+  {
+   "claim": "Taş Tepeler: 12 excavation sites including Göbeklitepe, in fifth year as of Dec 2025",
+   "title": "12 excavation sites in Türkiye's southeast redefine Neolithic era (Hürriyet Daily News)",
+   "url": "https://www.hurriyetdailynews.com/amp/12-excavation-sites-in-turkiyes-southeast-redefine-neolithic-era-216965"
+  }
+ ]
+}

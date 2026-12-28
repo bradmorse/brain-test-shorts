@@ -1,0 +1,724 @@
+{
+  "slug": "04-dyatlov",
+  "title_options": [
+    "Dyatlov Pass: Why Nine Hikers Cut Their Way Out of Their Tent",
+    "The Dyatlov Pass Mystery: What the Evidence Actually Shows",
+    "How Frozen's Snow Code Helped Explain Dyatlov Pass",
+    "Nine Hikers Fled Their Tent at Night. Here's the Best Evidence Why",
+    "Dyatlov Pass: Yetis, Rockets, or Something Far More Normal?"
+  ],
+  "title": "Dyatlov Pass: Why Nine Hikers Cut Their Way Out of Their Tent",
+  "thumbnail": {
+    "text": "CUT FROM INSIDE",
+    "concept": "A lone tent silhouette on a dark teal snowy slope at night, with a glowing amber slash ripping through its side. A line of bare footprints leads out of the slash and down the slope toward a single dark cedar tree. Bold white-and-amber text top left."
+  },
+  "description_hook": "In February 1959, nine experienced hikers cut their way out of their tent on a Ural mountainside and walked into a freezing night. None survived. We follow their diaries and film, the injuries and radiation, Russia's 2020 avalanche verdict and the 2021 study that used snow code from Disney's Frozen, then ask what the evidence really shows. #DyatlovPass #UnsolvedMysteries #History",
+  "tags": [
+    "Dyatlov Pass",
+    "Dyatlov Pass incident",
+    "Dyatlov Pass explained",
+    "Igor Dyatlov",
+    "Kholat Syakhl",
+    "unsolved mysteries",
+    "Soviet mysteries",
+    "1959 hikers",
+    "slab avalanche",
+    "Frozen snow simulation",
+    "Johan Gaume",
+    "Alexander Puzrin",
+    "history documentary",
+    "mystery solved",
+    "Ural Mountains"
+  ],
+  "pronounce": {
+    "Dyatlov": "DYAHT-loff",
+    "Igor": "EE-gor",
+    "Kholat Syakhl": "Kho-LAHT SYAHKHL",
+    "Sverdlovsk": "Sverd-LOFFSK",
+    "Yekaterinburg": "Yeh-kah-teh-reen-BOORG",
+    "Otorten": "Oh-tor-TEN",
+    "Semyon Zolotaryov": "Sem-YON Zo-lo-tar-YOFF",
+    "Zolotaryov": "Zo-lo-tar-YOFF",
+    "Yuri Yudin": "YOO-ree YOO-deen",
+    "Yudin": "YOO-deen",
+    "Mansi": "MAHN-see",
+    "Yuri Doroshenko": "YOO-ree Do-ro-SHEN-ko",
+    "Krivonischenko": "Kree-vo-NEE-shchen-ko",
+    "Yuri Krivonischenko": "YOO-ree Kree-vo-NEE-shchen-ko",
+    "Zinaida Kolmogorova": "Zee-nah-EE-dah Kol-mo-GO-ro-va",
+    "Rustem Slobodin": "Roos-TEM Slo-BO-deen",
+    "Slobodin": "Slo-BO-deen",
+    "Lyudmila Dubinina": "Lyood-MEE-lah Doo-BEE-nee-nah",
+    "Dubinina": "Doo-BEE-nee-nah",
+    "Alexander Kolevatov": "Alexander Ko-leh-VAH-tov",
+    "Kolevatov": "Ko-leh-VAH-tov",
+    "Nikolai Thibeaux-Brignolle": "Nee-ko-LAI Tee-BOH Breen-YOLL",
+    "Thibeaux-Brignolle": "Tee-BOH Breen-YOLL",
+    "Lev Ivanov": "Lev Ee-VAH-noff",
+    "Kyshtym": "Kish-TIM",
+    "Donnie Eichar": "Donnie EYE-kar",
+    "Andrei Kuryakov": "An-DRAY Koor-yah-KOFF",
+    "Kuryakov": "Koor-yah-KOFF",
+    "Puzrin": "POOZ-rin",
+    "Alexander Puzrin": "Alexander POOZ-rin",
+    "Johan Gaume": "YO-hahn GOHM",
+    "Gaume": "GOHM",
+    "Lausanne": "Low-ZAN",
+    "Kapustin Yar": "Kah-POOS-tin YAR",
+    "EPFL": "E P F L",
+    "ETH Zurich": "E T H ZOOR-ik",
+    "katabatic": "kat-uh-BAT-ik",
+    "McElwaine": "MACK-el-wayn",
+    "Holmgren": "HOLM-gren",
+    "Evening Otorten": "Evening Oh-tor-TEN"
+  },
+  "beats": [
+    {
+      "chapter": "Cold open",
+      "say": "February 26, 1959. Searchers ski up a bare slope in Russia's northern Ural Mountains, and find a tent, half buried in snow.",
+      "visual": "Wide flat landscape: rolling white ridges under a dark teal sky, wind streaks moving left to right. Five small skier silhouettes climb in a line; camera slowly pushes in on a sagging amber-outlined tent shape poking out of the snow."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Inside, everything is in order. Boots. Food. Warm clothes, all left behind.",
+      "visual": "Cutaway of the tent interior: icons pop in one by one with soft clicks: a row of boots, a plate with sliced food, a stack of folded jackets. Warm amber glow inside, cold teal outside."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "But one wall has been slashed open. Investigators concluded it was cut from the inside.",
+      "visual": "Close-up of the tent fabric. An amber line rips across it from inside outward; arrows on the cut point outward. Kinetic text stamps in: CUT FROM THE INSIDE."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Leading away down the mountain are the tracks of eight or nine people. Some in socks. Some barefoot.",
+      "visual": "Top-down view of the slope: footprint icons appear in sequence heading downhill. Three print types fade in with tiny labels: sock, one boot, bare foot."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Nine experienced hikers left their only shelter. None came back.",
+      "visual": "Nine simple standing silhouettes in a row on a ridge, then one by one they fade to outlines while a thermometer icon drops into deep teal."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Yetis, rockets, even silent sound have been blamed.",
+      "visual": "Three icons spin in fast, like cards: a shaggy footprint, a rocket with a glowing trail, a speaker emitting faint wavy lines. Each gets a big amber question mark."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "Then, in 2021, two scientists tested a different idea, with snow code from Disney's Frozen.",
+      "visual": "Split screen: left, a cloud of tiny animated snow particles tumbling (generic, no film imagery); right, a simple crash-test sled icon and a 1970s date stamp. Text: 2021 STUDY."
+    },
+    {
+      "chapter": "Cold open",
+      "say": "By the end, you'll know what the best evidence says happened, and what still doesn't fit.",
+      "visual": "The tent sits small in the center of a dark map; a magnifying glass sweeps over it. Text: WHAT REALLY HAPPENED? Hard cut to black."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "Let's go back to the beginning. On January 23, 1959, ten people set out from Sverdlovsk, the city now called Yekaterinburg.",
+      "visual": "Map of Russia outline; a pin drops on Yekaterinburg with label 'Sverdlovsk (now Yekaterinburg)'. A dotted amber train line extends north toward the northern Urals. Date counter: 23 JAN 1959."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "Most are students or recent graduates of the Ural Polytechnic Institute. Eight men and two women, skiing a demanding winter route rated Category Three.",
+      "visual": "A simple institute building icon, then ten flat character silhouettes with skis and backpacks line up. A badge flips in: ROUTE CATEGORY III."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "Their leader is Igor Dyatlov, a twenty-three-year-old engineering student. Their goal is a peak called Otorten.",
+      "visual": "One silhouette steps forward with an amber leader armband; name card IGOR DYATLOV, 23. The map zooms to a small mountain icon labelled OTORTEN."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "One of them is older. Semyon Zolotaryov is a sports instructor in his late thirties who fought in the Second World War.",
+      "visual": "A taller silhouette with a slightly different coat steps forward; a small medal icon and a 1941 to 1945 timeline strip appear beside him."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "On January 28, one of the ten, Yuri Yudin, is in too much pain to go on. He turns back.",
+      "visual": "Forest of flat triangular pines. Ten silhouettes; one turns around and skis the other way, waving. Date counter ticks to 28 JAN."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "It saves his life. Yudin was the only one of the ten to grow old. He died in 2013.",
+      "visual": "Yudin's silhouette continues alone along a timeline that stretches across the screen from 1959 to 2013, where it gently fades."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "The nine who go on leave an amazing record: diaries, rolls of film, and photos of friends laughing and skiing in single file.",
+      "visual": "Props slide onto a desk: a notebook and a film canister unspooling; then drawn 'photo frames' (flat illustrations, not real photos) flip like a slideshow: skiers in single file, friends laughing."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "On February 1, they start late, and leave a cache of spare food and gear for the way back.",
+      "visual": "A small wooden platform cache is built in the trees; crates and a pair of skis are stacked on it. Date counter: 1 FEB."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "They even write a joke newspaper, the Evening Otorten, with a gag about the abominable snowman.",
+      "visual": "The newsletter unfolds; a cartoon snowman doodle wiggles in the corner. Amber text: 'EVENING OTORTEN'. Hold for a beat: remember this."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "Then they climb onto the open shoulder of a mountain the local Mansi people call Kholat Syakhl. The name is usually translated as Dead Mountain.",
+      "visual": "Side profile of a broad dome-shaped mountain. Skiers leave the tree line and climb onto a bare white slope. Label: KHOLAT SYAKHL, 'DEAD MOUNTAIN'."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "In the late afternoon, they dig a flat platform into the snowy slope and pitch their long tent on it. No forest. No firewood. Just wind.",
+      "visual": "Cross-section of the slope: a shovel icon cuts a notch into the snow layers; a long tent drops into the notch. Wind arrows stream over the top."
+    },
+    {
+      "chapter": "Ten friends, one mountain",
+      "say": "That cut in the snow looks like nothing. Remember it. It may be the most important thing they did on the whole trip.",
+      "visual": "Freeze frame; the notch in the cross-section glows amber with a pulsing outline. Text: REMEMBER THIS CUT."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "The group was due to send word home by mid-February. The deadline comes and goes. Silence.",
+      "visual": "A wall calendar flips through February; a telegram icon sits blank. A clock ticks. The room dims to teal."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "On February 20, a search begins. Six days later, on February 26, searchers find the tent.",
+      "visual": "Map view: small search party icons spread out from the forest in fanning dotted lines. One line reaches the slope; a red-amber pin drops on the tent. Date counter: 26 FEB."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "It has collapsed under snow. Inside are their boots, their food and most of their warm clothing.",
+      "visual": "Cross-section of the collapsed tent half filled with snow; outlines of boots and coats inside highlighted one by one."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "The side of the tent has been slashed open, and investigators concluded the cuts were made from the inside.",
+      "visual": "A knife icon on the inside of the fabric; dashed arrows trace the cut outward. Small label: investigators' conclusion."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Think about that. They didn't untie the entrance. They cut their way out, as if they couldn't wait even a few seconds.",
+      "visual": "Two side-by-side diagrams: the tent's tied entrance with a slow knot icon crossed out, and the slashed wall with a fast arrow. Text: WHY THE RUSH?"
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Then they went down the slope, barely dressed, in snow and wind, at temperatures that may have dropped to minus twenty-five Celsius.",
+      "visual": "Footprints march downhill on the top-down slope map while a thermometer on the side slides down to minus 25 C. Snow particles blow across."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Their tracks were visible for about five hundred metres before they faded.",
+      "visual": "The footprint trail extends, then becomes fainter and dotted; a distance ruler reads 500 m."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "About a mile below the tent, at the edge of the forest, stands a tall Siberian cedar.",
+      "visual": "Map pulls back: tent at top, a single large cedar icon at the tree line at the bottom. A dotted line between them labelled about 1.5 km."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Under it, searchers found the remains of a small fire, and branches snapped off as high as five metres up the trunk.",
+      "visual": "Cedar close-up: a charred campfire icon at the base; broken branch stubs light up in amber, with a height marker at 5 m."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Here lay the first two hikers, Yuri Doroshenko and Yuri Krivonischenko, dressed only in their underwear.",
+      "visual": "Two simple name cards appear beside the cedar, each with a small candle icon. No bodies are shown."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Between the cedar and the tent, searchers found three more: Igor Dyatlov and Zinaida Kolmogorova, and on March 5, Rustem Slobodin.",
+      "visual": "Three name cards appear along the dotted line between cedar and tent, each placed partway uphill. Date stamp 5 MAR beside Slobodin."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "All three were spread out along the slope, as if they had been trying to get back up to the tent.",
+      "visual": "Small amber arrows from each name card point uphill toward the tent, then stop short."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "Doctors concluded those five died of hypothermia. Slobodin also had a skull fracture, but it wasn't judged to be fatal.",
+      "visual": "A medical clipboard icon: five checkmarks under HYPOTHERMIA. A small note beside Slobodin's card: skull fracture, not fatal."
+    },
+    {
+      "chapter": "The tent cut from inside",
+      "say": "But four people were still missing. And when the snow finally gave them back, a tragedy turned into a mystery.",
+      "visual": "Four empty name-card outlines blink under deep snow layers in the ravine. Text: 4 STILL MISSING."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "In early May, as the snow began to melt, searchers dug into a ravine about seventy-five metres from the cedar.",
+      "visual": "Seasonal timeline bar slides from February to May; snow layers thin. Map shows a ravine near the cedar with a 75 m marker."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "Under about four metres of snow, they found the last four: Lyudmila Dubinina, Semyon Zolotaryov, Alexander Kolevatov and Nikolai Thibeaux-Brignolle.",
+      "visual": "Cross-section of the ravine: four name cards revealed beneath a tall snow column marked 4 m. Each card gets a candle icon."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "These four were better dressed. And some of what they wore had come from the friends who died at the cedar.",
+      "visual": "Simple clothing icons drift from the two cedar name cards down to the ravine cards: a coat, a hat, a strip of trouser fabric."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "A piece of Krivonischenko's trousers was wrapped around Dubinina's foot. The living had used what they could to keep each other warm.",
+      "visual": "A gentle illustration: a strip of fabric wrapping around a boot outline. Warm amber glow. Text: THEY KEPT EACH OTHER WARM."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "But this is where the story turns strange. These four had injuries no one expected.",
+      "visual": "Screen darkens; a single amber question mark pulses."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "Dubinina and Zolotaryov had multiple broken ribs. Thibeaux-Brignolle had a severe skull fracture.",
+      "visual": "Neutral anatomical diagram: a simple rib cage outline with fracture lines highlighted, and a skull outline with one crack line. No blood, clinical style."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "The medical examiner compared the force to a car crash. Yet there were few external wounds.",
+      "visual": "A car icon and a body outline with a force arrow; a label 'force like a car crash'. Then the body outline shows a clean surface: few external wounds."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "Some soft tissue of the face was also missing, including eyes. We'll come back to why.",
+      "visual": "Kinetic text only, no imagery: MISSING TISSUE. A bookmark icon tags it: return later."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "And then came the strangest result of all. In May 1959, the city's chief radiologist tested their clothing.",
+      "visual": "A 1950s lab bench icon with a Geiger counter; clothing items laid out with numbered tags 1 to 4. Date stamp MAY 1959."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "Several items showed beta radiation above the sanitary limit of the time. One sweater measured nearly twice the limit before it was washed.",
+      "visual": "Bar chart: sanitary limit line at about 5,000; a sweater bar rises to about 9,900, then drops to about 5,200 after a washing animation. Other smaller bars beside it."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "On May 28, 1959, the case was closed. The official cause: a compelling natural force the hikers could not overcome.",
+      "visual": "A case folder stamps shut. Kinetic text: 'A COMPELLING NATURAL FORCE'. Date: 28 MAY 1959."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "The files were classified, and the area was closed to hikers for three years.",
+      "visual": "A padlock snaps onto the folder; a red-amber barrier line closes across the map around the mountain with a 3-year countdown."
+    },
+    {
+      "chapter": "What the snow gave back",
+      "say": "A vague verdict. Broken bones. Radioactive clothes. A secret file. You can guess what happened next.",
+      "visual": "Four icons line up quickly: question mark, cracked bone outline, radiation symbol, padlock. They merge into a swirling cloud of question marks."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Over the next sixty years, people proposed dozens of explanations. When Russian prosecutors reviewed the case, they counted seventy-five.",
+      "visual": "A wall of sticky-note cards rapidly fills the screen; a counter races up to 75."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "The most famous is the yeti. The hikers' own snowman joke got retold for decades, and in 2014 a Discovery Channel special ran with the idea.",
+      "visual": "The Evening Otorten snowman doodle from earlier grows into a looming shaggy silhouette; a retro TV icon flickers with the year 2014."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "But the evidence doesn't support it. A photo offered as proof appears to show an ordinary man, and an animal attack would leave wounds the doctors didn't find.",
+      "visual": "The shaggy silhouette dissolves into a plain human outline. A checklist: claw wounds? an X; external wounds? few."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Early investigators also suspected the local Mansi people. That idea was rejected. There was no sign of an attack, and the mountain was not sacred to them.",
+      "visual": "A simple map of the Mansi homeland region; a suspicion arrow appears, then fades with a REJECTED stamp."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Next, secret weapons. That winter, people in the region reported bright spheres in the sky, including a group camped about fifty kilometres to the south.",
+      "visual": "Night sky over flat ridges; glowing amber orbs drift across. A small camp icon 50 km south with dotted sight-lines toward the mountain."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "In 1990, the original investigator, Lev Ivanov, said he suspected one of those spheres had exploded near the group.",
+      "visual": "A typewriter-style quote card dated 1990 with a sphere icon bursting into rays above the tent."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "The lights are often linked to Soviet rocket launches. And the radioactive clothing seemed to fit.",
+      "visual": "A rocket icon arcs across the sky leaving a glowing trail that looks like a sphere; a radiation symbol links to it with a dotted line."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "But the radiation was surface contamination on a few garments. The 1959 expert ruled out a burst of radiation, because washing removed much of it.",
+      "visual": "Back to the bar chart; the bars shrink with a washing animation. Label: contamination, not a blast."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "And prosecutors later said launches from the Kapustin Yar rocket site could not have been seen from the pass.",
+      "visual": "Map: a rocket site far to the southwest; a line-of-sight cone fails to reach the pass, blocked by the curve of the Earth."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Other sources have been suggested: a nuclear accident in the region at Kyshtym in 1957, or thorium in camping lanterns. None is confirmed.",
+      "visual": "Two small icons fan out: a factory with a 1957 Kyshtym tag and a camping lantern. Each gets an UNCONFIRMED tag."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Then there's the most scientific-sounding idea. In his 2013 book Dead Mountain, Donnie Eichar argued that wind swirling around the mountain could create infrasound, sound too low to hear, that might trigger panic.",
+      "visual": "Side view of the dome-shaped mountain; wind lines curl into a chain of alternating vortices behind it, sending out slow low-frequency waves toward the tent."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "It's elegant. But acoustic scientists are far from sure infrasound causes even mild symptoms, let alone terror strong enough to make you cut open a tent.",
+      "visual": "A meter labelled EFFECT ON PEOPLE wobbles near zero; text: EVIDENCE WEAK."
+    },
+    {
+      "chapter": "Yetis, rockets and silent sound",
+      "say": "Every one of these theories explains a piece, the fear or the injuries, but none explains the whole night. And in 2019, Russia decided to look again.",
+      "visual": "A jigsaw puzzle: each theory icon is a piece that fits one corner but leaves big gaps. A 2019 date stamp slams onto the board."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "In February 2019, Russia's prosecutors announced they were reopening the inquiry.",
+      "visual": "A modern case folder opens with a 2019 stamp; the old 1959 folder sits beneath it."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "They said crime was out of the question. Only three natural explanations were on the table: an avalanche, a snow slab, or a hurricane.",
+      "visual": "Three option cards: AVALANCHE, SNOW SLAB, HURRICANE. A crossed-out card labelled CRIME slides off screen."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "On July 11, 2020, Andrei Kuryakov of the prosecutor's office in the Urals announced the answer: an avalanche.",
+      "visual": "Date counter 11 JUL 2020. A podium icon with a simple speech bubble: AVALANCHE."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "Their version goes like this. Snow slid onto the tent. The hikers fled to a stone ridge about fifty metres away, and then lost sight of the tent, with visibility of just a few metres.",
+      "visual": "Slope diagram: snow slides onto the tent; nine dots move 50 m to a rock ridge; a fog layer rolls in until the tent disappears."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "They lit a fire by the cedar that burned for about an hour and a half. Then the group split.",
+      "visual": "Cedar close-up with a fire icon and a timer ticking to 1.5 hours; the dots separate into two groups."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "Some tried to make their way back up to the tent and froze. The others, in the ravine, were caught by a second slide of snow.",
+      "visual": "One group of dots moves uphill and fades; the other group sits in the ravine as a small snow slide pours over it."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "Kuryakov said: 'It was a heroic struggle. There was no panic. But, in those circumstances, they had no chance of escape.'",
+      "visual": "Quote card in amber serif lettering over a dark teal background, with the nine name cards in a quiet row at the bottom."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "Formally, he said, the case was closed. But hardly anyone was satisfied.",
+      "visual": "The folder closes; immediately, comment bubbles with question marks pop up around it."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "Critics said the report lacked key scientific detail, starting with evidence of the avalanche itself. The hikers' memorial foundation vowed to push for a new investigation.",
+      "visual": "A checklist: EVIDENCE OF AVALANCHE with an empty box. A small memorial-fund icon beside it raises a hand."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "And four old objections still stood. The slope looked too gentle. No snow fell that night. The injuries weren't typical of avalanches. And the hikers seem to have fled many hours after making camp.",
+      "visual": "Four numbered objection cards drop in one at a time: 1 GENTLE SLOPE, 2 NO SNOWFALL, 3 STRANGE INJURIES, 4 HOURS OF DELAY."
+    },
+    {
+      "chapter": "Russia reopens the case",
+      "say": "To answer those, you'd need a soil engineer, an avalanche scientist, and an animated movie about a snow queen.",
+      "visual": "Three icons slide in: a hard hat, an avalanche warning sign, a sparkling snowflake. A drumroll-style zoom."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Meet Alexander Puzrin, a geotechnical engineer at ETH Zurich, and Johan Gaume, head of the Snow Avalanche Simulation Laboratory at EPFL in Lausanne.",
+      "visual": "Map of Switzerland outline; pins on Zurich and Lausanne. Two simple faceless researcher silhouettes with name cards."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "In January 2021, in the journal Communications Earth and Environment, they took on the four objections one by one.",
+      "visual": "A journal cover icon with JAN 2021. The four objection cards from before line up; a marker hovers over number one."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Objection one: the slope. On average, it is gentle, below the roughly thirty degrees often seen as the threshold for slab avalanches.",
+      "visual": "Slope cross-section with a protractor: an average angle of 23 degrees, and a dashed 30 degree reference line."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "But the ground undulates. The researchers put the slope at the campsite at about twenty-eight degrees, and a later drone survey suggested it was over thirty.",
+      "visual": "The smooth slope line becomes a wavy terrain profile; the protractor jumps to 28 degrees at the tent, then to above 30 with a small drone icon overhead."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Underneath lay a weak, sugary layer of snow that didn't bond well. A slippery base.",
+      "visual": "Snow cross-section: top layers in white, a lower layer of loose round grains in pale amber; a slide arrow shows the top layer could glide on it."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Objection two: no snow fell that night. True. But katabatic winds, cold air pouring downhill, can carry snow and drop it in sheltered spots.",
+      "visual": "Wind arrows flow down the slope carrying snow particles that drift and pile up above the tent notch."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Remember that cut? By digging a platform, the hikers removed support from the snow above them. The new drift kept adding weight.",
+      "visual": "The glowing notch from chapter one returns; a stack of snow above it gets heavier, with a weight icon growing step by step."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Objection three: the delay. Their model says wind-blown snow could have built up for roughly nine and a half to thirteen and a half hours before a crack formed and a small slab broke loose.",
+      "visual": "A clock spins from late afternoon into the night; a load meter fills; a crack line zips across the snow above the tent at the end."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "In the middle of the night. Exactly when the hikers seem to have fled.",
+      "visual": "A night sky with stars; the slab begins to move. Text: MIDNIGHT TIMING."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "As Puzrin put it: 'If they hadn't made a cut in the slope, nothing would have happened.'",
+      "visual": "Quote card in amber over the slope diagram; the notch flashes once."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Objection four: the injuries. This is where Frozen comes in. Gaume had been impressed by how snow moved in Disney's 2013 film.",
+      "visual": "A generic animated snowfall of sparkling particles (no film characters or imagery) with a 2013 tag and the word ANIMATION."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "He visited Hollywood, met a snow-effects specialist, and adapted the film's snow code to model an avalanche.",
+      "visual": "A flat studio building icon; a laptop with lines of code that morph into a simulated snow block on a slope."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "The method, called the material point method, treats snow as a huge number of tiny particles that can pack, crack and flow.",
+      "visual": "A block of snow made of thousands of small dots; it fractures into chunks, then flows like powder when pushed."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "To learn what a slab would do to people, they used data from 1970s General Motors crash tests on about a hundred donated cadavers, done to design safer seat belts.",
+      "visual": "A simple 1970s lab icon: a crash-test sled and a seat belt diagram. Counter: about 100. Clinical style, no bodies drawn."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "And the hikers had laid their skis under their bedding, a rigid base, like the supports used in some of those tests.",
+      "visual": "Tent cross-section: skis laid flat on the snow floor, blankets on top, sleepers drawn as simple rounded shapes. The skis glow amber: RIGID BASE."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "The result: a block of snow about five metres long, roughly the size of an SUV, landing on people lying on that hard floor, could break ribs and skulls.",
+      "visual": "An SUV-sized slab outline (with a car icon for scale and a 5 m ruler) slides onto the uphill end of the tent; impact lines radiate. Clinical rib and skull icons light up."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Severe injuries, but not instantly fatal. And in the weeks before searchers arrived, more drifting snow could have hidden the evidence.",
+      "visual": "The slab debris gets covered by drifting snow until the slope looks smooth again; a calendar flips forward to 26 FEB."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "So here is the night they propose. Hours after the hikers settle in, a slab hits the tent. Some are badly hurt. In the dark, fearing more snow, they cut their way out.",
+      "visual": "Animated sequence on the slope cross-section: tent glows warm, clock reads night, the slab hits, the tent wall slashes open, small dots emerge."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "They head down toward the trees, supporting the injured, and try to survive until morning. In Puzrin's words: 'This is a story of courage and friendship.'",
+      "visual": "Nine dots move down the dotted line toward the cedar, some dots close together as if helping each other. Quote card fades in at the end."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "Then, in January 2022, an expedition to the pass filmed two fresh slab avalanches, in conditions similar to that night in 1959.",
+      "visual": "A small expedition tent icon and camera icon; on a nearby slope two slab outlines break away and slide. Date stamp: 29 JAN 2022."
+    },
+    {
+      "chapter": "Frozen's snow and a hidden slab",
+      "say": "So, case closed? The scientists themselves say no.",
+      "visual": "The case folder starts to close, then stops halfway. Text: NOT SO FAST."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "Gaume said: 'We do not claim to have solved the Dyatlov Pass mystery, as no one survived to tell the story.'",
+      "visual": "Quote card in amber over a dark teal mountain silhouette."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "Avalanche expert Jim McElwaine of Durham University thinks the snow would have to be very stiff and moving fast to cause such injuries.",
+      "visual": "Durham name card; a dial labelled SNOW STIFFNESS and another labelled SPEED both have to swing far into the red-amber zone."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "His verdict on the avalanche: 'It's unlikely, but that doesn't stop it being the best explanation.'",
+      "visual": "Quote card; a balance scale tips slightly toward an AVALANCHE weight against a pile of tiny alternative theory icons."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "He also notes it doesn't explain why they ran into the snow without their clothes. One idea is paradoxical undressing, when people with severe hypothermia feel hot and shed clothing. It's unproven.",
+      "visual": "A thermometer with a strange 'feels hot' arrow pointing the wrong way; a coat icon slides off a simple outline. UNPROVEN tag."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "Archaeologist Richard Holmgren, who recreated the expedition in winter 2019, thinks katabatic winds alone drove them out, and that most injuries happened after death.",
+      "visual": "A small modern skier silhouette retraces the route; wind arrows blast the tent; an alternate-theory card labelled WIND ALONE."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "And even the avalanche camp disagrees with itself. Russian prosecutors placed the worst injuries in the ravine. The Swiss study places them in the tent.",
+      "visual": "Split map: left, the ravine highlighted with a 'prosecutors' tag; right, the tent highlighted with a 'Gaume and Puzrin' tag. A question mark between."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "The missing tissue? The last four lay for months in a stream under the snow. Scavengers or decomposition are the likely explanation, though unconfirmed.",
+      "visual": "The ravine cross-section with a thin stream line flowing under the snow; a calendar runs from February to May. Small fox silhouette at the edge. UNCONFIRMED tag."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "The radiation remains a loose thread too. Contamination is real, but its source has never been proven.",
+      "visual": "The radiation symbol from earlier, connected by loose dotted threads to three possible sources, none of them tied off."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "Gaume has a theory about why the mystery won't die. 'People don't want it to be an avalanche,' he said. 'It's too normal.'",
+      "visual": "Wall of wild theory icons glows brightly; in front, a small plain snow slab icon. Quote card appears."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "So here is the answer, as far as the evidence allows. The best evidence points to a small, delayed slab avalanche, set up by the hikers' own cut in the slope and loaded by the wind.",
+      "visual": "Full recap diagram: slope, cut notch, wind arrows, slab sliding onto the tent. Each element lights up in sequence as it's mentioned."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "It forced nine people out into a night they could not survive. Most died of the cold. Not monsters. Not missiles. Snow, wind, and bad luck.",
+      "visual": "The yeti and rocket icons fade away; only snowflakes, wind lines and a small tent remain."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "What we'll probably never know is the exact sequence: who cut the tent, who climbed the cedar, who gave up their clothes.",
+      "visual": "The cedar, the tent and the ravine sit on the map connected by faint dotted lines; question marks hover gently over each."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "But the evidence they left behind shows something more human than any monster. People who built a fire, shared what they had, and tried to get each other home.",
+      "visual": "Nine name cards in a row beneath the cedar, each with a small candle. A warm amber glow rises slowly."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "Nine friends, the youngest just twenty, still remembered on the pass that now bears their leader's name.",
+      "visual": "Final wide shot: the mountain at dusk, a small memorial marker on the slope, the label DYATLOV PASS fades in. Snow falls softly."
+    },
+    {
+      "chapter": "What still doesn't fit",
+      "say": "The Eureka Archive has more mysteries where the truth turned out smaller, and stranger, than the legend. The next one is waiting.",
+      "visual": "Channel wordmark THE EUREKA ARCHIVE in amber on teal, with a row of small mystery icons sliding past. Fade out."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Ten set out Jan 23 1959 from Yekaterinburg/Sverdlovsk; nine remained (seven men, two women); leader Igor Dyatlov, 23; instructor who fought in WWII; camp made Feb 1; diaries and film; tent cut from inside; GM ~100 cadaver tests; skis under bedding; Frozen code, Gaume visited Hollywood; SUV-sized ~16 ft slab; weak layer; katabatic winds; 2019 report lacked detail; four critic objections; Jan 2022 slab avalanches; Puzrin and Gaume quotes; thorium lantern and scavenger explanations unconfirmed",
+      "title": "Has science solved one of history's greatest adventure mysteries? (National Geographic)",
+      "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov"
+    },
+    {
+      "claim": "Yudin turned back Jan 28; mostly Ural Polytechnic students; tent found Feb 26 on Kholat Syakhl; bodies at cedar, between tree and tent, four in ravine two months later; 'compelling natural force'; slope under 30 degrees average; delay at least nine hours; katabatic wind loading; Puzrin 'no one really knows' quote",
+      "title": "Using science to explore a 60-year-old Russian mystery (ScienceDaily / EPFL)",
+      "url": "https://www.sciencedaily.com/releases/2021/01/210129090520.htm"
+    },
+    {
+      "claim": "EPFL release: Category III route; slope; nine-hour delay; 'If they hadn't made a cut in the slope' quote",
+      "title": "Using science to explore a 60-year-old Russian mystery (EPFL)",
+      "url": "https://longread.epfl.ch/en/dossier/quand-la-science-permet-dexplorer-un-mystere-russe-vieux-de-60-ans"
+    },
+    {
+      "claim": "Paper: Gaume & Puzrin, Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959, Communications Earth & Environment 2, 10 (28 Jan 2021)",
+      "title": "Infoscience EPFL record of the paper (DOI 10.1038/s43247-020-00081-8)",
+      "url": "https://infoscience.epfl.ch/entities/publication/cc46c95a-9cd5-4748-ac51-5e4094128089"
+    },
+    {
+      "claim": "Campsite slope 28 degrees vs 23 average; depth hoar weak layer; snow loading 9.5 to 13.5 hours; four counterarguments; Gaume 'We do not claim to have solved' quote",
+      "title": "Russia's 'Dyatlov Pass' conspiracy theory may finally be solved (Live Science)",
+      "url": "https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html"
+    },
+    {
+      "claim": "Frozen code and 1970s GM cadaver data; McElwaine critique (stiff, fast snow; doesn't explain fleeing without clothes); Puzrin cut quote; Russian 2020 version with poor visibility",
+      "title": "Scientists may have finally unraveled the mystery of the Dyatlov Pass incident (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/smart-news/scientists-may-have-finally-unraveled-mystery-dyatlov-pass-incident-180976886/"
+    },
+    {
+      "claim": "Frozen snow code permission; car-sized block; GM cadaver tests",
+      "title": "'Frozen' CG snow and crash-test cadavers offer hints for 60-year-old Russian mystery deaths (TechCrunch)",
+      "url": "https://techcrunch.com/2021/01/29/frozen-cg-snow-and-crash-test-cadavers-offer-hints-for-60-year-old-russian-mystery-deaths/"
+    },
+    {
+      "claim": "Material point method for snow simulation developed for Disney animation",
+      "title": "A Material Point Method for Snow Simulation (Stomakhin et al., 2013)",
+      "url": "https://www.math.ucdavis.edu/~jteran/papers/SSCTS13.pdf"
+    },
+    {
+      "claim": "Summer 2021 drone survey found slope above 30 degrees; two slab avalanches filmed 29 Jan 2022; Puzrin quote",
+      "title": "Intense press coverage prompts new expeditions to Dyatlov Pass (EPFL)",
+      "url": "https://actu.epfl.ch/news/intense-press-coverage-prompts-new-expeditions-to-"
+    },
+    {
+      "claim": "July 11 2020 conclusion; Kuryakov; fled 50 m to stone ridge; visibility 6 to 16 m; fire about 1.5 hours; group split; second subgroup buried in ravine; 'heroic struggle' quote; 75 theories; rocket launches not visible; nuclear theory rejected; 1959 case closed May 28; search Feb 20; tent Feb 26; Yudin died 2013; memorial fund rejects conclusion",
+      "title": "Official cause of death of the Dyatlov group revealed (Russia Beyond)",
+      "url": "https://www.rbth.com/history/332434"
+    },
+    {
+      "claim": "Prosecutors announce avalanche conclusion; Kuryakov; inquiry announced February 2019",
+      "title": "Prosecutors say avalanche killed Dyatlov group in Urals in 1959 (TASS)",
+      "url": "https://tass.com/emergencies/1177345"
+    },
+    {
+      "claim": "2020 closure of reopened investigation; hypothermia and disorientation",
+      "title": "Russian officials reportedly close investigation into mysterious 1959 hiking disaster (RFE/RL)",
+      "url": "https://www.rferl.org/a/russian-officials-reportedly-close-investigation-into-mysterious-1959-hiking-disaster-dyatlov/30722068.html"
+    },
+    {
+      "claim": "2019 reopening: crime ruled out; avalanche, snow slab or hurricane; about 75 theories; set off January 23",
+      "title": "Russia reopens investigation into Dyatlov Pass incident (CNN)",
+      "url": "https://amp.cnn.com/cnn/2019/02/04/europe/dyatlov-pass-incident-scli-intl"
+    },
+    {
+      "claim": "Tracks of eight or nine people, socks/one shoe/barefoot, faded after about 500 m; branches broken up to 5 m; four found under about 4 m of snow in ravine 75 m from tree; better dressed; Krivonischenko's trousers around Dubinina's foot; examiner compared force to car crash, no external wounds; area closed three years; Mansi theory rejected; Lev Ivanov 1990 spheres; orange spheres seen by group 50 km south",
+      "title": "The deadly case of 9 fleeing skiers (The Moscow Times archive)",
+      "url": "https://www.themoscowtimes.com/archive/the-deadly-case-of-9-fleeing-skiers"
+    },
+    {
+      "claim": "Names; boots and clothes left in tent; cut from inside; first-search bodies; Thibeaux-Brignolle skull fracture; Zolotaryov and Dubinina chest injuries; Kyshtym radiation explanation; paradoxical undressing; McElwaine 'unlikely, but... best explanation' quote; instructor in late thirties",
+      "title": "Dyatlov Pass incident: the Soviet hiker death mystery (History.com)",
+      "url": "https://www.history.com/news/dyatlov-pass-incident-soviet-hiker-death-mystery"
+    },
+    {
+      "claim": "Infrasound theory from Donnie Eichar's 2013 Dead Mountain; scientists unsure infrasound causes symptoms; 2014 Discovery yeti special and its photo; temperatures to about minus 25 C; radiation traces",
+      "title": "The Dyatlov Pass Incident (Snopes)",
+      "url": "https://www.snopes.com/news/2017/12/28/dyatlov-pass-incident/"
+    },
+    {
+      "claim": "Holmgren recreated the expedition in winter 2019, favours katabatic winds and post-mortem injuries; scavengers explanation",
+      "title": "The Dyatlov Pass Incident: Can Science Explain What Happened? (Discover)",
+      "url": "https://www.discovermagazine.com/the-dyatlov-pass-incident-can-science-explain-what-happened-to-the-hikers-42311"
+    },
+    {
+      "claim": "Hiker names, birth dates and studies (Dyatlov radio engineering, Kolevatov nuclear physics, Dubinina born 1938)",
+      "title": "The hikers (dyatlovpass.com, archive of case documents)",
+      "url": "https://dyatlovpass.com/hikers"
+    },
+    {
+      "claim": "Body discovery dates: Feb 27, Slobodin Mar 5, ravine early May; Slobodin skull fracture",
+      "title": "Death of the hikers (dyatlovpass.com)",
+      "url": "https://dyatlovpass.com/death"
+    },
+    {
+      "claim": "Radiological analysis May 1959: beta only; sweater 9,900 to 5,200 per 150 cm2 vs limit about 5,000; washing ruled out neutron flux",
+      "title": "Radiological Analysis Report, case files 371-377 (dyatlovpass.com)",
+      "url": "https://dyatlovpass.com/case-files-371-377"
+    },
+    {
+      "claim": "Feb 1: late start, storage cache, Evening Otorten with snowman joke, camp on open slope without firewood",
+      "title": "1 February 1959 (dyatlovpass.com)",
+      "url": "https://dyatlovpass.com/1-february-1959"
+    },
+    {
+      "claim": "Kholat Syakhl named; six hypothermia, three trauma; four in creek with missing eyes and tongue; area closed three years",
+      "title": "Dyatlov Pass incident (Wikiwand)",
+      "url": "https://wikiwand.com/en/Dyatlov_Pass_incident"
+    }
+  ]
+}
