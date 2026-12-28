@@ -565,7 +565,7 @@
       "pattern": "'Finally solved / what really happened' framing pulls millions in 2025-26; faceless narrated channels (First Humans, Lost in Time, Brew, Nils History, fern) win, typically 12-50 min."
     },
     "schedule": "Daily at 3:00 PM Central, one long-form video per day, in topic order 01-08.",
-    "upload_method": "Video >100MB: split into 90MB parts (split -b 90m -d -a 1) committed to orphan branch 'staging-longform' (force-pushed, one commit), browser fetches raw parts, new File([blobs]) -> ytcp-uploads-dialog input. Title/description via execCommand insertText; thumbnail via #file-loader; Show more -> paid promotion No, altered content No, tags typed for real then Enter; End screen: Add -> '2 videos' template -> Save; subtitles need a video language first (skipped). Releases API is blocked in this session.",
+    "upload_method": "Video >100MB: split into 90MB parts (split -b 90m -d -a 1) committed to orphan branch 'staging-longform' (force-pushed, one commit), browser fetches raw parts, new File([blobs]) -> ytcp-uploads-dialog input. Title/description via execCommand insertText; thumbnail via #file-loader; Show more -> paid promotion No, altered content No, tags typed for real then Enter; End screen: Add -> '2 videos' template -> Save; subtitles need a video language first (skipped). Releases API is blocked in this session. End screen: wait ~15 s after opening the editor before choosing the template, then click #save-button via JS and confirm the Video elements row shows 'Edit'.",
     "videos": [
       {
         "n": 1,
@@ -575,6 +575,24 @@
         "length": "16:19",
         "scheduled": "Dec 28, 2026 3:00 PM",
         "thumbnail_text": "NOT ALIENS"
+      },
+      {
+        "n": 2,
+        "slug": "02-kryptos",
+        "title": "The CIA's Unbreakable Code Wasn't Cracked. It Was Found.",
+        "video_id": "LpjvctAmnFM",
+        "length": "14:44",
+        "scheduled": "Dec 29, 2026 3:00 PM",
+        "thumbnail_text": "FOUND, NOT CRACKED"
+      },
+      {
+        "n": 3,
+        "slug": "03-roman-concrete",
+        "title": "Why Roman Buildings Are Still Standing (And Ours Crack)",
+        "video_id": "BH6y6fSeGYk",
+        "length": "15:28",
+        "scheduled": "Dec 30, 2026 3:00 PM",
+        "thumbnail_text": "2,000 YEARS. NO CRACKS."
       }
     ],
     "scripts_ready": [

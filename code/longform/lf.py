@@ -182,14 +182,21 @@ _rng = np.random.default_rng(7)
 _grain = None
 _dust = _rng.random((70, 4))
 
+_bg_cache = {}
+
 def _grain_imgs():
+    """Six full-size, mostly transparent noise frames (light and dark specks), pre-multiplied for a cheap src-over draw."""
     global _grain
     if _grain is None:
         _grain = []
         for _ in range(6):
-            n = (_rng.normal(0, 1, (H // 2, W // 2)) * 18 + 128).clip(0, 255).astype(np.uint8)
-            rgba = np.dstack([n, n, n, np.full_like(n, 255)])
-            _grain.append(skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType))
+            n = _rng.normal(0, 1, (H, W))
+            a = (np.abs(n) * 5.5).clip(0, 22).astype(np.uint8)          # alpha up to ~9%
+            v = np.where(n > 0, a, 0).astype(np.uint8)                   # light specks: premultiplied white
+            rgba = np.dstack([v, v, v, a])
+            img = skia.Image.fromarray(np.ascontiguousarray(rgba), colorType=skia.kRGBA_8888_ColorType,
+                                       alphaType=skia.kPremul_AlphaType)
+            _grain.append(img)
     return _grain
 
 def background(c, T, style='teal', dust=True):
@@ -199,25 +206,48 @@ def background(c, T, style='teal', dust=True):
         'sand': ((236, 200, 140), (170, 120, 70)), 'red': ((90, 30, 28), (30, 10, 10)), 'dark': ((24, 30, 32), (6, 8, 10)),
         'snow': ((70, 98, 120), (20, 32, 44)), 'sky': ((120, 180, 205), (232, 206, 160)),
     }[style]
-    p = skia.Paint()
-    p.setShader(skia.GradientShader.MakeRadial((W * 0.5, H * 0.38), W * 0.75, [C(top), C(bot)]))
-    c.drawRect(skia.Rect(0, 0, W, H), p)
+    k = int(T * FPS) % 3
+    img = _bg_cache.get((style, k))
+    if img is None:
+        img = _bg_cache[(style, k)] = _compose_bg(top, bot, k)
+    c.drawImage(img, 0, 0)
     if dust and style not in ('paper', 'sky'):
         for i, (x, y, s, sp) in enumerate(_dust):
             xx = (x * W + T * (8 + sp * 14)) % W
             yy = (y * H - T * (5 + sp * 9) + 30 * math.sin(T * 0.3 + i)) % H
             c.drawCircle(xx, yy, 1.2 + s * 2.4, P('amber' if i % 5 == 0 else 'cream', 0.06 + 0.10 * s, blur=1.5))
 
-def finish(c, T, grain=True, vignette=True):
-    """Film grain + vignette on top of everything (called by the builder)."""
+def finish(c, T, grain=False, vignette=False):
+    """Vignette and grain are baked into background() (opaque blits are ~10x cheaper than translucent overlays).
+    Pass grain/vignette=True to also overlay them on top of the content (slower)."""
     if vignette:
-        p = skia.Paint()
-        p.setShader(skia.GradientShader.MakeRadial((W / 2, H / 2), W * 0.72, [C('black', 0), C('black', 0), C('black', 0.55)], [0, 0.55, 1]))
-        c.drawRect(skia.Rect(0, 0, W, H), p)
+        img = _bg_cache.get('_vignette')
+        if img is None:
+            s = skia.Surface(W, H); cc = s.getCanvas(); cc.clear(skia.ColorTRANSPARENT)
+            p = skia.Paint()
+            p.setShader(skia.GradientShader.MakeRadial((W / 2, H / 2), W * 0.72, [C('black', 0), C('black', 0), C('black', 0.55)], [0, 0.55, 1]))
+            cc.drawRect(skia.Rect(0, 0, W, H), p)
+            img = _bg_cache['_vignette'] = s.makeImageSnapshot()
+        c.drawImage(img, 0, 0)
     if grain:
-        img = _grain_imgs()[int(T * FPS) % 6]
-        p = skia.Paint(); p.setAlphaf(0.05); p.setBlendMode(skia.BlendMode.kOverlay)
-        c.drawImageRect(img, skia.Rect(0, 0, W, H), skia.SamplingOptions(), p)
+        c.drawImage(_grain_imgs()[int(T * FPS) % 6], 0, 0)
+
+
+def _compose_bg(top, bot, k):
+    """Opaque background: radial gradient * vignette + film grain (variant k), as an RGBA image."""
+    arr = np.zeros((H, W, 4), np.uint8)
+    s = skia.Surface(arr, colorType=skia.kRGBA_8888_ColorType); cc = s.getCanvas()
+    p = skia.Paint()
+    p.setShader(skia.GradientShader.MakeRadial((W * 0.5, H * 0.38), W * 0.75, [C(top), C(bot)]))
+    cc.drawRect(skia.Rect(0, 0, W, H), p); cc.flush()
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((xx - W / 2) / (W * 0.72)) ** 2 + ((yy - H / 2) / (W * 0.72)) ** 2)
+    vig = 1 - 0.55 * np.clip((d - 0.55) / 0.45, 0, 1) ** 1.6
+    rng = np.random.default_rng(100 + k)
+    g = rng.normal(0, 4.5, (H, W)).astype(np.float32)
+    rgb = arr[..., :3].astype(np.float32) * vig[..., None] + g[..., None]
+    arr[..., :3] = rgb.clip(0, 255).astype(np.uint8); arr[..., 3] = 255
+    return skia.Image.fromarray(np.ascontiguousarray(arr), colorType=skia.kRGBA_8888_ColorType, alphaType=skia.kOpaque_AlphaType)
 
 
 class cam:
