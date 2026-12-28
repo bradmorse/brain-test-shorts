@@ -206,7 +206,7 @@ def background(c, T, style='teal', dust=True):
         'sand': ((236, 200, 140), (170, 120, 70)), 'red': ((90, 30, 28), (30, 10, 10)), 'dark': ((24, 30, 32), (6, 8, 10)),
         'snow': ((70, 98, 120), (20, 32, 44)), 'sky': ((120, 180, 205), (232, 206, 160)),
     }[style]
-    k = int(T * FPS) % 3
+    k = 0  # static grain: per-frame noise makes files ~13x bigger
     img = _bg_cache.get((style, k))
     if img is None:
         img = _bg_cache[(style, k)] = _compose_bg(top, bot, k)
