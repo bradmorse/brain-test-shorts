@@ -11,6 +11,20 @@ Goal: keep two Shorts a day scheduled (12:00 PM and 5:00 PM Central) at least 5 
 - Brand: The Eureka Archive (teal #0F3B3A, amber #FFB627, light-bulb logo). Where it fits, give a test its history in one honest line (who discovered it and when), checked before it goes on screen.
 - Stay in the niche: eye tests, optical illusions, brain teasers. Vary the format every video; YouTube can demonetize near-identical template videos.
 
+## Algorithm reassessment (Dec 30, 2026)
+- Our numbers: every Short tops out at ~1.2-1.4K views, the size of the seed test audience. None has been pushed wider. Stayed-to-watch is 30-59%, about the average for Shorts. Creator guides (gyre.pro, quso.ai, outlierkit; YouTube says only that the seed audience decides) put the bar for wider push at roughly 65-70%+ stayed, plus high completion and replays.
+- What wins for us: timed find-it formats (Spot the Difference 58.6%, Find the 6 54.6%, Find the N 52.0%). Counting puzzles get the comments. Text-reading tricks, size/length comparisons and flicker grids lose (16-38%).
+- New rules for every video from batch 5 on (code/videos5.py):
+  1. The puzzle fills the screen on frame 0 and the timer is already running. No static title card or intro.
+  2. ~12 s total: 8 s timer, ~3 s reveal, then the last 1 s is the exact first frame (assert it in code) so the replay loops seamlessly.
+  3. Mostly find-it, spot-the-difference and counting puzzles; change the object or scene every time.
+  4. Search now surfaces Shorts, so titles are plain keyword phrases ("Find the Q in 8 seconds", "Find 3 differences").
+  5. Eureka Archive teal/amber on every video.
+- Next check: compare batch 5's stayed % against the old 15-16 s versions. If it doesn't beat ~55%, try 6 s timers and harder targets.
+
+## Fallback when GitHub push is refused
+If `git push` is refused (the repo isn't authorized for the session), save the MP4s to the user's laptop in C:\Users\bradl\Videos\Shorts with the device tools. Open Create > Upload videos in the built-in browser, ask the user to drag the files in, then do titles and scheduling as in step 6. Tell the user to re-add the repo in a new claude.ai chat and recreate the scheduled task.
+
 ## Steps for each run
 1. Read ops/state.json. First upload anything in youtube_pending_upload (oldest first).
 2. Work out how many open slots there are from the last scheduled slot up to 6 days from today. Make that many new videos (at most 10 per run, which is YouTube's daily upload cap for this channel), each a format not in formats_used, or a fresh variation of a strong one.

@@ -208,7 +208,88 @@
       "video_id": "3BQFHMdyV50"
     }
   ],
-  "youtube_pending_upload": [],
+  "youtube_pending_upload": [
+    {
+      "date": "Jan 4, 2027",
+      "time": "12:00 PM",
+      "video": "34 Night City Differences",
+      "file": "media/yt/34-night-city-differences.mp4",
+      "title": "Find 3 differences in 8 seconds ⏱️ #spotthedifference",
+      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+    },
+    {
+      "date": "Jan 4, 2027",
+      "time": "5:00 PM",
+      "video": "31 Find the Q",
+      "file": "media/yt/31-find-the-q.mp4",
+      "title": "Find the Q in 8 seconds ⏱️ #braintest",
+      "description": "Can you find it before the timer runs out? Comment your time! 👇 #braintest #puzzle #findit #shorts"
+    },
+    {
+      "date": "Jan 5, 2027",
+      "time": "12:00 PM",
+      "video": "37 Count the Rectangles",
+      "file": "media/yt/37-count-the-rectangles.mp4",
+      "title": "How many rectangles do you see? 🤔 #braintest",
+      "description": "Comment your answer before the reveal 👇 #braintest #puzzle #riddle #shorts"
+    },
+    {
+      "date": "Jan 5, 2027",
+      "time": "5:00 PM",
+      "video": "32 Sad Face",
+      "file": "media/yt/32-sad-face.mp4",
+      "title": "Find the sad face in 8 seconds 🙁 #eyetest",
+      "description": "Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+    },
+    {
+      "date": "Jan 6, 2027",
+      "time": "12:00 PM",
+      "video": "35 Underwater Differences",
+      "file": "media/yt/35-underwater-differences.mp4",
+      "title": "Find 3 differences under the sea 🐠 #spotthedifference",
+      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+    },
+    {
+      "date": "Jan 6, 2027",
+      "time": "5:00 PM",
+      "video": "36 Find the B",
+      "file": "media/yt/36-find-the-b.mp4",
+      "title": "Find the B in 8 seconds ⏱️ #braintest",
+      "description": "Can you find it before the timer runs out? Comment your time! 👇 #braintest #puzzle #findit #shorts"
+    },
+    {
+      "date": "Jan 7, 2027",
+      "time": "12:00 PM",
+      "video": "38 Odd Clock",
+      "file": "media/yt/38-odd-clock.mp4",
+      "title": "One clock shows a different time ⏰ #eyetest",
+      "description": "Find it before the timer runs out. Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+    },
+    {
+      "date": "Jan 7, 2027",
+      "time": "5:00 PM",
+      "video": "33 Backwards Arrow",
+      "file": "media/yt/33-backwards-arrow.mp4",
+      "title": "Find the backwards arrow in 8 seconds ⏱️ #eyetest",
+      "description": "Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+    },
+    {
+      "date": "Jan 8, 2027",
+      "time": "12:00 PM",
+      "video": "39 Space Differences",
+      "file": "media/yt/39-space-differences.mp4",
+      "title": "Find 3 differences in space 🚀 #spotthedifference",
+      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+    },
+    {
+      "date": "Jan 8, 2027",
+      "time": "5:00 PM",
+      "video": "40 Odd Dice",
+      "file": "media/yt/40-odd-dice.mp4",
+      "title": "Find the 6 in 8 seconds 🎲 #eyetest",
+      "description": "One die is different. Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+    }
+  ],
   "formats_used": [
     "afterimage stare (landscape, beach)",
     "scintillating grid black dots",
@@ -237,7 +318,17 @@
     "Ouchi floating circle",
     "stare test sunset",
     "leetspeak read this",
-    "straw holes debate"
+    "straw holes debate",
+    "spot the difference: night city",
+    "find the Q among O's (8 s timer)",
+    "count the rectangles 3x2 grid (18)",
+    "find the sad face among smileys",
+    "spot the difference: underwater",
+    "find the B among 8s",
+    "odd clock out (3:00 vs 9:00)",
+    "find the backwards arrow",
+    "spot the difference: space",
+    "odd dice out (one 6 among 5s)"
   ],
   "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
   "performance": {
@@ -635,5 +726,6 @@
       "07-gobekli-tepe",
       "08-ancient-inventions"
     ]
-  }
+  },
+  "local_copies": "Dec 30: MP4s 31-40 also saved on the user's laptop in C:\\Users\\bradl\\Videos\\Shorts (fallback upload path while GitHub push is blocked)."
 }
