@@ -1,6 +1,6 @@
 # Two new mascot channels (prepared Dec 31, 2026; NOT launched)
 
-Status: working names, brand kits and 3 sample videos each. No YouTube or TikTok account has been created. Brad picks the names and creates the accounts.
+Status (Dec 31, 12:24 PM): Brad CONFIRMED the name Handy Otter. Pop Magpie is SHELVED; don't work on it unless he asks. Handy Otter has a brand kit and 3 sample videos. No YouTube or TikTok account exists yet; Brad creates them. Rejected after checks: Awesome Otter (plain handles taken), Handy Panda (7+ channels, businesses). 'HANDY' alone has US trademark registrations: suggest a proper check before merch.
 
 | | Handy Otter | Pop Magpie |
 |---|---|---|
