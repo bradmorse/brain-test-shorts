@@ -206,90 +206,79 @@
       "time": "5:00 PM",
       "video": "27 Floating Circle",
       "video_id": "3BQFHMdyV50"
-    }
-  ],
-  "youtube_pending_upload": [
+    },
     {
       "date": "Jan 4, 2027",
       "time": "12:00 PM",
       "video": "34 Night City Differences",
-      "file": "media/yt/34-night-city-differences.mp4",
-      "title": "Find 3 differences in 8 seconds ⏱️ #spotthedifference",
-      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+      "video_id": "h6vcKQMJbO0",
+      "title": "Find 3 differences in 8 seconds ⏱️ #spotthedifference"
     },
     {
       "date": "Jan 4, 2027",
       "time": "5:00 PM",
       "video": "31 Find the Q",
-      "file": "media/yt/31-find-the-q.mp4",
-      "title": "Find the Q in 8 seconds ⏱️ #braintest",
-      "description": "Can you find it before the timer runs out? Comment your time! 👇 #braintest #puzzle #findit #shorts"
+      "video_id": "v80IM6pyVG4",
+      "title": "Find the Q in 8 seconds ⏱️ #braintest"
     },
     {
       "date": "Jan 5, 2027",
       "time": "12:00 PM",
       "video": "37 Count the Rectangles",
-      "file": "media/yt/37-count-the-rectangles.mp4",
-      "title": "How many rectangles do you see? 🤔 #braintest",
-      "description": "Comment your answer before the reveal 👇 #braintest #puzzle #riddle #shorts"
+      "video_id": "fNb3imuUI80",
+      "title": "How many rectangles do you see? 🤔 #braintest"
     },
     {
       "date": "Jan 5, 2027",
       "time": "5:00 PM",
       "video": "32 Sad Face",
-      "file": "media/yt/32-sad-face.mp4",
-      "title": "Find the sad face in 8 seconds 🙁 #eyetest",
-      "description": "Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+      "video_id": "CMumSjCWZgc",
+      "title": "Find the sad face in 8 seconds 🙁 #eyetest"
     },
     {
       "date": "Jan 6, 2027",
       "time": "12:00 PM",
       "video": "35 Underwater Differences",
-      "file": "media/yt/35-underwater-differences.mp4",
-      "title": "Find 3 differences under the sea 🐠 #spotthedifference",
-      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+      "video_id": "hAiTNoCX6BA",
+      "title": "Find 3 differences under the sea 🐠 #spotthedifference"
     },
     {
       "date": "Jan 6, 2027",
       "time": "5:00 PM",
       "video": "36 Find the B",
-      "file": "media/yt/36-find-the-b.mp4",
-      "title": "Find the B in 8 seconds ⏱️ #braintest",
-      "description": "Can you find it before the timer runs out? Comment your time! 👇 #braintest #puzzle #findit #shorts"
+      "video_id": "ttuUEtxqUBE",
+      "title": "Find the B in 8 seconds ⏱️ #braintest"
     },
     {
       "date": "Jan 7, 2027",
       "time": "12:00 PM",
       "video": "38 Odd Clock",
-      "file": "media/yt/38-odd-clock.mp4",
-      "title": "One clock shows a different time ⏰ #eyetest",
-      "description": "Find it before the timer runs out. Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+      "video_id": "Hi7JSZ8P2Rw",
+      "title": "One clock shows a different time ⏰ #eyetest"
     },
     {
       "date": "Jan 7, 2027",
       "time": "5:00 PM",
       "video": "33 Backwards Arrow",
-      "file": "media/yt/33-backwards-arrow.mp4",
-      "title": "Find the backwards arrow in 8 seconds ⏱️ #eyetest",
-      "description": "Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+      "video_id": "sjP4oE_SzWc",
+      "title": "Find the backwards arrow in 8 seconds ⏱️ #eyetest"
     },
     {
       "date": "Jan 8, 2027",
       "time": "12:00 PM",
       "video": "39 Space Differences",
-      "file": "media/yt/39-space-differences.mp4",
-      "title": "Find 3 differences in space 🚀 #spotthedifference",
-      "description": "How many did you find before the timer ran out? Comment your score 👇 #spotthedifference #puzzle #braintest #shorts"
+      "video_id": "vY4giT1WyYU",
+      "title": "Find 3 differences in space 🚀 #spotthedifference"
     },
     {
       "date": "Jan 8, 2027",
       "time": "5:00 PM",
       "video": "40 Odd Dice",
-      "file": "media/yt/40-odd-dice.mp4",
-      "title": "Find the 6 in 8 seconds 🎲 #eyetest",
-      "description": "One die is different. Can you spot it before the timer runs out? Comment your time! 👇 #eyetest #braintest #puzzle #shorts"
+      "video_id": "50AZdk9FSpI",
+      "title": "Find the 6 in 8 seconds 🎲 #eyetest"
     }
   ],
+  "youtube_pending_upload": [],
   "formats_used": [
     "afterimage stare (landscape, beach)",
     "scintillating grid black dots",
