@@ -50,3 +50,6 @@ If `git push` is refused (the repo isn't authorized for the session), save the M
 - The hashtag suggestion box can stay painted on screen after it has closed; ignore it. Click pencils by screenshot coordinates, not by ref (ref clicks missed).
 
 Never: post anything not scheduled into a slot, change channel settings, delete videos, touch TikTok uploads (those need the user), or use any repo other than this one.
+
+## Two channels on one login (since Dec 31)
+The browser login now also holds TheHandyOtter (UC41ZB3oyrgy3lPj-MjffK5Q). For Eureka Archive work, open https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw/... and check that Studio shows "The Eureka Archive" before uploading anything.
