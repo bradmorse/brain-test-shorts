@@ -39,4 +39,4 @@ About 13 s; the full hook and picture on frame 0; one idea per 2-3 s; no end car
 - Jan 3: ceiling fan, px_rBPVVfwU
 - Jan 4 on: OPEN. Next job: 4 more tips for Jan 4-7 (mix kitchen, home, cleaning).
 Settings used: not made for kids, altered content No, tags typed for real. The upload limit on this channel was not hit by 3 uploads on Dec 31, even though Eureka's was used up.
-TikTok copies, captions and picture: laptop folder Videos\TikTok\Handy Otter - post these. TikTok account not created yet.
+TikTok copies, captions and picture: laptop folder Videos\TikTok\Handy Otter - post these. TikTok account created Dec 31: @handyotter, name Handy Otter (NOT @thehandyotter, which is a different account). The built-in browser is now signed in to TikTok as Handy Otter; TikTok's website has no account switcher, so Brad has to log out and in (QR code) to go back to @eurekaarchiveofficial. Check which account is signed in before scheduling anything.
