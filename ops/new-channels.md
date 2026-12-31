@@ -37,7 +37,13 @@ About 13 s; the full hook and picture on frame 0; one idea per 2-3 s; no end car
 - Jan 1: bread, KPHxLg5V2hk
 - Jan 2: herbs, ITN6CBqrqtU
 - Jan 3: ceiling fan, px_rBPVVfwU
-- Jan 4 on: OPEN. Next job: 4 more tips for Jan 4-7 (mix kitchen, home, cleaning).
+- Jan 4: dishwasher filter, FMfGa5_1FIo
+- Jan 5: limp celery, TDcMZ28WWbI
+- Jan 6: sliding cutting board, JzYgEnv2DbU
+- Jan 7: steam-clean microwave, pFMEz9Ln3Lo
+- Jan 8 on: OPEN. All seven checked in Studio Dec 31 (12:00 PM Central). Used from the ideas list: damp towel under cutting board, limp celery.
+- Jan 4-7 scenes and text: code/newchannels/week1.py (imports shows.py), media/newchannels/week1.json. Brad said Dec 31 these go straight to YouTube without review.
+- Upload note: in the last step read the title from #dialog-title (the #textbox reads empty) and normalise spaces in the time field before comparing.
 Settings used: not made for kids, altered content No, tags typed for real. The upload limit on this channel was not hit by 3 uploads on Dec 31, even though Eureka's was used up.
 TikTok copies, captions and picture: laptop folder Videos\TikTok\Handy Otter - post these. TikTok account created Dec 31: @handyotter, name Handy Otter (NOT @thehandyotter, which is a different account). The built-in browser is now signed in to TikTok as Handy Otter; TikTok's website has no account switcher, so Brad has to log out and in (QR code) to go back to @eurekaarchiveofficial. Check which account is signed in before scheduling anything.
-TikTok (@handyotter): bread, herbs and ceiling fan scheduled Jan 1, 2, 3 at 12:00 PM Central, confirmed in the content list. Bio set. Profile photo still to be added by Brad (as of Dec 31, 1:15 PM). On a new account every upload page asks once to 'Allow your video to be saved for scheduled posting'. If an upload page is left by mistake, 'Continue' on the upload page restores it.
+TikTok (@handyotter): bread, herbs and ceiling fan scheduled Jan 1, 2, 3 at 12:00 PM Central, confirmed in the content list. Bio set. Profile photo set. Jan 4-7 files and captions are in the laptop folder; Brad has to pick the files before they can be scheduled. On a new account every upload page asks once to 'Allow your video to be saved for scheduled posting'. If an upload page is left by mistake, 'Continue' on the upload page restores it.
