@@ -319,7 +319,7 @@
     "spot the difference: space",
     "odd dice out (one 6 among 5s)"
   ],
-  "tiktok": "Account bradmorse5. TikTok Studio blocks loading files from GitHub, so TikTok uploads need the user to pick each file in the file window. Do not try to work around that. Scheduled: Black Dots Dec 20 12 PM, Stare Test Dec 20 5 PM, Find the N Dec 21 12 PM, Straight Lines Dec 21 7 PM, Same Color Dec 22 12 PM. Ready on the user's laptop in Videos\\TikTok, not yet scheduled: 06-10 and 21-30 (TikTok versions end with a share/save card). TikTok slots: 12 PM and 7 PM; TikTok only schedules up to 10 days ahead.",
+  "tiktok": "Account bradmorse5. Dec 31: display name set to The Eureka Archive and bio to the YouTube tagline (next name change allowed after Jan 7). Still to do by the user: profile photo and username (the website rejects every username, even random ones, so use the app). 14 rebranded videos + captions and times are in the laptop folder Videos\\TikTok\\Eureka Archive - post these (repo: media/tt-brand, made by code/tiktok.py); planned Jan 1-7 at 12 PM and 7 PM, NOT uploaded yet. TikTok Studio blocks loading files from GitHub, so uploads need the user to pick each file in the file window. Do not try to work around that. Posted Dec 20-22 (views on Dec 31): Stare Test 248, Same Color 231, Straight Lines 173, Black Dots 0, Find the N 0. The old black/navy files in Videos\\TikTok are superseded for the videos that were rebranded.",
   "performance": {
     "checked_at": "2026-12-31 09:20 CT",
     "note": "22 brain-test Shorts live. \"videos\" holds current numbers for all of them (views and comments from the Content list, the rest from each Short's Engagement tab). avg_pct_viewed null = retention still processing.",
@@ -1039,5 +1039,6 @@
     "next": "Videos 06-08 are rendered and staged on branch staging-longform (commit f667a1f7207720a935118e0fe44dcbeb18d87702: <slug>.mp4.0/.1/.2 parts, <slug>.png thumbnail, <slug>.json meta). Two upload attempts on Dec 31 (10:13 and 11:07 AM Central) were refused with 'Daily upload limit reached' (batch 5's 10 Shorts were uploaded Dec 30-31); no drafts were created. Retry from Jan 1 about 9:40 AM Central, then schedule per 'planned'. Do not overwrite staging-longform until all three are uploaded.",
     "build_notes": "videos/kit.py holds the shared drawing helpers used by v06-v08. A 16-min video renders in about 25-28 min on 2 cores; narration for one video takes roughly 15-20 min (cached per line in build/<slug>/tts). In Studio the 'limit reached' message only shows in the upload dialog's footer, so check it before filling in details."
   },
-  "local_copies": "Dec 30: MP4s 31-40 also saved on the user's laptop in C:\\Users\\bradl\\Videos\\Shorts (fallback upload path while GitHub push is blocked)."
+  "local_copies": "Dec 30: MP4s 31-40 also saved on the user's laptop in C:\\Users\\bradl\\Videos\\Shorts (fallback upload path while GitHub push is blocked).",
+  "new_channels": "See ops/new-channels.md: Handy Otter (tips) and Pop Magpie (pop culture news), prepared but not launched."
 }

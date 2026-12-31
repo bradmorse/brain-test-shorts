@@ -1,0 +1,31 @@
+# Two new mascot channels (prepared Dec 31, 2026; NOT launched)
+
+Status: working names, brand kits and 3 sample videos each. No YouTube or TikTok account has been created. Brad picks the names and creates the accounts.
+
+| | Handy Otter | Pop Magpie |
+|---|---|---|
+| Topic | One tested, sourced household tip a day | Daily pop culture news, "just the shiny bits" |
+| Voice / look | Kokoro am_puck; cream, teal, coral; Lilita One | Kokoro af_heart; violet, pink, lemon; Bowlby One |
+| Name check Dec 31 | No exact match on YouTube; @handyotter free on YouTube and not found on TikTok | No exact match on YouTube; @popmagpie free on YouTube and not found on TikTok |
+| Kit | media/newchannels/otter | media/newchannels/magpie |
+
+The name check was a search, not a trademark clearance. "Popcorn Dispatch" was dropped: TikTok already has one with the same concept.
+
+## How to make videos
+code/newchannels: `python shows.py stills|render [name]` with the TTS venv python and HF_HUB_DISABLE_XET=1. sv.py = engine, mascots, captions. shows.py = scripts + scenes + sources. brandkit.py = avatar, banner, watermark.
+
+## Rules
+Both: a new drawing and a real angle for every video. YouTube's July 2026 "inauthentic content" guidance blocks monetization of content that looks templated or repetitive across a channel. Do not batch near-identical videos.
+
+Handy Otter: at least two independent sources per tip, prefer food science, universities, test kitchens, utilities. Skip disputed hacks (tomato stem-down storage is disputed). No mixing cleaning chemicals, no electrical work beyond switches, no health, money or legal tips. Say the safety step out loud.
+
+Pop Magpie: two reputable sources per story, one of them primary where possible (studio, network, chart owner), published within 48 hours; put the "as of" date in the description. Zeitblatt's Dec 31 page looked unreliable, so do not use it. Released work, dates, charts, box office, awards. No rumors, private lives, health, deaths, crimes or minors. No clips, posters, logos, character art, song audio, lyrics or likenesses: original drawings only. Stories go stale: publish the same day or drop them.
+
+## Suggested pace
+Handy Otter: 1 a day, can be made a week ahead. Pop Magpie: 1 a day, made that morning, so it needs a daily run. The 10-a-day upload cap seen on The Eureka Archive has not been tested on new channels.
+
+## Tip ideas (check sources before making)
+Binder clip bag seal; mark tape end; freeze leftover stock in ice trays; label chargers; phone photo of the parking spot; stop a sliding cutting board with a damp towel; revive limp celery in water; clean dryer lint path; flip mattress vs rotate; read a tire's age code; reset a tripped GFCI outlet; stop a door squeak; pack a suitcase heavy side to wheels; keep onions away from potatoes; unstick a jar lid.
+
+## Samples and when they expire
+otter-1-bread, otter-2-herbs: any time. otter-3-fan: best before March. magpie-1-boxoffice: figures as of Dec 30, refresh or drop after about Jan 3. magpie-3-mariah: only until the next Hot 100 (about Jan 5). magpie-2-netflix: until Jan 13.
