@@ -29,3 +29,6 @@ Binder clip bag seal; mark tape end; freeze leftover stock in ice trays; label c
 
 ## Samples and when they expire
 otter-1-bread, otter-2-herbs: any time. otter-3-fan: best before March. magpie-1-boxoffice: figures as of Dec 30, refresh or drop after about Jan 3. magpie-3-mariah: only until the next Hot 100 (about Jan 5). magpie-2-netflix: until Jan 13.
+
+## Handy Otter reach rules (Dec 31, from the Eureka Shorts results)
+About 13 s; the full hook and picture on frame 0; one idea per 2-3 s; no end card; the last line runs into the first line so the replay is seamless (loop=True in shows.py); small name tag at the top instead of a logo ending. Brad approved the voice, pace and look on Dec 31. Judge by stayed-to-watch % and average % viewed after 48 hours; drop or rework tip types under about 45%.

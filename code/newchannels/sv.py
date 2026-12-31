@@ -116,7 +116,7 @@ def bg_otter(c, T):
     c.drawPaint(P(CREAM))
     for r in range(13):
         for k in range(8):
-            u = (k * 160 + (80 if r % 2 else 0) + T * 9) % 1240 - 80; circle(c, u, r * 160 + 20, 9, (250, 226, 190))
+            u = (k * 160 + (80 if r % 2 else 0) ) % 1240 - 80; circle(c, u, r * 160 + 20, 9, (250, 226, 190))
     rect(c, 0, 1660, W, H, TEAL); rect(c, 0, 1660, W, 1676, (22, 128, 118))
 def bg_magpie(c, T):
     p = skia.Paint(); p.setShader(skia.GradientShader.MakeLinear([(0, 0), (0, H)], [C(VIOLET), C(INK)])); c.drawPaint(p)
@@ -171,13 +171,14 @@ def wrap(ws, n, size, maxw):
     return ls + [cur]
 
 GAP, END = 0.22, 1.7
+FULL = False   # True while the opening scene must be complete from frame 0
 def plan(v):
-    b = BR_[v['brand']]; segs, T = [], 0.0
+    b = BR_[v['brand']]; segs, T = [], 0.0; gap = 0.1 if v.get('loop') else GAP
     for s, fn in v['beats']:
         a, w = say(s, b['voice'], b['speed']); 
         nz = np.where(np.abs(a) > 0.01)[0]; i0 = max(0, nz[0] - 1200); a = a[i0:nz[-1] + 1800]; w = [[x, max(0, p - i0 / 24000), q - i0 / 24000] for x, p, q in w]
-        segs.append(dict(t0=T, dur=len(a) / 24000 + GAP, audio=a, words=w, cards=groups(w), fn=fn)); T += segs[-1]['dur']
-    return segs, T + END
+        segs.append(dict(t0=T, dur=len(a) / 24000 + gap, audio=a, words=w, cards=groups(w), fn=fn)); T += segs[-1]['dur']
+    return segs, T + (0 if v.get('loop') else END)
 
 def drawer(v):
     b = BR_[v['brand']]; segs, total = plan(v); envs = []
@@ -188,7 +189,12 @@ def drawer(v):
         b['bg'](c, T)
         if T >= body: return card(c, T - body)
         i = max(k for k, s in enumerate(segs) if T >= s['t0']); s = segs[i]; t = T - s['t0']
-        s['fn'](c, t, s['dur'])
+        global FULL
+        loop = v.get('loop'); FULL = bool(loop) and i in (0, len(segs) - 1)
+        if loop and i == len(segs) - 1: segs[0]['fn'](c, 0.0, segs[0]['dur'])      # closing line plays over the opening frame, so the replay is seamless
+        else: s['fn'](c, t, s['dur'])
+        FULL = False
+        if loop: w_ = tw(b['name'].upper(), 'body', 34) + 44; rrect(c, 500 - w_ / 2, 150, w_, 56, 28, b['acc']); txt(c, b['name'].upper(), 500, 190, 34, 'body', WHITE if v['brand'] == 'otter' else INK)
         e = envs[i]; j = int(t * 30); talk = float(clamp(e[j] * 0.8 if j < len(e) else 0))
         b['fn'](c, b['mx'], 1700, 1.0, T, talk)
         # speech bubble
@@ -209,6 +215,7 @@ def drawer(v):
 
 def head(c, brand, ls, t, y=330, size=112, t0=0.0, x=500, cols=None):
     b = BR_[brand]
+    if FULL: t = t + 2
     for i, s in enumerate(ls):
         sz = size
         while tw(s, b['head'], sz) > 860: sz -= 4
@@ -231,7 +238,7 @@ def audio(v, segs, total):
         if k % 4 == 0: q2 = np.arange(int(0.2 * SR)) / SR; add(fx, np.sin(2 * np.pi * (52 * q2 + 5 * (1 - np.exp(-q2 * 40)))) * np.exp(-q2 * 16), k * step, 0.14)
         if k % 4 == 2: q3 = rng.normal(0, 1, int(0.05 * SR)); add(fx, q3 * np.exp(-np.arange(len(q3)) / SR * 90), k * step, 0.03)
         k += 1
-    vo = vo / (np.abs(vo).max() + 1e-6) * 0.85; m = np.tanh((vo + fx) * 1.05); m[-int(0.15 * SR):] *= np.linspace(1, 0, int(0.15 * SR)); return m
+    vo = vo / (np.abs(vo).max() + 1e-6) * 0.85; m = np.tanh((vo + fx) * 1.05); k = int((0.03 if v.get('loop') else 0.15) * SR); m[-k:] *= np.linspace(1, 0, k); return m
 
 def render(v, out):
     draw, segs, total = drawer(v); buf = np.zeros((H, W, 4), np.uint8); c = skia.Surface(buf, colorType=skia.kRGBA_8888_ColorType).getCanvas()

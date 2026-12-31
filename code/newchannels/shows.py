@@ -82,7 +82,7 @@ def b6(c, t, d):
 
 # ---------------------------------------------------------------- Otter 2: herbs
 def h1(c, t, d):
-    head(c, O, ['HERBS ARE', 'FLOWERS'], t, 330, 122); k = prog(t, d * 0.45, 0.6, ease_io)
+    head(c, O, ['HERBS ARE', 'FLOWERS'], t, 330, 122); k = prog(t, d * 0.3, 0.6, ease_io)
     herbs(c, 480, 1130, 1.35, 1 - k, t, 0); shape(c, [(400, 1160), (370, 960), (400, 900), (480, 930), (560, 900), (590, 960), (560, 1160), (480, 1180), (400, 1160)], CORAL, k); 
     if k > 0.5: star(c, 480, 1030, 30, WHITE, k)
 def h2(c, t, d):
@@ -93,14 +93,14 @@ def h2(c, t, d):
             with at(c, 660, 940, 1, q * s): poly(c, [(0, -10 * q), (-190, -4 * q), (0, 14 * q)], STEEL); line(c, 0, 0, 90, 24 * q, STEEL, 1, 16); circle(c, 118, 38 * q, 38, CORAL, 1, 18)
     label(c, '1 INCH OF WATER', 480, 1230, TEAL, p=pop(t, d * 0.7), size=44)
 def h3(c, t, d):
-    k = prog(t, 0.2, 0.7, ease_out); q = prog(t, d * 0.55, 0.7, ease_io); head(c, O, ['BAG ON TOP'] if q < 0.5 else ['INTO THE FRIDGE'], t, 360, 110)
+    k = prog(t, 0.2, 0.7, ease_out); q = prog(t, d * 0.4, 0.5, ease_io); head(c, O, ['BAG ON TOP'] if q < 0.5 else ['INTO THE FRIDGE'], t, 360, 110)
     if q > 0: fridge(c, lerp(1500, 480, q), 830, 0.88)
     s = lerp(1.15, 0.62, q); y = lerp(1150, 938, q); jar(c, 480, y, s * 1.1, 0.26); herbs(c, 480, y - 20, s, 0, t, 0, 170); jar(c, 480, y, s * 1.1, 0.26, 0.4)
     with at(c, 480, y - 150 * s - (1 - k) * 500, s): shape(c, [(-150, 40), (-250, -120), (-230, -280), (-150, -420), (0, -410), (150, -420), (230, -280), (250, -120), (150, 40), (0, 0), (-150, 40)], (170, 220, 236), 0.42); curve(c, [(-160, -300), (-120, -350), (-60, -360)], WHITE, 12, 0.8)
 def h4(c, t, d):
     head(c, O, ['WORKS FOR'], t, 340, 112)
     for i, (n, kd) in enumerate((('PARSLEY', 0), ('CILANTRO', 1), ('MINT', 2))):
-        x = 180 + i * 310; p = pop(t, d * (0.42 + 0.16 * i))
+        x = 180 + i * 310; p = pop(t, d * (0.08 + 0.17 * i))
         if p > 0:
             with at(c, x, 1010, p): jar(c, 0, 0, 0.9, 0.3); herbs(c, 0, -20, 0.62, 0, t + i, kd, 180); jar(c, 0, 0, 0.9, 0.3, 0.4); label(c, n, 0, 80, TEAL, size=38)
     label(c, 'FRESH WATER EVERY 2 DAYS', 490, 470, CORAL, size=44, p=pop(t, 0.15))
@@ -245,13 +245,13 @@ def x5(c, t, d): head(c, M, ['WHEN DOES YOUR', 'TREE COME DOWN?'], t, 340, 88); 
 VIDEOS = [
  dict(name='otter-1-bread', brand=O, title='Stop putting bread in the fridge 🍞 #lifehack #kitchentips', desc='Fridge temperature makes bread go stale faster. Counter for a day or two, freezer for the rest.', tags='life hacks, kitchen tips, bread, food storage, handy otter',
       sources=['https://iufost.org/iufostold/wp-content/uploads/2017/04/66-The-Complexities-of-Bread-Staling.pdf', 'https://quadram.ac.uk/blogs/what-is-the-best-way-to-store-bread/', 'https://www.americastestkitchen.com/articles/7254-how-to-store-bread'],
-      beats=[("Stop putting your bread in the fridge.", b1), ("It actually goes stale faster in there.", b2), ("The cold makes the starch firm up, and fridge temperature is about the worst spot.", b3), ("Eating it in a day or two? Seal it, and leave it on the counter.", b4), ("Got more than that? Slice it, freeze it, and toast it straight from frozen.", b5), ("No more sad sandwiches.", b6)]),
+      loop=True, beats=[("Stop putting your bread in the fridge.", b1), ("It goes stale faster in there.", b2), ("Cold makes the starch firm up, and fridge temperature is about the worst.", b3), ("Eating it in a day or two? Seal it, on the counter.", b4), ("Got more? Slice it, freeze it, and toast it from frozen.", b5), ("And that's why you should", b1)]),
  dict(name='otter-2-herbs', brand=O, title='Make fresh herbs last way longer 🌿 #lifehack #kitchentips', desc='Treat herbs like cut flowers: trimmed stems, a little water, loose bag, fridge. Basil stays on the counter.', tags='life hacks, kitchen tips, herbs, cilantro, food waste, handy otter',
       sources=['https://www.nationalgeographic.com/environment/article/how-to-keep-food-fresh-kitchen-storage', 'https://www.webmd.com/a-to-z-guides/ss/slideshow-food-freshness-tricks-hacks', 'https://www.dmagazine.com/publications/d-home/2025/winter/well-kept/'],
-      beats=[("Treat your herbs like a bunch of flowers.", h1), ("Snip the ends, and stand them in a jar with an inch of water.", h2), ("Drape a loose bag over the top, and put the jar in the fridge.", h3), ("Swap the water every couple of days. It works for parsley, cilantro, and mint.", h4), ("The exception is basil. It hates the cold, so leave that jar on the counter.", h5), ("No more green slime in the drawer.", h6)]),
+      loop=True, beats=[("Treat your herbs like a bunch of flowers.", h1), ("Snip the ends, and stand them in an inch of water.", h2), ("Loose bag on top, then into the fridge.", h3), ("Swap the water every couple of days.", h4), ("Except basil. It hates the cold, so keep it on the counter.", h5), ("So if you want them to last,", h1)]),
  dict(name='otter-3-fan', brand=O, title='Your ceiling fan has a winter mode ❄️ #lifehack #hometips', desc='Clockwise on low in winter moves warm air back down. Turn the fan off and let it stop before touching the switch.', tags='life hacks, home tips, ceiling fan, save on heating, handy otter',
       sources=['https://constellation.com/energy-101/energy-efficiency-tips/ceiling-fan-direction-for-winter-and-summer.html', 'https://www.angi.com/articles/seasonal-fan-directions.htm', 'https://bobvila.com/slideshow/11-ways-to-winterize-your-home-on-a-budget-10169/ceiling-fan-direction'],
-      beats=[("Your ceiling fan has a winter mode.", f1), ("Look for a little switch on the motor. It flips which way the blades spin.", f2), ("In winter, you want clockwise, on low.", f3), ("That pulls cool air up, and pushes the warm air stuck at the ceiling back down.", f4), ("Just turn the fan off, and let it stop completely, before you touch the switch.", f5), ("And when summer comes, flip it back.", f6)]),
+      loop=True, beats=[("Your ceiling fan has a winter mode.", f1), ("A little switch on the motor flips which way it spins.", f2), ("In winter, go clockwise, on low.", f3), ("That pushes the warm air stuck at the ceiling back down.", f4), ("Turn it off, and let it stop, before you touch the switch.", f5), ("So before you turn up the heat, remember,", f1)]),
  dict(name='magpie-1-boxoffice', brand=M, title='Titanic just fell out of the top 10 🚢 #boxoffice #movienews', desc='Avengers: Doomsday passed Titanic at the domestic box office after 12 days. Adjusted for ticket prices, Titanic still ranks fifth. Figures as of Dec 30, 2026.', tags='pop culture news, box office, avengers doomsday, titanic, movie news, pop magpie',
       sources=['https://screenrant.com/avengers-doomsday-dethrone-titanic-all-time-domestic-box-office-chart/', 'https://comicbook.com/movies/news/titanics-29-year-box-office-streak-has-finally-come-to-an-end-thanks-to-avengers-doomsday/', 'https://gulfnews.com/entertainment/avengers-doomsday-ends-titanics-29-year-top-10-run-upset-fans-call-for-re-release-1.500801194'],
       beats=[("Something just sank the Titanic. Again.", m1), ("Avengers Doomsday has made six hundred eighty one million dollars at home, in twelve days.", m2), ("That knocks Titanic out of the all time top ten, for the first time in twenty nine years.", m3), ("But here's the shiny bit. Adjust for ticket prices, and Titanic still ranks fifth ever.", m4), ("So, who really won? Tell me below.", m5)]),
