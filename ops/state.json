@@ -703,6 +703,23 @@
         "length": "15:28",
         "scheduled": "Dec 30, 2026 3:00 PM",
         "thumbnail_text": "2,000 YEARS. NO CRACKS."
+      },
+      {
+        "n": 4,
+        "slug": "04-dyatlov",
+        "title": "Dyatlov Pass: Why Nine Hikers Cut Their Way Out of Their Tent",
+        "length": "17:22",
+        "scheduled": "Dec 31, 2026 3:00 PM",
+        "note": "found already scheduled in Studio on Dec 31 (not previously recorded here)"
+      },
+      {
+        "n": 5,
+        "slug": "05-alexandria",
+        "title": "Who Really Destroyed the Library of Alexandria?",
+        "video_id": "vG9mWmdill8",
+        "length": "17:52",
+        "scheduled": "Jan 1, 2027 3:00 PM",
+        "note": "was a draft (uploaded Dec 29, thumbnail + details set); Dec 31: end screen (2 videos) added and scheduled"
       }
     ],
     "scripts_ready": [
@@ -714,7 +731,9 @@
       "06-roanoke",
       "07-gobekli-tepe",
       "08-ancient-inventions"
-    ]
+    ],
+    "performance_2026-12-31": "Pyramids 5 views (3 days), Kryptos 2 views (2 days), Roman Concrete 0 views (1 day). Long-form gets almost no impressions on this channel yet (0 subscribers, Shorts audience doesn't carry over).",
+    "next": "Videos 06-08 have scripts only (no vNN.py visuals, not rendered). TTS venv from Dec 27 is gone; re-create per narrator.setup before rendering."
   },
   "local_copies": "Dec 30: MP4s 31-40 also saved on the user's laptop in C:\\Users\\bradl\\Videos\\Shorts (fallback upload path while GitHub push is blocked)."
 }
