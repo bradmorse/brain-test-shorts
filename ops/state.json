@@ -1040,5 +1040,5 @@
     "build_notes": "videos/kit.py holds the shared drawing helpers used by v06-v08. A 16-min video renders in about 25-28 min on 2 cores; narration for one video takes roughly 15-20 min (cached per line in build/<slug>/tts). In Studio the 'limit reached' message only shows in the upload dialog's footer, so check it before filling in details."
   },
   "local_copies": "Dec 30: MP4s 31-40 also saved on the user's laptop in C:\\Users\\bradl\\Videos\\Shorts (fallback upload path while GitHub push is blocked).",
-  "new_channels": "See ops/new-channels.md: Handy Otter (tips) and Pop Magpie (pop culture news), prepared but not launched."
+  "new_channels": "See ops/new-channels.md: Handy Otter is live on YouTube with 3 Shorts scheduled Jan 1-3; Pop Magpie shelved."
 }

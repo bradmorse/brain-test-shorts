@@ -1,6 +1,6 @@
 # Two new mascot channels (prepared Dec 31, 2026; NOT launched)
 
-Status (Dec 31, 12:24 PM): Brad CONFIRMED the name Handy Otter. Pop Magpie is SHELVED; don't work on it unless he asks. Handy Otter has a brand kit and 3 sample videos. YouTube channel created by Brad Dec 31: name TheHandyOtter, handle @TheHandyOtter, id UC41ZB3oyrgy3lPj-MjffK5Q, no branding or videos yet. TikTok account not created yet. Both channels are on the same login, so always open Studio with the full /channel/ID/ address (checked: Eureka's still opens while Handy Otter is the active channel) and check the channel name before uploading. Rejected after checks: Awesome Otter (plain handles taken), Handy Panda (7+ channels, businesses). 'HANDY' alone has US trademark registrations: suggest a proper check before merch.
+Status (Dec 31, 12:24 PM): Brad CONFIRMED the name Handy Otter. Pop Magpie is SHELVED; don't work on it unless he asks. Handy Otter has a brand kit and 3 sample videos. YouTube channel created by Brad Dec 31: name Handy Otter (renamed from TheHandyOtter Dec 31; one more name change allowed within 14 days), handle @TheHandyOtter, id UC41ZB3oyrgy3lPj-MjffK5Q. Banner, picture, description published; no watermark set (Brad wasn't asked). TikTok account not created yet. Both channels are on the same login, so always open Studio with the full /channel/ID/ address (checked: Eureka's still opens while Handy Otter is the active channel) and check the channel name before uploading. Rejected after checks: Awesome Otter (plain handles taken), Handy Panda (7+ channels, businesses). 'HANDY' alone has US trademark registrations: suggest a proper check before merch.
 
 | | Handy Otter | Pop Magpie |
 |---|---|---|
@@ -32,3 +32,11 @@ otter-1-bread, otter-2-herbs: any time. otter-3-fan: best before March. magpie-1
 
 ## Handy Otter reach rules (Dec 31, from the Eureka Shorts results)
 About 13 s; the full hook and picture on frame 0; one idea per 2-3 s; no end card; the last line runs into the first line so the replay is seamless (loop=True in shows.py); small name tag at the top instead of a logo ending. Brad approved the voice, pace and look on Dec 31. Judge by stayed-to-watch % and average % viewed after 48 hours; drop or rework tip types under about 45%.
+
+## Handy Otter schedule (YouTube, 12:00 PM Central daily)
+- Jan 1: bread, KPHxLg5V2hk
+- Jan 2: herbs, ITN6CBqrqtU
+- Jan 3: ceiling fan, px_rBPVVfwU
+- Jan 4 on: OPEN. Next job: 4 more tips for Jan 4-7 (mix kitchen, home, cleaning).
+Settings used: not made for kids, altered content No, tags typed for real. The upload limit on this channel was not hit by 3 uploads on Dec 31, even though Eureka's was used up.
+TikTok copies, captions and picture: laptop folder Videos\TikTok\Handy Otter - post these. TikTok account not created yet.
