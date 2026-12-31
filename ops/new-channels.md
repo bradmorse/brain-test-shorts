@@ -33,6 +33,9 @@ otter-1-bread, otter-2-herbs: any time. otter-3-fan: best before March. magpie-1
 ## Handy Otter reach rules (Dec 31, from the Eureka Shorts results)
 About 13 s; the full hook and picture on frame 0; one idea per 2-3 s; no end card; the last line runs into the first line so the replay is seamless (loop=True in shows.py); small name tag at the top instead of a logo ending. Brad approved the voice, pace and look on Dec 31. Judge by stayed-to-watch % and average % viewed after 48 hours; drop or rework tip types under about 45%.
 
+## Reason to follow (from the Jan 8 video on; the Jan 1-7 videos stay as they are)
+Set next='...' (up to about 25 characters) on each video: a "TOMORROW" card with the next tip shows during the last line and is gone before the loop frame. It must match what is really scheduled the next day, so plan each batch in order and make the last one's follow-up first. End descriptions with "One useful tip a day. Follow Handy Otter for tomorrow's."
+
 ## Handy Otter schedule (YouTube, 12:00 PM Central daily)
 - Jan 1: bread, KPHxLg5V2hk
 - Jan 2: herbs, ITN6CBqrqtU

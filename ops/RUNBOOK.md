@@ -22,6 +22,15 @@ Goal: keep two Shorts a day scheduled (12:00 PM and 5:00 PM Central) at least 5 
   5. Eureka Archive teal/amber on every video.
 - Next check: compare batch 5's stayed % against the old 15-16 s versions. If it doesn't beat ~55%, try 6 s timers and harder targets.
 
+## Give people a reason to follow (Brad, Dec 31)
+New videos only. Never edit scheduled or published ones for this.
+- Every new Short ends its reveal with one honest, specific reason to follow, on screen for at least 1.5 s before the loop frame. One ask per video: put "comment your time" in the description instead of on screen.
+- Levels series (code/levels.py): numbered daily find-it puzzles, each with more items than the last (asserted), ending on a locked, blurred peek at tomorrow's level. Levels 1-7 are rendered in media/levels; titles and descriptions come from levels.text(n). WAITING FOR BRAD'S OK: do not schedule them, and do not count them as pending uploads, until this line says approved. Once approved: one a day, consecutive days, in order, and never publish level n unless n+1 is designed.
+- Any other new Short: end with levels.pill(f, 'NEW PUZZLE EVERY DAY - FOLLOW', ...) or a more specific line. "Tomorrow" may only be used if that video is really scheduled for the next day.
+- First line of the description or the last: "A new one every day. Follow The Eureka Archive so you don't miss it."
+- The mix of puzzles and other formats is unchanged (Brad said not yet on Dec 31).
+- Check after 7 days: subscribers gained per 1,000 views (was about 0.3) and stayed-to-watch against batch 5. If stayed-to-watch drops by more than 5 points, shorten the ending.
+
 ## Fallback when GitHub push is refused
 If `git push` is refused (the repo isn't authorized for the session), save the MP4s to the user's laptop in C:\Users\bradl\Videos\Shorts with the device tools. Open Create > Upload videos in the built-in browser, ask the user to drag the files in, then do titles and scheduling as in step 6. Tell the user to re-add the repo in a new claude.ai chat and recreate the scheduled task.
 

@@ -195,6 +195,11 @@ def drawer(v):
         else: s['fn'](c, t, s['dur'])
         FULL = False
         if loop: w_ = tw(b['name'].upper(), 'body', 34) + 44; rrect(c, 500 - w_ / 2, 150, w_, 56, 28, b['acc']); txt(c, b['name'].upper(), 500, 190, 34, 'body', WHITE if v['brand'] == 'otter' else INK)
+        if loop and v.get('next') and i == len(segs) - 1:                          # reason to follow: tomorrow's tip, gone again before the loop frame
+            k_ = max(0.0, min(pop(t, 0.05, 0.3), clamp((s['dur'] - t - 0.04) / 0.12)))
+            if k_ > 0:
+                w1, w2 = tw('TOMORROW', 'body', 38), tw(v['next'], 'body', 44); W_ = max(w1, w2) + 90; assert W_ < 900, 'next: too long'
+                with at(c, 520, 1175, k_): rrect(c, -W_ / 2, -82 + 8, W_, 164, 40, (0, 0, 0), 0.18); rrect(c, -W_ / 2, -82, W_, 164, 40, b['hc']); txt(c, 'TOMORROW', 0, -22, 38, 'body', SUN); txt(c, v['next'], 0, 44, 44, 'body', WHITE)
         e = envs[i]; j = int(t * 30); talk = float(clamp(e[j] * 0.8 if j < len(e) else 0))
         b['fn'](c, b['mx'], 1700, 1.0, T, talk)
         # speech bubble
