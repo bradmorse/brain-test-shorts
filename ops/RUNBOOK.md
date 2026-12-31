@@ -36,6 +36,11 @@ If `git push` is refused (the repo isn't authorized for the session), save the M
 8. Update ops/state.json (move items to youtube_scheduled, add new formats to formats_used), commit and push.
 9. Finish with a short summary for the user: what was scheduled and for when, and anything that needs them.
 
+## Reading performance quickly (learned Dec 31)
+- Views and comments: the Content > Shorts list (30 rows a page; #navigate-after goes to the next page).
+- Everything else for one Short is on https://studio.youtube.com/video/VIDEO_ID/analytics/hub_engagement: engaged views, average view duration, average % viewed, likes, shares, stayed to watch vs. swiped away. Wait for "Swiped away" to appear, then read the main element's text. About 8 Shorts fit in one browser_batch.
+- Exact scheduled times: each ytcp-video-row element's .video.scheduledPublishingDetails (read only).
+
 ## Upload quirks (learned Dec 21)
 - The built-in browser pane must be showing: while it is hidden, uploads stall at "Uploading 2 of 10", screenshots come back black and execCommand text edits silently fail. Calling tabs_select on the tab brought it back.
 - Open the upload dialog with Create > Upload videos rather than ?d=ud; the URL rewrite can close the dialog. Never navigate the tab (preview_start reuses it too) until every file shows "100% uploaded".
