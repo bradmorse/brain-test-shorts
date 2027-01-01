@@ -62,3 +62,7 @@ Never: post anything not scheduled into a slot, change channel settings, delete 
 
 ## Two channels on one login (since Dec 31)
 The browser login now also holds TheHandyOtter (UC41ZB3oyrgy3lPj-MjffK5Q). For Eureka Archive work, open https://studio.youtube.com/channel/UCk9wxpWWnSyOWL4i8Noctrw/... and check that Studio shows "The Eureka Archive" before uploading anything.
+
+If Studio says "Oops, you don't have permission to view this page" (HTTP 403), it is usually NOT signed out: the login is just on the other channel. Open https://www.youtube.com/channel_switcher, wait about 10 s for the list, click the right channel (@TheEurekaArchive), then open https://studio.youtube.com/ (the root address first; the deep link can still fail once) and check the channel name. Only stop and tell Brad if the channel is not in that list or a sign-in page appears.
+
+Upload dialog notes (Jan 1): the Create menu opens slowly, so wait for the "Upload videos" item and retry once. On the second and later uploads in one tab, title/description/tags may not take on the first try: click #step-badge-1, then #step-badge-0, fill them again, click "Show more", and read everything back. Never schedule while the title still equals the file name. If typing the date doesn't stick, click the day in the open calendar. Do not open another tab during an upload without fronting the upload tab again (tabs_select). The "Video scheduled" box can come up blank: confirm through .video.scheduledPublishingDetails in the content list.
